@@ -1,32 +1,83 @@
 {
- "atualizado": "2026-11-28",
+ "atualizado": "2026-11-29",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-11-28",
-   "n": 87
+   "ok": "2026-11-29",
+   "n": 88
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-11-28",
+   "ok": "2026-11-29",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-11-28",
+   "ok": "2026-11-29",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-11-28",
+   "ok": "2026-11-29",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "pci-secretaria-municipal-de-saude-de-jatauba-pe",
+   "nome": "Secretaria Municipal de Saúde de Jataúba",
+   "uf": "PE",
+   "vagas": "13",
+   "salario": "R$ 1.621,00",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoesAte": "2026-12-15",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-29"
+  },
+  {
+   "id": "pci-ibge-abre-processo-seletivo-com-27-279-vagas-para-recenseador",
+   "titulo": "| IBGE abre processo seletivo com 27.279 vagas para recenseador",
+   "uf": "",
+   "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+   "fonte": "pci",
+   "tipo": "noticia",
+   "visto": "2026-11-29"
+  },
+  {
+   "id": "estrategia-concurso-curitiba-banca-fafipa",
+   "titulo": "Concurso Curitiba – Banca FAFIPA",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-curitiba-banca-fafipa/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-11-29"
+  },
+  {
+   "id": "estrategia-simulado-especial-para-o-concurso-transpetro-2026",
+   "titulo": "Simulado Especial para o Concurso Transpetro 2026!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-simulado-final/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-11-29"
+  },
+  {
+   "id": "estrategia-processos-de-gestao-de-pessoas-conceitos-etapas-e-bizu-dramma-para-concursos",
+   "titulo": "Processos de Gestão de Pessoas: conceitos, etapas e bizu DRAMMA para concursos",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/processos-gestao-pessoas-conceitos-etapas-bizu/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-11-29"
+  },
   {
    "id": "pci-secretaria-municipal-de-saude-de-goiana-pe",
    "nome": "Secretaria Municipal de Saúde de Goiana",
@@ -348,33 +399,6 @@
    "visto": "2026-11-28"
   },
   {
-   "id": "estrategia-concurso-pm-ac-contrato-assinado-com-o-idecan",
-   "titulo": "Concurso PM AC: contrato assinado com o IDECAN",
-   "uf": "AC",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-acre/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-pm-ac-serao-232-vagas-para-soldado",
-   "titulo": "Concurso PM AC: serão 232 vagas para Soldado",
-   "uf": "AC",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-ac-2027-vagas-sao-alteradas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-questoes-de-concurso-pratique-com-questoes-de-concursos",
-   "titulo": "Questões de Concurso: pratique com questões de concursos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/questoes-de-concurso/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
    "id": "pci-prefeitura-de-lagoa-do-barro-do-piaui-pi",
    "nome": "Prefeitura de Lagoa do Barro do Piauí",
    "uf": "PI",
@@ -427,21 +451,6 @@
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-11-27"
-  },
-  {
-   "id": "pci-ibge-fundacao-instituto-brasileiro-de-geografia-e-estatistica-ba",
-   "nome": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-   "uf": "BA",
-   "vagas": "27279",
-   "salario": "R$ 4.370,00",
-   "niveis": [
-    "Fundamental"
-   ],
-   "inscricoesAte": "2026-11-30",
-   "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-26"
   },
   {
    "id": "pci-prefeitura-de-monsenhor-gil-pi",
