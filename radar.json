@@ -1,32 +1,212 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-11-30",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-11-29",
-   "n": 88
+   "ok": "2026-11-30",
+   "n": 90
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-11-29",
+   "ok": "2026-11-30",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-11-29",
+   "ok": "2026-11-30",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-11-29",
-   "n": 40
+   "ok": "2026-11-30",
+   "n": 5
   }
  },
  "itens": [
+  {
+   "id": "pci-prefeitura-de-riachao-das-neves-ba",
+   "nome": "Prefeitura de Riachão das Neves",
+   "uf": "BA",
+   "vagas": "117",
+   "salario": "R$ 5.789,60",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-02",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-117-vagas-na-area-da-saude",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-secretaria-municipal-de-educacao-de-quijingue-ba",
+   "nome": "Secretaria Municipal de Educação de Quijingue",
+   "uf": "BA",
+   "vagas": "45",
+   "salario": "",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-04",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quijingue-ba-abre-selecao-interna-com-45-vagas-para-gestao-escolar",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-hri-hospital-regional-de-itapipoca-ce",
+   "nome": "HRI - Hospital Regional de Itapipoca",
+   "uf": "CE",
+   "vagas": "1",
+   "salario": "R$ 5.616,89",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-04",
+   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-processo-seletivo-para-o-hospital-regional-de-itapipoca",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-secretaria-municipal-de-assistencia-social-infancia-mulher-e-direitos-humanos-al",
+   "nome": "Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos",
+   "uf": "AL",
+   "vagas": "1",
+   "salario": "R$ 2.200,00",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-09",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-assistencia-social-de-delmiro-gouveia-al-abre-selecao-para-pedagogo",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-secretaria-municipal-da-saude-de-senador-pompeu-ce",
+   "nome": "Secretaria Municipal da Saúde de Senador Pompeu",
+   "uf": "CE",
+   "vagas": "",
+   "salario": "R$ 13.314,02",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-09",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-saude-de-senador-pompeu-ce-abre-processo-seletivo-para-diversos-cargos",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-prefeitura-de-cordeiros-ba",
+   "nome": "Prefeitura de Cordeiros",
+   "uf": "BA",
+   "vagas": "22",
+   "salario": "R$ 3.242,00",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoesAte": "2026-12-10",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiros-ba-abre-selecao-com-22-vagas-para-agentes-de-saude",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-aeda-autarquia-educacional-do-araripe-pe",
+   "nome": "AEDA - Autarquia Educacional do Araripe",
+   "uf": "PE",
+   "vagas": "51",
+   "salario": "R$ 1.907,40",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-11",
+   "link": "https://www.pciconcursos.com.br/noticias/aeda-pe-abre-processo-seletivo-com-51-vagas-e-salarios-de-ate-1907",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-prefeitura-de-senador-pompeu-ce",
+   "nome": "Prefeitura de Senador Pompeu",
+   "uf": "CE",
+   "vagas": "",
+   "salario": "R$ 1.764,00",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoesAte": "2026-12-16",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senador-pompeu-ce-abre-selecao-para-cargos-na-area-da-educacao",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-prefeitura-de-santana-do-acarau-ce",
+   "nome": "Prefeitura de Santana do Acaraú",
+   "uf": "CE",
+   "vagas": "168",
+   "salario": "R$ 5.651,22",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-04",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "pci-ufms-ms-abre-concurso-publico-para-tecnicos-administrativos-em-educacao-com-vaga",
+   "titulo": "| UFMS - MS abre Concurso Público para técnicos-administrativos em educação com vagas em várias cidades",
+   "uf": "MS",
+   "link": "https://www.pciconcursos.com.br/noticias/ufms-ms-abre-concurso-publico-para-tecnicos-administrativos-em-educacao-com-vagas-em-varias-cidades",
+   "fonte": "pci",
+   "tipo": "noticia",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "estrategia-concursos-abertos-milhares-de-vagas-e-iniciais-de-ate-r-32-mil",
+   "titulo": "Concursos Abertos: milhares de vagas e iniciais de até R$ 32 mil",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-abertos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "estrategia-concursos-2026-mais-de-160-mil-vagas-salarios-de-ate-r-30-mil",
+   "titulo": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-2026/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-11-30"
+  },
+  {
+   "id": "estrategia-concursos-sudeste-os-editais-previstos-nos-proximos-meses",
+   "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sudeste/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-11-30"
+  },
   {
    "id": "pci-secretaria-municipal-de-saude-de-jatauba-pe",
    "nome": "Secretaria Municipal de Saúde de Jataúba",
@@ -48,33 +228,6 @@
    "uf": "",
    "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
    "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-11-29"
-  },
-  {
-   "id": "estrategia-concurso-curitiba-banca-fafipa",
-   "titulo": "Concurso Curitiba – Banca FAFIPA",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-curitiba-banca-fafipa/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-29"
-  },
-  {
-   "id": "estrategia-simulado-especial-para-o-concurso-transpetro-2026",
-   "titulo": "Simulado Especial para o Concurso Transpetro 2026!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-simulado-final/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-29"
-  },
-  {
-   "id": "estrategia-processos-de-gestao-de-pessoas-conceitos-etapas-e-bizu-dramma-para-concursos",
-   "titulo": "Processos de Gestão de Pessoas: conceitos, etapas e bizu DRAMMA para concursos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/processos-gestao-pessoas-conceitos-etapas-bizu/",
-   "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-11-29"
   },
@@ -147,253 +300,10 @@
    "visto": "2026-11-28"
   },
   {
-   "id": "estrategia-concurso-seplag-rj-orientacoes-para-as-provas",
-   "titulo": "Concurso Seplag RJ: orientações para as provas",
-   "uf": "RJ",
-   "link": "https://concursos.estrategia.com/portal/concurso-seplag-rj-orientacoes-para-as-provas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-mogi-guacu-sp-salarios-de-ate-r-6-3-mil",
-   "titulo": "Concurso Mogi Guaçu SP: salários de até R$ 6,3 mil",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-mogi-guacu/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-cvm-119-vagas-solicitadas-para-agente-executivo",
-   "titulo": "Concurso CVM: 119 vagas solicitadas para Agente Executivo",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-cvm/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-susep-novo-edital-solicitado-para-nivel-medio",
-   "titulo": "Concurso SUSEP: novo edital solicitado para nível médio!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-susep/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-ministerio-da-saude-saiu-edital-com-759-vagas",
-   "titulo": "Concurso Ministério da Saúde: saiu edital com 759 vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ministerio-da-saude/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-fiocruz-mais-de-100-nomeacoes-divulgadas",
-   "titulo": "Concurso Fiocruz: mais de 100 nomeações divulgadas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-fiocruz/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-icmbio-novas-nomeacoes-divulgadas",
-   "titulo": "Concurso ICMBio: novas nomeações divulgadas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-icmbio/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-ibama-novos-chamamentos-em-breve",
-   "titulo": "Concurso IBAMA: novos chamamentos em breve!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ibama/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
    "id": "estrategia-concursos-nordeste-oportunidades-atualizadas-para-a-regiao",
    "titulo": "Concursos Nordeste: oportunidades ATUALIZADAS para a região",
    "uf": "",
    "link": "https://concursos.estrategia.com/portal/concursos-nordeste/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concursos-bahia-confira-as-vagas-e-editais-para-2026",
-   "titulo": "Concursos Bahia: confira as vagas e editais para 2026!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-bahia/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concursos-fiscais-2026-salarios-acima-dos-r-30-mil",
-   "titulo": "Concursos Fiscais 2026: salários acima dos R$ 30 mil!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-fiscais/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-sefaz-ba-cegranrio-e-a-banca-edital-em-novembro",
-   "titulo": "Concurso Sefaz BA: Cegranrio é a banca; edital em novembro!",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-ba/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concursos-federais-mais-536-nomeacoes-para-7-orgaos",
-   "titulo": "Concursos federais: mais 536 nomeações para 7 órgãos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-federais-2027-nomeacoes-para-7-orgaos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-sefaz-ba-saiu-o-resumo-da-dispensa",
-   "titulo": "Concurso Sefaz BA: saiu o resumo da dispensa",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-ba-saiu-o-resumo-da-dispensa/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-receita-federal-conteudo-divulgado-e-retificado",
-   "titulo": "Concurso Receita Federal: conteúdo divulgado é retificado",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-receita-federal-conteudo-programatico-retificado-para-auditor/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concursos-educacao-2027-mais-de-35-mil-vagas-previstas-o-que-estudar",
-   "titulo": "Concursos Educação 2027: mais de 35 mil vagas previstas; o que estudar?",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-educacao-2027-o-que-estudar/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-alepa-2026-editais-publicados-ate-r-10-3-mil",
-   "titulo": "Concurso ALEPA 2026: editais publicados; até R$ 10,3 mil",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-alepa/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-alepa-sao-mais-de-28-mil-inscritos",
-   "titulo": "Concurso ALEPA: são mais de 28 mil inscritos!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-alepa-mais-de-28-mil-inscritos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-agua-branca-pb-editais-suspensos",
-   "titulo": "Concurso Água Branca PB: editais suspensos!",
-   "uf": "PB",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-agua-branca-pb/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-unificado-maranhao-veja-os-orgaos-do-primeiro-edital",
-   "titulo": "Concurso Unificado Maranhão: veja os órgãos do primeiro edital",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-maranhao-orgaos-primeiro-edital/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concursos-norte-muitas-vagas-para-a-regiao-em-2026-confira",
-   "titulo": "Concursos Norte: muitas vagas para a região em 2026. Confira!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-norte/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concursos-acre-atualizado-vagas-previstas-em-2026",
-   "titulo": "Concursos Acre: ATUALIZADO! Vagas previstas em 2026",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-ac/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-pc-pr-resultado-definitivo-da-prova-e-divulgado",
-   "titulo": "Concurso PC PR: resultado definitivo da prova é divulgado!",
-   "uf": "PR",
-   "link": "https://concursos.estrategia.com/portal/concurso-policia-civil-pr/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-unificado-ma-novos-editais-na-proxima-semana",
-   "titulo": "Concurso Unificado MA: novos editais na próxima semana!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-ma-novos-editais-na-proxima-semana/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-pmpr-2027-fgv-e-a-banca-serao-mil-vagas",
-   "titulo": "Concurso PMPR 2027: FGV é a banca; serão mil vagas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-pr-2027-banca-definida/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-pmpr-2026-fgv-e-a-banca-serao-mil-vagas",
-   "titulo": "Concurso PMPR 2026: FGV é a banca; serão mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-pr/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-bujaru-pa-e-suspenso-por-decisao-judicial",
-   "titulo": "Concurso Bujaru PA é suspenso por decisão judicial",
-   "uf": "PA",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-bujaru/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-28"
-  },
-  {
-   "id": "estrategia-concurso-bombeiro-ac-idecan-e-a-banca-edital-iminente",
-   "titulo": "Concurso Bombeiro AC: IDECAN é a banca; edital iminente!",
-   "uf": "AC",
-   "link": "https://concursos.estrategia.com/portal/concurso-bombeiro-ac/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-11-28"
@@ -441,15 +351,6 @@
    "link": "https://www.pciconcursos.com.br/noticias/pmpb-pb-abre-concurso-publico-para-o-quadro-de-oficiais-com-30-vagas",
    "fonte": "pci",
    "tipo": "inscricoes",
-   "visto": "2026-11-27"
-  },
-  {
-   "id": "estrategia-concursos-policia-militar-2026-editais-e-ultimas-noticias",
-   "titulo": "Concursos Polícia Militar 2026: editais e últimas notícias!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-policia-militar/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
    "visto": "2026-11-27"
   },
   {
@@ -531,69 +432,6 @@
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
    "fonte": "pci",
    "tipo": "inscricoes",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-concursos-2027-confira-desde-ja-as-oportunidades-previstas",
-   "titulo": "Concursos 2027: confira desde já as oportunidades previstas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-concurso-receita-federal-fgv-e-a-banca-edital-iminente",
-   "titulo": "Concurso Receita Federal: FGV é a banca; edital iminente!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-receita-federal/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-concurso-unificado-ma-edital-publicado-com-2-3-mil-vagas",
-   "titulo": "Concurso Unificado MA: edital publicado com 2,3 mil vagas!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-concurso-transpetro-mais-de-400-mil-inscritos-provas-em-6-12",
-   "titulo": "Concurso Transpetro: mais de 400 mil inscritos; provas em 6/12!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-transpetro/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-cnu-2027-nova-edicao-e-prevista-com-ate-3-mil-vagas",
-   "titulo": "CNU 2027: nova edição é prevista com até 3 mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-nacional-unificado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-concurso-prf-estudo-projeta-13-mil-vagas-e-autorizacao-em-2027",
-   "titulo": "Concurso PRF: estudo projeta 13 mil vagas e autorização em 2027",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-prf-estudo-novos-policiais-autorizacao-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-11-26"
-  },
-  {
-   "id": "estrategia-concursos-abertos-de-prefeituras-mais-de-40-editais",
-   "titulo": "Concursos Abertos de Prefeituras: mais de 40 editais",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-abertos-prefeituras/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
    "visto": "2026-11-26"
   },
   {
@@ -753,82 +591,6 @@
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-11-21"
-  },
-  {
-   "id": "pci-prefeitura-de-formosa-do-rio-preto-ba",
-   "nome": "Prefeitura de Formosa do Rio Preto",
-   "uf": "BA",
-   "vagas": "68",
-   "salario": "R$ 1.808,33",
-   "niveis": [],
-   "inscricoesAte": "2026-11-29",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-rio-preto-ba-abre-processo-seletivo-para-profissionais-da-saude",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
-  },
-  {
-   "id": "pci-conscensul-consorcio-publico-da-regiao-sertao-centro-sul-ce",
-   "nome": "CONSCENSUL - Consórcio Público da Região Sertão Centro Sul",
-   "uf": "CE",
-   "vagas": "9",
-   "salario": "R$ 5.500,00",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-11-29",
-   "link": "https://www.pciconcursos.com.br/noticias/conscensul-ce-abre-concurso-publico-com-vagas-de-nivel-superior-em-lavras-da-mangabeira",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
-  },
-  {
-   "id": "pci-ifce-instituto-federal-de-educacao-ciencia-e-tecnologia-do-ceara-ce",
-   "nome": "IFCE - Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
-   "uf": "CE",
-   "vagas": "1",
-   "salario": "R$ 8.340,33",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-11-29",
-   "link": "https://www.pciconcursos.com.br/noticias/ifce-abre-selecao-para-professor-substituto-de-lingua-portuguesa-em-tiangua",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
-  },
-  {
-   "id": "pci-camara-de-areia-pb",
-   "nome": "Câmara de Areia",
-   "uf": "PB",
-   "vagas": "4",
-   "salario": "R$ 1.621,00",
-   "niveis": [
-    "Fundamental",
-    "Médio"
-   ],
-   "inscricoesAte": "2026-11-29",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-areia-pb-abre-concurso-para-auxiliar-de-servicos-gerais-e-auxiliar-administrativo",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
-  },
-  {
-   "id": "pci-prefeitura-de-serra-grande-pb",
-   "nome": "Prefeitura de Serra Grande",
-   "uf": "PB",
-   "vagas": "41",
-   "salario": "R$ 3.651,00",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-11-29",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
   },
   {
    "id": "pci-ifpb-instituto-federal-de-educacao-ciencia-e-tecnologia-da-paraiba-pb",
@@ -1396,15 +1158,6 @@
    "titulo": "| Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação",
    "uf": "GO",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
-   "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-11-20"
-  },
-  {
-   "id": "pci-ufms-abre-concurso-publico-para-cargos-tecnico-administrativos-em-educacao",
-   "titulo": "| UFMS abre concurso público para cargos técnico-administrativos em educação",
-   "uf": "",
-   "link": "https://www.pciconcursos.com.br/noticias/ufms-abre-concurso-publico-para-cargos-tecnico-administrativos-em-educacao",
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-11-20"
