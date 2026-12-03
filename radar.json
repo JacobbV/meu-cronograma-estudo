@@ -1,32 +1,378 @@
 {
- "atualizado": "2026-12-02",
+ "atualizado": "2026-12-03",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-02",
-   "n": 87
+   "ok": "2026-12-03",
+   "n": 88
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-02",
+   "ok": "2026-12-03",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-02",
+   "ok": "2026-12-03",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-02",
+   "ok": "2026-12-03",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "pci-sme-secretaria-municipal-de-educacao-de-arapiraca-al",
+   "nome": "SME - Secretaria Municipal de Educação de Arapiraca",
+   "uf": "AL",
+   "vagas": "750",
+   "salario": "R$ 3.206,64",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-04",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-arapiraca-al-abre-750-vagas-imediatas",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "pci-prefeitura-de-ipecaeta-ba",
+   "nome": "Prefeitura de Ipecaetá",
+   "uf": "BA",
+   "vagas": "156",
+   "salario": "R$ 2.565,33",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-09",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ipecaeta-ba-abre-selecao-com-156-vagas-na-educacao",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "pci-dpe-rn-defensoria-publica-do-estado-do-rio-grande-do-norte-rn",
+   "nome": "DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte",
+   "uf": "RN",
+   "vagas": "10",
+   "salario": "R$ 32.379,22",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-13",
+   "link": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-dpdf-inscricoes-comecam-hoje-03-12",
+   "titulo": "Concurso DPDF: inscrições começam HOJE (03/12)!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-dpdf-inscricoes-abertas-2/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-dpdf-inscricoes-abertas-7-vagas-700-cr",
+   "titulo": "Concurso DPDF: inscrições abertas! 7 vagas + 700 CR!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-dpdf/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-sme-sao-felix-do-araguaia-provas-em-dezembro",
+   "titulo": "Concurso SME São Félix do Araguaia: provas em dezembro",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-sme-sao-felix-do-araguaia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-usp-provas-em-13-de-dezembro-ganhe-ate-r-11-mil",
+   "titulo": "Concurso USP: provas em 13 de dezembro; ganhe até R$ 11 mil",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-usp/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concursos-educacao-2027-orcamento-preve-19-4-mil-vagas",
+   "titulo": "Concursos Educação 2027: Orçamento prevê 19,4 mil vagas!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-educacao/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-edital-ifg-publicado-com-63-vagas-para-ebtt",
+   "titulo": "Edital IFG: publicado com 63 vagas para EBTT",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-ifg-ebtt-edital-publicado/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-ifg-inscricoes-abertas-tae",
+   "titulo": "Concurso IFG: inscrições abertas TAE",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-ifg/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concursos-seguranca-pb-nivel-superior-para-soldado-e-oficial",
+   "titulo": "Concursos Segurança PB: nível superior para Soldado e Oficial",
+   "uf": "PB",
+   "link": "https://concursos.estrategia.com/portal/concursos-seguranca-pb-nivel-superior-exigido-para-soldado-e-oficial/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-pm-pb-edital-oferece-30-vagas-para-o-cfo-2027",
+   "titulo": "Concurso PM PB: edital oferece 30 vagas para o CFO 2027",
+   "uf": "PB",
+   "link": "https://concursos.estrategia.com/portal/concurso-pm-pb/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-bombeiro-pb-2027-20-vagas-para-oficial-inscreva-se",
+   "titulo": "Concurso Bombeiro PB 2027: 20 vagas para Oficial; inscreva-se",
+   "uf": "PB",
+   "link": "https://concursos.estrategia.com/portal/concurso-bombeiro-pb/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-ibitinga-sp-veja-os-gabaritos-preliminares",
+   "titulo": "Concurso Ibitinga SP: veja os gabaritos preliminares!",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-ibitinga/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-camara-de-trindade-gabarito-definitivo",
+   "titulo": "Concurso Câmara de Trindade: gabarito definitivo!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-camara-de-trindade-go/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-anpd-2027-contrato-e-divulgado-edital-iminente",
+   "titulo": "Concurso ANPD 2027: contrato é divulgado; edital iminente!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-anpd-2027-contrato-divulgado/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concursos-mps-ampliadas-cotas-para-pessoas-pretas",
+   "titulo": "Concursos MPs: ampliadas cotas para pessoas pretas",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-mps-2027-cotas-ampliadas/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-guarda-de-guarulhos-provas-aplicadas-em-29-11",
+   "titulo": "Concurso Guarda de Guarulhos: provas aplicadas em 29/11!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-guarda-de-guarulhos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-gcm-monte-mor-sp-inicial-de-r-3-4-mil",
+   "titulo": "Concurso GCM Monte Mor SP: inicial de R$ 3,4 mil!",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-gcm-monte-mor-sp/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-prefeitura-guarulhos-sp-novo-edital-publicado",
+   "titulo": "Concurso Prefeitura Guarulhos SP: novo edital publicado!",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-guarulhos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-tce-ma-veja-sugestoes-de-recursos-para-auditor",
+   "titulo": "Concurso TCE MA: veja sugestões de recursos para Auditor",
+   "uf": "MA",
+   "link": "https://concursos.estrategia.com/portal/concurso-tce-ma-sugestoes-de-recursos-para-auditor/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-sme-santos-veja-todos-os-gabaritos",
+   "titulo": "Concurso SME Santos: veja todos os gabaritos!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-sme-santos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-iss-guarulhos-resultado-final-e-homologado",
+   "titulo": "Concurso ISS Guarulhos: resultado final é homologado",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-iss-guarulhos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-noticias-sobre-edital-de-2-de-dezembro-de-2026",
+   "titulo": "Notícias sobre edital de 2º de dezembro de 2026",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-pss-sao-caetano-pe-edital-oferece-204-vagas-para-professores",
+   "titulo": "PSS São Caetano (PE): edital oferece 204 vagas para professores!",
+   "uf": "PE",
+   "link": "https://concursos.estrategia.com/portal/pss-sao-caetano/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-pf-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso PF 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-pf-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-cnu-ultimas-noticias-e-situacao-hoje-do-enem-dos-concursos",
+   "titulo": "CNU: últimas notícias e situação HOJE do ENEM dos Concursos",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/cnu-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-tj-rj-ultimas-noticias-e-situacao-atual",
+   "titulo": "Concurso TJ RJ: últimas notícias e situação atual",
+   "uf": "RJ",
+   "link": "https://concursos.estrategia.com/portal/concurso-tj-rj-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-tj-sp-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso TJ SP 2026: últimas notícias e situação hoje",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-tj-sp-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-inss-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso INSS 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-inss-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-ebserh-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso EBSERH 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-ebserh-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-petrobras-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso Petrobras 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-petrobras-2026-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-ibge-2027-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso IBGE 2027: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-ibge-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-correios-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso Correios 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-correios-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-banco-do-brasil-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso Banco do Brasil 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-banco-do-brasil-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
+  {
+   "id": "estrategia-concurso-prf-2026-ultimas-noticias-e-situacao-hoje",
+   "titulo": "Concurso PRF 2026: últimas notícias e situação hoje",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-prf-ultimas-noticias/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-03"
+  },
   {
    "id": "pci-prefeitura-de-alto-do-rodrigues-rn",
    "nome": "Prefeitura de Alto do Rodrigues",
@@ -140,6 +486,15 @@
    "visto": "2026-12-02"
   },
   {
+   "id": "estrategia-concursos-2027-confira-desde-ja-as-oportunidades-previstas",
+   "titulo": "Concursos 2027: confira desde já as oportunidades previstas!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-2027/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-02"
+  },
+  {
    "id": "estrategia-concurso-unificado-ma-editais-publicados-com-2-7-mil-vagas",
    "titulo": "Concurso Unificado MA: editais publicados com 2,7 mil vagas!",
    "uf": "MA",
@@ -176,46 +531,10 @@
    "visto": "2026-12-02"
   },
   {
-   "id": "estrategia-concursos-2027-confira-desde-ja-as-oportunidades-previstas",
-   "titulo": "Concursos 2027: confira desde já as oportunidades previstas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
    "id": "estrategia-concurso-prf-estudo-projeta-13-mil-vagas-e-autorizacao-em-2027",
    "titulo": "Concurso PRF: estudo projeta 13 mil vagas e autorização em 2027",
    "uf": "",
    "link": "https://concursos.estrategia.com/portal/concurso-prf-estudo-novos-policiais-autorizacao-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-seduc-pa-veja-as-sugestoes-de-recursos",
-   "titulo": "Concurso Seduc PA: veja as sugestões de recursos",
-   "uf": "PA",
-   "link": "https://concursos.estrategia.com/portal/concurso-seduc-pa-2027-sugestoes-de-recursos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-trt-pr-grupo-de-trabalho-formado-para-novo-edital",
-   "titulo": "Concurso TRT PR: Grupo de Trabalho formado para novo edital",
-   "uf": "PR",
-   "link": "https://concursos.estrategia.com/portal/concurso-trt-pr/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-trt-pr-grupo-de-trabalho-formado",
-   "titulo": "Concurso TRT PR: grupo de trabalho formado!",
-   "uf": "PR",
-   "link": "https://concursos.estrategia.com/portal/concurso-trt-pr-grupo-de-trabalho-formado-2027/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-02"
@@ -228,293 +547,6 @@
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-anpd-contrato-com-a-banca-cebraspe-e-assinado",
-   "titulo": "Concurso ANPD: contrato com a banca Cebraspe é assinado",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-anpd-2026-contrato-cebraspe-assinado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-prf-novo-edital-previsto-para-2027-13-mil-vagas",
-   "titulo": "Concurso PRF: NOVO EDITAL previsto para 2027; 13 mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-prf/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concursos-abertos-as-provas-confirmadas-nos-proximos-meses",
-   "titulo": "Concursos abertos: as provas confirmadas nos próximos meses",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-abertos-principais-provas-marcadas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-fieb-barueri-sp-indec-e-a-banca-ate-r-11-9-mil",
-   "titulo": "Concurso FIEB Barueri (SP): INDEC é a banca; até R$ 11,9 mil",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-fieb-barueri/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-noticias-sobre-edital-de-1-de-dezembro-de-2026",
-   "titulo": "Notícias sobre edital de 1º de dezembro de 2026",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-fase-ma-2027-edital-publicado-com-100-vagas",
-   "titulo": "Concurso FASE MA 2027: edital publicado com 100 vagas!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-fase-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-sms-salvador-novo-edital-autorizado-veja-aqui",
-   "titulo": "Concurso SMS Salvador: novo edital autorizado; veja aqui!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-sms-salvador/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-tatui-sairam-os-gabaritos",
-   "titulo": "Concurso Prefeitura de Tatuí: saíram os gabaritos!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-tatui/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-jaboticabal-sp-salarios-ate-r-8-5-mil",
-   "titulo": "Concurso Jaboticabal SP: salários até R$ 8,5 mil!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-jaboticabal/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-aged-ma-saiu-edital-com-132-vagas",
-   "titulo": "Concurso AGED MA: saiu edital com 132 vagas",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-aged-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-conciliar-os-estudos-para-concursos-conheca-os-riscos-da-pratica",
-   "titulo": "Conciliar os estudos para concursos: conheça os riscos da prática",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/estudar-para-varios-concursos-2/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-gestao-governamental-ap-gabaritos-dos-dias-de-prova",
-   "titulo": "Concurso Gestão Governamental AP: gabaritos dos dias de prova",
-   "uf": "AP",
-   "link": "https://concursos.estrategia.com/portal/concurso-gestao-governamental-ap/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-iprev-ma-saiu-edital-ate-r-11-6-mil",
-   "titulo": "Concurso Iprev MA: saiu edital; até R$ 11,6 mil!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-iprev-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-sema-ma-publicado-com-110-vagas-e-iniciais-de-r-6-mil",
-   "titulo": "Concurso Sema MA publicado com 110 vagas e iniciais de R$ 6 mil!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-sema-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-saiu-2-edital-concurso-unificado-maranhao-sao-446-vagas",
-   "titulo": "SAIU 2º Edital Concurso Unificado Maranhão; são 446 vagas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-maranhao-edital-2-publicado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-detran-ma-publicado-com-85-vagas",
-   "titulo": "Concurso Detran MA PUBLICADO com 85 vagas",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-detran-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-itupeva-sp-inscricoes-abertas",
-   "titulo": "Concurso Prefeitura de Itupeva SP: inscrições abertas!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-itupeva-sp/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-taquarituba-sp-gabaritos-do-primeiro-dia-de-prova",
-   "titulo": "Concurso Taquarituba SP: gabaritos do primeiro dia de prova",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-taquarituba/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-caer-rr-e-suspenso-pela-justica-federal",
-   "titulo": "Concurso CAER RR é suspenso pela Justiça Federal!",
-   "uf": "RR",
-   "link": "https://concursos.estrategia.com/portal/concurso-caer-rr/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-transpetro-locais-de-prova-ja-estao-disponiveis",
-   "titulo": "Concurso Transpetro: locais de prova já estão disponíveis",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-cartao-de-confirmacao/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-embu-das-artes-sp-edital-oferece-94-vagas",
-   "titulo": "Concurso Embu das Artes SP: edital oferece 94 vagas!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-embu-das-artes/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-crq-9-pr-provas-aplicadas-e-gabaritos-divulgados",
-   "titulo": "Concurso CRQ 9 (PR): provas aplicadas e gabaritos divulgados",
-   "uf": "PR",
-   "link": "https://concursos.estrategia.com/portal/concurso-crq-9/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concursos-federais-2027-panorama-dos-proximos-editais",
-   "titulo": "Concursos Federais 2027: panorama dos próximos editais",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-federais/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-emater-mg-gabaritos-preliminares-divulgados",
-   "titulo": "Concurso EMATER MG: gabaritos preliminares divulgados!",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-emater-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concursos-maranhao-2027-atualizado-vagas-e-editais-previstos",
-   "titulo": "Concursos Maranhão 2027: ATUALIZADO! Vagas e editais previstos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concursos-ambientais-editais-abertos-e-vagas-previstas",
-   "titulo": "Concursos Ambientais: editais abertos e vagas previstas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-ambientais/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-carapicuiba-sp-confira-os-gabaritos-da-prova",
-   "titulo": "Concurso Carapicuíba SP: confira os gabaritos da prova!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-carapicuiba/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-santana-do-acarau-ce-edital-publicado-168-vagas",
-   "titulo": "Concurso Santana do Acaraú CE: edital publicado; 168 vagas!",
-   "uf": "CE",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-santana-do-acarau/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-gcm-costa-rica-ms-edital-publicado",
-   "titulo": "Concurso GCM Costa Rica MS: edital publicado!",
-   "uf": "MS",
-   "link": "https://concursos.estrategia.com/portal/concurso-gcm-costa-rica-ms/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concursos-abertos-de-prefeituras-mais-de-40-editais",
-   "titulo": "Concursos Abertos de Prefeituras: mais de 40 editais",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-abertos-prefeituras/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "pci-prefeitura-de-riachao-das-neves-ba",
-   "nome": "Prefeitura de Riachão das Neves",
-   "uf": "BA",
-   "vagas": "117",
-   "salario": "R$ 5.789,60",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-02",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-117-vagas-na-area-da-saude",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-30"
   },
   {
    "id": "pci-secretaria-municipal-de-educacao-de-quijingue-ba",
