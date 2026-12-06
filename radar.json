@@ -1,32 +1,86 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-06",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-05",
-   "n": 96
+   "ok": "2026-12-06",
+   "n": 95
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-05",
+   "ok": "2026-12-06",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-05",
+   "ok": "2026-12-06",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-05",
+   "ok": "2026-12-06",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "estrategia-concurso-transpetro-confira-os-comentarios-sobre-a-prova",
+   "titulo": "Concurso Transpetro: confira os comentários sobre a prova!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-comentarios-de-prova/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-06"
+  },
+  {
+   "id": "estrategia-concurso-pc-ba-2026-gabarito-extraoficial-investigador",
+   "titulo": "Concurso PC BA 2026: gabarito extraoficial – investigador",
+   "uf": "BA",
+   "link": "https://concursos.estrategia.com/portal/concurso-pc-ba-2026-gabarito-extraoficial-investigador/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-06"
+  },
+  {
+   "id": "estrategia-concurso-pc-ba-2026-gabarito-extraoficial-escrivao",
+   "titulo": "Concurso PC BA 2026: gabarito extraoficial – escrivão",
+   "uf": "BA",
+   "link": "https://concursos.estrategia.com/portal/concurso-pc-ba-2026-gabarito-extraoficial-escrivao/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-06"
+  },
+  {
+   "id": "estrategia-concurso-sefaz-al-2026-simulado-final-para-auditor-fiscal",
+   "titulo": "Concurso Sefaz AL 2026: Simulado Final para Auditor Fiscal",
+   "uf": "AL",
+   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-al-simulado-final-2026/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-06"
+  },
+  {
+   "id": "estrategia-concursos-2026-mais-de-160-mil-vagas-salarios-de-ate-r-30-mil",
+   "titulo": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-2026/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-06"
+  },
+  {
+   "id": "estrategia-concursos-sudeste-os-editais-previstos-nos-proximos-meses",
+   "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sudeste/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-06"
+  },
   {
    "id": "estrategia-concurso-receita-federal-edital-em-dezembro",
    "titulo": "Concurso Receita Federal: EDITAL em dezembro!",
@@ -257,51 +311,6 @@
    "titulo": "Concursos Fiscais 2026: salários acima dos R$ 30 mil!",
    "uf": "",
    "link": "https://concursos.estrategia.com/portal/concursos-fiscais/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-05"
-  },
-  {
-   "id": "estrategia-concursos-rn-tudo-sobre-as-vagas-previstas-para-2027",
-   "titulo": "Concursos RN: tudo sobre as vagas previstas para 2027!",
-   "uf": "RN",
-   "link": "https://concursos.estrategia.com/portal/concursos-rn/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-05"
-  },
-  {
-   "id": "estrategia-concurso-iss-natal-novo-edital-no-radar-apos-quase-20-anos",
-   "titulo": "Concurso ISS Natal: novo edital no radar após quase 20 anos!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-iss-natal/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-05"
-  },
-  {
-   "id": "estrategia-concurso-iss-natal-novo-edital-anunciado",
-   "titulo": "Concurso ISS Natal: novo edital anunciado!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-iss-natal-novo-edital-anunciado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-05"
-  },
-  {
-   "id": "estrategia-concurso-guarda-de-goiania-edital-em-breve-com-500-vagas",
-   "titulo": "Concurso Guarda de Goiânia: edital em breve com 500 vagas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-guarda-de-goiania/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-05"
-  },
-  {
-   "id": "estrategia-concurso-gcm-goiania-prefeito-confirma-500-vagas",
-   "titulo": "Concurso GCM Goiânia: prefeito confirma 500 vagas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-gcm-goiania-vagas-anunciadas/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-05"
@@ -553,15 +562,6 @@
    "visto": "2026-12-04"
   },
   {
-   "id": "estrategia-concursos-bahia-confira-as-vagas-e-editais-para-2026",
-   "titulo": "Concursos Bahia: confira as vagas e editais para 2026!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-bahia/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-04"
-  },
-  {
    "id": "pci-prefeitura-de-ipecaeta-ba",
    "nome": "Prefeitura de Ipecaetá",
    "uf": "BA",
@@ -676,15 +676,6 @@
    "titulo": "| PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado",
    "uf": "SP",
    "link": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
-   "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "pci-mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
-   "titulo": "| Mobi-Rio - RJ abre processo seletivo com 100 vagas para motorista Padron",
-   "uf": "RJ",
-   "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-12-02"
@@ -1189,22 +1180,6 @@
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-11-21"
-  },
-  {
-   "id": "pci-camara-de-petrolina-pe",
-   "nome": "Câmara de Petrolina",
-   "uf": "PE",
-   "vagas": "17",
-   "salario": "R$ 8.561,42",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-05",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
   },
   {
    "id": "pci-prefeitura-de-boa-viagem-ce",
