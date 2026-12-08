@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## v4.16.0 · 08/12/2026
+- **Nova aba "Novidades"**: resumo da semana dentro do app, sem e-mail. Traz a saudação com o seu nome, contadores (inscrições abertas e novas na semana), "Fecha em breve", novas inscrições do radar (com PE e PB primeiro e botão para montar o cronograma), notícias, as próximas datas do concurso e uma dica de estudo que muda toda semana (com botão "Outra dica"). Tem filtro por estado.
+- Um ponto vermelho aparece na aba uma vez por semana, até você abrir. Nada de pop-up.
+- Com 7 ou mais abas, os nomes da barra inferior diminuíram um pouco para caber no celular.
+
 ## v4.15.1 · 21/11/2026
 - **Corrigido** o bloco "Alternativa por alternativa": o texto das alternativas erradas aparecia sobreposto (conflito de classe CSS). Agora cada alternativa ocupa sua linha, sem cobrir nada.
 - **Fontes proporcionais**: o enunciado fica um pouco maior que as alternativas e, ao usar A− / A+, os dois crescem e diminuem juntos, no mesmo passo.
