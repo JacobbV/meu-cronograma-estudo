@@ -19,8 +19,8 @@ self.addEventListener('fetch', e => {
     e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(e.request, cp)); return res; })));
     return;
   }
-  // O resto do app: rede primeiro (pega a versão nova), cache se estiver sem internet.
-  e.respondWith(fetch(e.request).then(r => { const cp = r.clone(); caches.open(C).then(c => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request)));
+  // O resto do app: rede primeiro (pega a versão nova, sempre revalidando: o GitHub Pages guarda 10 minutos no cache do navegador), cache se estiver sem internet.
+  e.respondWith(fetch(e.request, {cache:'no-cache'}).then(r => { const cp = r.clone(); caches.open(C).then(c => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request)));
 });
 // Toque no aviso do lembrete diário: volta para o app (ou abre, se estiver fechado).
 self.addEventListener('notificationclick', e => {

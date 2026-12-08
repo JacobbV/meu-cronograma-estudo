@@ -560,6 +560,7 @@ body.qlock{overflow:hidden}
 .nv-it{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}.nv-it h3{font-size:19px;margin:6px 0 2px}.nv-it p{margin:0 0 8px}.nv-it .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .nv-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:color-mix(in srgb,var(--g) 14%,transparent);color:var(--g)}
 .nv-dica p{font-size:17px;line-height:1.5;margin:0 0 6px}
+#upd{position:fixed;left:12px;right:12px;top:max(12px,env(safe-area-inset-top));z-index:50;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--ink);color:var(--bg);font:600 15px 'Barlow',sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}#upd span{flex:1}#upd button{min-height:40px;padding:0 14px;border-radius:10px;border:0;font:700 15px 'Barlow',sans-serif;background:var(--g);color:#fff}#upd #updX{background:transparent;color:inherit;font-size:22px;padding:0 8px}
 .tabs.t6 button{font-size:11.5px;letter-spacing:-.1px}
 html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 .tabs.t7 button{font-size:10.5px;letter-spacing:-.2px}.tabs.t7 button svg{width:20px;height:20px}html.desk .tabs.t7 button{font-size:15px;letter-spacing:0}html.desk .tabs.t7 button svg{width:22px;height:22px}
@@ -1790,6 +1791,7 @@ function telaSobre(app){
   <li>Login e nuvem: Firebase Authentication e Cloud Firestore, do Google (SDK sob Apache License 2.0).</li>
   <li>Apostila "Conhecimentos básicos para o Censo Agropecuário, Florestal e Aquícola" (IBGE / ENCE / CTA), distribuída sem alterações, como publicada pela Fundação Cesgranrio.</li>
   <li>Conteúdo baseado no Edital IBGE nº 03/2026 e sua retificação.</li>
+  <li>Radar e Novidades: um robô (GitHub Actions) lê, uma vez por dia, só os títulos e links públicos de listas do <a href="https://www.pciconcursos.com.br/concursos/nordeste/" target="_blank" rel="noopener">PCI Concursos</a>, do <a href="https://blog.grancursosonline.com.br/ultimas-noticias/" target="_blank" rel="noopener">Blog do Gran</a> e do <a href="https://concursos.estrategia.com/portal/" target="_blank" rel="noopener">Estratégia Concursos</a>. O app guarda apenas o título, o estado, a data e o link e sempre leva à página de origem; o conteúdo completo pertence a cada site. Sem relação oficial com eles.</li>
   <li>Nomes das aulas citados como referência do curso Gran. Sem relação oficial com Gran, Cesgranrio ou IBGE.</li>
   <li>Vitrine de concursos montada a partir dos editais oficiais (Cebraspe, Instituto AOCP, CPCon/UEPB e COMPEC/IFPB). Datas e conteúdos podem mudar: confira sempre o site da banca.</li>
   <li>Gran, Estratégia, Aprova, Focus, Direção, AlfaCon, QConcursos e YouTube são marcas dos seus donos. O app só abre o link do curso que você salvar.</li></ul></section>
@@ -2564,6 +2566,27 @@ setInterval(() => {
 setInterval(lembreteTick, 30000);
 document.addEventListener('visibilitychange', () => {if(!document.hidden) lembreteTick()});
 iniciarNuvem();
+/* v4.18: aviso de versão nova. Compara a versão desta página com a do sw.js publicado (o nome do cache tem a versão) */
+const UPD = {ver:null, ult:0};
+function mostraUpd(v){
+  if(UPD.ver === v) return; UPD.ver = v;
+  document.getElementById('upd')?.remove();
+  const el = document.createElement('div'); el.id = 'upd'; el.setAttribute('role','status');
+  el.innerHTML = `<span>Nova versão disponível (v${esc(v)}).</span><button type="button" id="updOk">Atualizar</button><button type="button" id="updX" aria-label="Agora não">×</button>`;
+  document.body.appendChild(el);
+  el.querySelector('#updOk').onclick = async () => {
+    try{const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(r => r.update()))}catch(e){}
+    try{for(const k of await caches.keys()) await caches.delete(k)}catch(e){}
+    location.reload();
+  };
+  el.querySelector('#updX').onclick = () => el.remove();
+}
+function checaVersao(){
+  if(!(location.protocol === 'https:' || location.hostname === 'localhost') || /claude\.ai$|claudeusercontent\.com$/.test(location.hostname)) return;
+  if(Date.now() - UPD.ult < 60000) return; UPD.ult = Date.now();
+  fetch('sw.js', {cache:'no-store'}).then(r => r.text()).then(t => {const m = /const C = 'estudos-v([\d-]+)'/.exec(t); if(m){const v = m[1].replace(/-/g,'.'); if(v !== VERSAO) mostraUpd(v)}}).catch(() => {});
+}
+setTimeout(checaVersao, 4000); document.addEventListener('visibilitychange', () => {if(document.visibilityState === 'visible') checaVersao()});
 try{if('serviceWorker' in navigator && location.protocol === 'https:' && !/claude\.ai$|claudeusercontent\.com$/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {})}catch(e){}
 }
 </script>
