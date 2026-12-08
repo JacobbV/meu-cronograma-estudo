@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## v4.16.2 · 08/12/2026
+- **Corrigido** na aba Novidades: ao abrir pela primeira vez ela ficava em "Carregando as novidades…" com os contadores em 0, mesmo depois de o radar carregar. Agora ela se atualiza sozinha quando os dados chegam.
+
 ## v4.16.1 · 08/12/2026
 - **Comentário corrigido** da questão cppm-03 (inquérito policial): a explicação falava da ação pública incondicionada, mas a questão era sobre a condicionada. Agora cita o art. 5º, §4º do CPP e mostra a diferença para a incondicionada e a privada. Obrigado pelo aviso (#28).
 
