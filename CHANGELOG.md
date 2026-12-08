@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## v4.16.1 · 08/12/2026
+- **Comentário corrigido** da questão cppm-03 (inquérito policial): a explicação falava da ação pública incondicionada, mas a questão era sobre a condicionada. Agora cita o art. 5º, §4º do CPP e mostra a diferença para a incondicionada e a privada. Obrigado pelo aviso (#28).
+
 ## v4.16.0 · 08/12/2026
 - **Nova aba "Novidades"**: resumo da semana dentro do app, sem e-mail. Traz a saudação com o seu nome, contadores (inscrições abertas e novas na semana), "Fecha em breve", novas inscrições do radar (com PE e PB primeiro e botão para montar o cronograma), notícias, as próximas datas do concurso e uma dica de estudo que muda toda semana (com botão "Outra dica"). Tem filtro por estado.
 - Um ponto vermelho aparece na aba uma vez por semana, até você abrir. Nada de pop-up.
