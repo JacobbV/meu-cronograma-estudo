@@ -443,6 +443,7 @@ fieldset.mated{border:0;border-left:5px solid var(--c);margin:0 0 14px;min-width
 .simt.estourou{color:var(--fx)}
 .bar2{height:10px;border-radius:6px;background:var(--rest);overflow:hidden;margin:6px 0}
 .bar2 i{display:block;height:100%;background:var(--g);border-radius:6px;transition:width .4s}
+.nv .nv-met{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nv .nv-met div{padding:8px 10px}.nv .nv-met b{font-size:28px}.nv .nv-met span{font-size:12px;line-height:1.25;display:block}
 .nv-top{display:flex;align-items:center;gap:14px;margin-bottom:8px}
 .nv-n{width:60px;height:60px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:700 30px 'Barlow Condensed',sans-serif;box-shadow:0 0 0 4px var(--g2);flex:none}
 .nv-top b{display:block;font:700 24px/1.1 'Barlow Condensed',sans-serif}
@@ -546,7 +547,13 @@ body.qlock{overflow:hidden}
 .rvprox li:first-child{border-top:0}
 .rvprox .mini-btn{margin:0;min-height:30px}
 .rvform{margin-top:10px}
-.tabs button{position:relative}.pnt{position:absolute;top:6px;left:calc(50% + 6px);width:9px;height:9px;border-radius:50%;background:var(--fx);border:2px solid var(--card)}
+
+.nv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.nv-top h2{margin:0 0 10px}.nv-novo{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--fx);color:#fff}
+.nv-h{font:700 13px 'Barlow',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:16px 0 4px}
+.nv-list,.nv-list li{list-style:none;margin:0;padding:0}.nv-row{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.nv-row:first-child{border-top:0}.nv-row b{font-weight:600}.nv-row .muted{font-size:13px}
+.nv-dica{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--bg)}.nv-dica .nv-k{margin-bottom:4px}
+.vf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.vf div{background:var(--bg);border-radius:10px;padding:8px 10px;min-width:0}.vf small{display:block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}.vf b{display:block;font:700 19px 'Barlow Condensed',sans-serif;line-height:1.15;margin-top:2px}.vf em{display:block;font-style:normal;font-size:12px;color:var(--mut)}.vf .urg b,.vf .urg em{color:var(--fx)}
+.vit .vi{margin-top:10px}
 .nv-met{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}.nv-met div{background:var(--bg);border-radius:10px;padding:10px 12px}.nv-met b{display:block;font:700 30px "Barlow Condensed";color:var(--g);line-height:1}.nv-met span{font-size:13px;color:var(--mut)}
 .nv-k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
 .nv-it{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}.nv-it h3{font-size:19px;margin:6px 0 2px}.nv-it p{margin:0 0 8px}.nv-it .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
@@ -565,7 +572,7 @@ html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 <div class="volta" id="volta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>
 {
-const VERSAO = '4.16.2';
+const VERSAO = '4.17.0';
 /* Computador = tela de 1024 px ou mais E mouse/trackpad como ponteiro principal.
    Tablet (iPad, Android) e celular têm toque como ponteiro principal, então continuam com o layout do celular,
    mesmo um iPad de 11" deitado. */
@@ -1806,7 +1813,7 @@ const seguro = u => /^https?:\/\/[^\s"'<>]+$/i.test(String(u||'').trim()) ? Stri
 let RADAR = null;
 function carregaRadar(){
   if(RADAR) return; RADAR = {carregando:true, itens:[]};
-  fetch('radar.json', {cache:'no-cache'}).then(r => r.json()).then(j => {RADAR = j && Array.isArray(j.itens) ? j : {itens:[]}; if(V.view === 'concursos' || V.tab === 'novidades') keep()}).catch(() => {RADAR = {itens:[], erro:1}; if(V.tab === 'novidades') keep()});
+  fetch('radar.json', {cache:'no-cache'}).then(r => r.json()).then(j => {RADAR = j && Array.isArray(j.itens) ? j : {itens:[]}; if(V.view === 'concursos') keep()}).catch(() => {RADAR = {itens:[], erro:1}; if(V.view === 'concursos') keep()});
 }
 const FONTEN = {pci:'PCI Concursos', gran:'Blog do Gran', 'estrategia-mapa':'Estratégia', estrategia:'Estratégia'};
 function radarCard(x){
@@ -1869,12 +1876,16 @@ const jaTem = (pf,t) => pf.concursos.some(id => id === t.id || S.extras[id]?.tpl
 function cardVitrine(t, pf){
   const st = statusDe(t), tem = jaTem(pf,t);
   const nM = t.nativo ? 3 : t.materias.length, nT = t.nativo ? ctxDe(IBGE).EDITAL.length : t.materias.reduce((a,m) => a + m.topicos.length, 0);
-  const info = [st.k !== 'pre' && t.inscricoes ? (st.k === 'breve' ? 'Inscrições de '+dmy(t.inscricoes[0])+' a ' : 'Inscrições até ')+dmy(t.inscricoes[1]) : '',
-    st.k !== 'pre' ? 'Prova em '+dmy(t.prova) : '', `${nM} ${nM>1?'matérias':'matéria'} · ${nT} assuntos`].filter(Boolean).join(' · ');
+  const dd = x => dm(x)+'/'+x.slice(2,4), nP = t.prova ? diasAte(t.prova) : null, nI = t.inscricoes ? diasAte(t.inscricoes[1]) : null;
+  const fProva = st.k === 'pre' || !t.prova ? ['a definir', 'sem data ainda'] : [dd(t.prova), nP > 0 ? 'faltam '+nP+' dias' : nP === 0 ? 'é hoje' : 'realizada'];
+  const fInsc = st.k === 'pre' || !t.inscricoes ? ['—', ''] : st.k === 'breve' ? ['abre '+dm(t.inscricoes[0]), 'até '+dm(t.inscricoes[1])] : st.k === 'abertas' ? ['até '+dm(t.inscricoes[1]), nI <= 0 ? 'último dia' : 'fecha em '+nI+' dias'] : ['encerrada', 'em '+dm(t.inscricoes[1])];
+  const urg = st.k === 'abertas' && nI !== null && nI <= 7;
+  const info = '';
   const L = t.links || {};
   return `<article class="card vit"><div class="vt"><span class="st st-${st.k}">${esc(st.txt)}</span><span class="muted">${st.prazo}</span></div>${t.comunidade ? `<span class="st st-com">Criado pela comunidade${t.autorNome ? ' · por '+esc(t.autorNome) : ''}</span>` : ''}
-    <h3>${esc(t.nome)}${st.k === 'pre' ? '' : ''}</h3><div class="muted">${esc(t.cargo||'')}${t.banca?' · '+esc(t.banca):''}${t.vagas?' · '+esc(t.vagas)+' vagas':''}${t.uf && t.uf !== 'BR'?' · '+esc(t.uf):''}</div>
-    <p class="vi">${esc(info)}</p>
+    <h3>${esc(t.nome)}${st.k === 'pre' ? '' : ''}</h3><div class="muted">${esc(t.cargo||'')}${t.banca?' · '+esc(t.banca):''}${t.uf && t.uf !== 'BR'?' · '+esc(t.uf):''}</div>
+    <div class="vf"><div><small>Vagas</small><b>${t.vagas ? esc(String(t.vagas)) : '—'}</b></div><div><small>Prova</small><b>${fProva[0]}</b><em>${fProva[1]}</em></div><div class="${urg ? 'urg' : ''}"><small>Inscrição</small><b>${fInsc[0]}</b><em>${fInsc[1]}</em></div></div>
+    <p class="vi">${nM} ${nM>1?'matérias':'matéria'} · ${nT} assuntos</p>
     ${V.alvo === t.id ? `<div class="alvo"><b>Até quando você quer fechar o conteúdo?</b><p class="muted" style="margin:2px 0 8px">Sem prova marcada, o app monta o cronograma para essa meta e usa o conteúdo do último edital.</p><div class="row">${[[3,'3 meses'],[6,'6 meses'],[12,'1 ano']].map(([n,l]) => `<button class="btn sm" data-meta="${n}" data-tpl="${t.id}">${l}</button>`).join('')}<button class="btn alt sm" data-fechaalvo="1">Cancelar</button></div></div>` : ''}
     <div class="row" style="margin-top:10px">${tem ? '<span class="ok-tag">✓ Já está nos seus concursos</span>' : `<button class="btn sm" data-usar="${t.id}">Usar este cronograma</button>`}
     ${seguro(L.inscricao) && (st.k === 'abertas' || st.k === 'breve') ? `<a class="btn alt sm" href="${esc(seguro(L.inscricao))}" target="_blank" rel="noopener">Inscrição</a>` : ''}${seguro(L.edital) ? `<a class="btn alt sm" href="${esc(seguro(L.edital))}" target="_blank" rel="noopener">Edital</a>` : ''}${t.comunidade && podeTirar(t) ? `<button class="btn alt sm" data-tirarcom="${esc(t.docId)}">Remover${t.autor === NV.user.uid ? '' : ' (admin)'}</button>` : ''}</div></article>`;
@@ -2090,31 +2101,30 @@ const DICAS = [
  'Estudar cansado rende pouco. Se o corpo pede pausa, faça 10 minutos de caminhada e volte.',
  'Dê um nome ao seu horário de estudo e proteja como um compromisso. Sem horário fixo, o estudo perde para o resto.'];
 const semKey = () => {const d = parse(hoje()); return addD(hoje(), -((d.getDay()+6)%7))};
-function vNovidades(c,p){
+function novidades(pf){
   carregaRadar();
-  const h = hoje(), pf = perfilAtual(), IT = RADAR && RADAR.itens || [];
-  if(S.nvSem !== semKey()){S.nvSem = semKey(); save()}
-  const uf = V.ruf || '', ufs = [...new Set(IT.map(x => x.uf).filter(Boolean))].sort();
-  const ok = x => !uf || x.uf === uf;
-  const ins = IT.filter(x => x.tipo === 'inscricoes' && ok(x) && (!x.inscricoesAte || x.inscricoesAte >= h));
-  const PRI = x => ['PE','PB'].includes(x.uf) ? 0 : 1, sem = addD(h,-7), novos = ins.filter(x => (x.visto||'') >= sem).sort((a,b) => PRI(a) - PRI(b) || (parseInt(String(b.vagas).replace(/\D/g,''))||0) - (parseInt(String(a.vagas).replace(/\D/g,''))||0));
+  const h = hoje(), IT = RADAR && RADAR.itens || [], mais = !!V.nvMais, visto = S.nvSem === semKey();
+  const ins = IT.filter(x => x.tipo === 'inscricoes' && (!x.inscricoesAte || x.inscricoesAte >= h));
+  const PRI = x => ['PE','PB'].includes(x.uf) ? 0 : 1, sem = addD(h,-7), vagas = x => parseInt(String(x.vagas).replace(/\D/g,'')) || 0;
+  const novos = ins.filter(x => (x.visto||'') >= sem).sort((a,b) => PRI(a) - PRI(b) || vagas(b) - vagas(a));
   const fecham = ins.filter(x => x.inscricoesAte && x.inscricoesAte <= addD(h,7)).sort((a,b) => PRI(a) - PRI(b) || a.inscricoesAte.localeCompare(b.inscricoesAte));
-  let nots = IT.filter(x => x.tipo === 'noticia' && ok(x)); const notsN = nots.filter(x => (x.visto||'') >= sem); nots = (notsN.length ? notsN : nots).slice(0,5);
-  const ds = (c.datas||[]).filter(x => x[0] >= h).slice(0,4);
+  let nots = IT.filter(x => x.tipo === 'noticia'); const nn = nots.filter(x => (x.visto||'') >= sem); nots = (nn.length ? nn : nots).slice(0,5);
+  const datas = []; for(const id of pf.concursos){const c = concById(id); if(!c) continue; for(const x of (c.datas||[]).filter(x => x[0] >= h).slice(0,2)) datas.push([x[0], c.nome, x[1]]); if(c.data && c.data >= h) datas.push([c.data, c.nome, 'Prova'])}
+  datas.sort((a,b) => a[0].localeCompare(b[0])); const dts = datas.slice(0, mais ? 8 : 3);
   const dica = DICAS[(Math.floor(parse(semKey()).getTime()/6048e5) + (V.dicaN||0)) % DICAS.length];
-  const info = x => [x.vagas ? x.vagas+' vagas' : '', x.salario ? 'até '+x.salario : '', x.inscricoesAte ? 'inscrições até '+dm(x.inscricoesAte) : ''].filter(Boolean).join(' · ');
   const quando = d => {const n = diasAte(d); return n === 0 ? 'hoje' : n === 1 ? 'amanhã' : 'em '+n+' dias'};
-  const ver = x => seguro(x.link) ? `<a class="linkbtn" href="${esc(seguro(x.link))}" target="_blank" rel="noopener">Ver detalhes</a>` : '';
-  return `<section class="card nv-hd"><h2>Olá, ${esc(pf ? pf.nome : '')}</h2><p class="muted" style="margin:-4px 0 12px">Resumo da semana de ${dm(semKey())}: o que abriu, o que fecha e o que estudar.</p>
-    <div class="nv-met"><div><b>${ins.length}</b><span>inscrições abertas no radar</span></div><div><b>${novos.length}</b><span>novas nesta semana</span></div></div>
-    ${ufs.length ? `<label class="f" style="margin-top:12px">Estado<select id="rUf"><option value="">Todos</option>${ufs.map(u => `<option${u===uf?' selected':''}>${u}</option>`).join('')}</select></label>` : ''}</section>
-  ${!IT.length ? `<section class="card"><p class="muted" style="margin:0">${RADAR && RADAR.erro ? 'Não deu para carregar o radar agora. Tente de novo mais tarde.' : 'Carregando as novidades…'}</p></section>` : ''}
-  ${fecham.length ? `<section class="card"><div class="nv-k">Fecha em breve</div><ul class="tl">${fecham.slice(0,5).map(x => `<li><b>${dm(x.inscricoesAte)}</b><span>${esc(x.nome)}${x.uf ? ' · '+esc(x.uf) : ''}<small class="muted"> · ${quando(x.inscricoesAte)}</small></span></li>`).join('')}</ul></section>` : ''}
-  ${novos.length ? `<section class="card"><div class="nv-k">Novas inscrições na semana</div>${novos.slice(0,4).map(x => `<article class="nv-it"><span class="nv-tag">${esc(x.uf || 'BR')}</span><h3>${esc(x.nome)}</h3><p class="muted">${esc(info(x))}</p><div class="row"><button class="btn sm" data-radar="${esc(x.id)}">Montar cronograma</button>${ver(x)}</div></article>`).join('')}</section>` : ''}
-  ${nots.length ? `<section class="card"><div class="nv-k">Notícias</div><ul class="dots-list">${nots.map(n => `<li><a href="${esc(seguro(n.link))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="muted">· ${esc(FONTEN[n.fonte]||'')}</span></li>`).join('')}</ul></section>` : ''}
-  ${ds.length ? `<section class="card"><div class="nv-k">Próximas datas · ${esc(c.nome)}</div><ul class="tl">${ds.map(([d,t,big]) => `<li class="${big?'big':''}"><b>${dm(d)}/${d.slice(2,4)}</b><span>${esc(t)}</span></li>`).join('')}</ul></section>` : ''}
-  <section class="card nv-dica"><div class="nv-k">Dica de estudo</div><p>${esc(dica)}</p><button class="linkbtn" data-dica="1">Outra dica</button></section>
-  <p class="muted" style="text-align:center;font-size:12px;margin:4px 0 14px">O radar lê todo dia ${RADAR && RADAR.atualizado ? '(última vez em '+dmy(RADAR.atualizado)+') ' : ''}o PCI Concursos, o blog do Gran e o Estratégia. Os títulos levam à página de origem.</p>`;
+  const info = x => [x.vagas ? x.vagas+' vagas' : '', x.salario ? 'até '+x.salario : '', x.inscricoesAte ? 'inscrições até '+dm(x.inscricoesAte) : ''].filter(Boolean).join(' · ');
+  const linha = x => `<li class="nv-row"><div><span class="nv-tag">${esc(x.uf || 'BR')}</span> <b>${esc(x.nome)}</b><div class="muted">${esc(info(x))}</div></div><button class="btn alt sm" data-radar="${esc(x.id)}">Montar</button></li>`;
+  const vazio = !IT.length;
+  return `<section class="card nv" aria-label="Novidades da semana"><div class="nv-top"><div><div class="nv-k">Semana de ${dm(semKey())}</div><h2>Novidades da semana</h2></div>${visto ? '' : '<span class="nv-novo">novo</span>'}</div>
+    ${vazio ? `<p class="muted" style="margin:0">${RADAR && RADAR.erro ? 'Não deu para carregar o radar agora. Tente de novo mais tarde.' : 'Carregando as novidades…'}</p>` : `
+    <div class="nv-met"><div><b>${ins.length}</b><span>inscrições abertas</span></div><div><b>${novos.length}</b><span>novas na semana</span></div><div><b>${fecham.length}</b><span>fecham em 7 dias</span></div></div>
+    ${fecham.length ? `<h3 class="nv-h">Fecha em breve</h3><ul class="tl">${fecham.slice(0, mais ? 8 : 2).map(x => `<li><b>${dm(x.inscricoesAte)}</b><span>${esc(x.nome)}${x.uf ? ' · '+esc(x.uf) : ''}<small class="muted"> · ${quando(x.inscricoesAte)}</small></span></li>`).join('')}</ul>` : ''}
+    ${dts.length ? `<h3 class="nv-h">Suas próximas datas</h3><ul class="tl">${dts.map(([d,n,t]) => `<li class="${t === 'Prova' ? 'big' : ''}"><b>${dm(d)}/${d.slice(2,4)}</b><span>${esc(n)}: ${esc(t)}</span></li>`).join('')}</ul>` : ''}
+    ${novos.length ? `<h3 class="nv-h">Novas inscrições</h3><ul class="nv-list">${novos.slice(0, mais ? 8 : 2).map(linha).join('')}</ul>` : ''}
+    ${mais && nots.length ? `<h3 class="nv-h">Notícias</h3><ul class="dots-list">${nots.map(n => `<li><a href="${esc(seguro(n.link))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="muted">· ${esc(FONTEN[n.fonte]||'')}</span></li>`).join('')}</ul>` : ''}`}
+    <div class="nv-dica"><div class="nv-k">Dica de estudo</div><p>${esc(dica)}</p><button class="linkbtn" data-dica="1">Outra dica</button></div>
+    ${vazio ? '' : `<button class="btn alt" data-nvmais="1" style="width:100%;margin-top:12px">${mais ? 'Ver menos' : 'Ver mais novidades e notícias'}</button><p class="muted" style="text-align:center;font-size:12px;margin:10px 0 0">Fonte: radar diário do PCI Concursos, do blog do Gran e do Estratégia${RADAR && RADAR.atualizado ? ' (última leitura em '+dmy(RADAR.atualizado)+')' : ''}. Os títulos levam à página de origem.</p>`}</section>`;
 }
 const TABS = [['hoje','Hoje','<path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/><circle cx="12" cy="12" r="4"/>'],
   ['semana','Calendário','<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
@@ -2122,7 +2132,6 @@ const TABS = [['hoje','Hoje','<path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.
   ['edital','Edital','<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>'],
   ['simulado','Simulados','<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6M12 2v3"/>'],
   ['questoes','Questões','<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.8.7-1.5 1.1-1.5 2.5M12 17.2v.1"/>'],
-  ['novidades','Novidades','<path d="M6 8a6 6 0 0112 0c0 6 2.5 7.5 2.5 7.5h-17S6 14 6 8M10 19a2 2 0 004 0"/>'],
   ['prova','Prova','<path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>']];
 
 const CORES = [['laranja','#f26a1b'],['verde','#1f8a55'],['azul','#2f6fd0'],['roxo','#7a52d1'],['rosa','#d6457f'],['vinho','#a3324a']];
@@ -2312,6 +2321,7 @@ function desenha(){
     <div class="gridv">${[...perfil.concursos].sort((a,b) => (b === perfil.fixo) - (a === perfil.fixo)).map(concById).filter(Boolean).map(c => {const p = P(perfil.id,c.id), n = diasAte(c.data), pc = pct(c,p), t = c === IBGE ? VITRINE_IBGE() : modelos().find(x => x.id === c.tpl), st = t && !c.pre ? statusDe(t) : null;
       const fx = perfil.fixo === c.id;
       return `<div class="cwrap${fx?' fixo-on':''}"><button class="pick conc" data-conc="${c.id}">${c.pre ? '<span class="st st-pre">Pré-edital · meta</span>' : st ? `<span class="st st-${st.k}">${esc(st.txt)}</span>` : ''}<h3>${esc(c.nome)}</h3><div class="meta muted">${esc(c.cargo||'')} · ${fmt(c.data)}/${c.data.slice(0,4)} · ${n>0?`faltam ${n} dias`:n===0?'é hoje!':c.pre?'meta alcançada':'prova realizada'}</div><div class="mini"><i style="width:${pc}%"></i></div><div class="muted" style="margin-top:6px">${pc}% do edital concluído</div></button><button class="pinb" data-fixar="${c.id}" aria-pressed="${fx}" aria-label="${fx ? 'Desafixar' : 'Fixar como concurso principal'}" title="${fx ? 'Concurso principal · tocar para desafixar' : 'Fixar como principal'}">${PIN_IC}</button></div>`}).join('')}</div>
+    ${novidades(perfil)}
     ${vitrine(perfil)}
     <p style="text-align:center;margin:18px 0 0"><button class="linkbtn" id="compartilharApp">Compartilhar o app</button> · <button class="linkbtn" id="abrirSobre">Sobre e créditos</button></p></main>`;
     return;
@@ -2323,9 +2333,9 @@ function desenha(){
   HDR = null;
   const hd = header(conc,p);
   const pn = HDR && V.painel === 'fogo' ? painelFogo(p,HDR.sq) : HDR && V.painel === 'avisos' ? painelAvisos(HDR.av, perfil) : HDR && V.painel === 'perfil' ? painelPerfil(perfil) : '';
-  let body = {hoje:vHoje, semana:vSemana, apostila:vApostila, edital:vEdital, simulado:vSimulado, questoes:vQuestoes, novidades:vNovidades, prova:vProva}[V.tab](conc,p);
+  let body = {hoje:vHoje, semana:vSemana, apostila:vApostila, edital:vEdital, simulado:vSimulado, questoes:vQuestoes, prova:vProva}[V.tab](conc,p);
   if(DESK() && (V.tab === 'prova' || V.tab === 'simulado')) body = `<div class="cols2">${body}</div>`;
-  app.innerHTML = hd + (pn ? `<div class="pop-bg" id="popBg"></div><div class="pop${V.painel==='avisos'?' drawer':''}" role="dialog" aria-label="${V.painel==='avisos'?'Avisos':'Painel'}">${pn}</div>` : '') + `<main class="wrap${V.tab==='apostila'?' wide':''}">${body}</main><nav class="tabs${tabs.length > 5 ? ' t6' : ''}${tabs.length > 6 ? ' t7' : ''}${tabs.length > 7 ? ' t8' : ''}" aria-label="Seções">${DESK() ? `<button class="marca" data-go="concursos">${MARCA}<span>Meu Cronograma<small>${esc(conc.nome)}</small></span></button>` : ''}<div class="wrap" style="grid-template-columns:repeat(${tabs.length},minmax(0,1fr))">${tabs.map(([k,l,ic]) => `<button data-tab="${k}" aria-current="${V.tab===k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic}</svg>${k==='novidades' && S.nvSem !== semKey() ? '<i class="pnt" aria-label="novo"></i>' : ''}${l}</button>`).join('')}</div>${DESK() ? `<div class="atalhos"><button data-go="concursos">${MI.conc}Meus concursos</button><button id="compartilharApp">${MI.comp}Compartilhar o app</button><button id="abrirSobre">${MI.info}Sobre e créditos</button></div>` : ''}</nav>`;
+  app.innerHTML = hd + (pn ? `<div class="pop-bg" id="popBg"></div><div class="pop${V.painel==='avisos'?' drawer':''}" role="dialog" aria-label="${V.painel==='avisos'?'Avisos':'Painel'}">${pn}</div>` : '') + `<main class="wrap${V.tab==='apostila'?' wide':''}">${body}</main><nav class="tabs${tabs.length > 5 ? ' t6' : ''}${tabs.length > 6 ? ' t7' : ''}${tabs.length > 7 ? ' t8' : ''}" aria-label="Seções">${DESK() ? `<button class="marca" data-go="concursos">${MARCA}<span>Meu Cronograma<small>${esc(conc.nome)}</small></span></button>` : ''}<div class="wrap" style="grid-template-columns:repeat(${tabs.length},minmax(0,1fr))">${tabs.map(([k,l,ic]) => `<button data-tab="${k}" aria-current="${V.tab===k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic}</svg>${l}</button>`).join('')}</div>${DESK() ? `<div class="atalhos"><button data-go="concursos">${MI.conc}Meus concursos</button><button id="compartilharApp">${MI.comp}Compartilhar o app</button><button id="abrirSobre">${MI.info}Sobre e créditos</button></div>` : ''}</nav>`;
   if(V.revOferta) app.insertAdjacentHTML('beforeend', revSheet());
   app.classList.toggle('comnav', true);
   if(conc === IBGE && !perfil.vindo) app.insertAdjacentHTML('beforeend', boasVindas(perfil));
@@ -2429,6 +2439,7 @@ document.addEventListener('click', e => {
   else if(d.vf){V.vf = d.vf; keep()}
   else if(d.rmais){V.rmais = true; keep()}
   else if(d.dica){V.dicaN = (V.dicaN||0) + 1; keep()}
+  else if(d.nvmais){V.nvMais = !V.nvMais; if(S.nvSem !== semKey()){S.nvSem = semKey(); save()} keep()}
   else if(d.radar){const x = (RADAR && RADAR.itens || []).find(y => y.id === d.radar); if(!x) return;
     V.rascunho = {...novoRasc(), nome:x.nome || String(x.titulo||'').split(/[:!;|]/)[0].trim(), links:{inscricao:'', edital:seguro(x.link), banca:''}}; V.view = 'novo'; render(); scrollTo(0,0)}
   else if(d.publicar){const c = S.extras[d.publicar]; if(c) publicar(c)}

@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## v4.17.0 · 08/12/2026
+- **Novidades foi para a Vitrine**: saiu da barra de baixo (que voltou a ter 6 abas no PCPE e 7 no IBGE) e agora é um cartão logo acima da Vitrine, na tela "Meus concursos". Mostra contadores, "Fecha em breve", as próximas datas de todos os seus concursos, novas inscrições e uma dica de estudo. O botão "Ver mais novidades e notícias" abre a lista completa. O selo "novo" some quando você abre.
+- **Vitrine repaginada**: cada cartão agora mostra vagas, data da prova e fim da inscrição em três caixinhas, com os dias que faltam (em vermelho quando a inscrição fecha em até 7 dias).
+
 ## v4.16.2 · 08/12/2026
 - **Corrigido** na aba Novidades: ao abrir pela primeira vez ela ficava em "Carregando as novidades…" com os contadores em 0, mesmo depois de o radar carregar. Agora ela se atualiza sozinha quando os dados chegam.
 
