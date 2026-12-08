@@ -46,8 +46,47 @@ async def pcpe(pw):
         await pg.locator('[data-qans]').nth(0).click(); await pg.wait_for_timeout(100)
         await pg.click('[data-qnext]'); await pg.wait_for_timeout(100)
     await pg.click('[data-qstop]'); await pg.wait_for_timeout(200)
+    await pg.click('[data-qtab=pratica]'); await pg.wait_for_timeout(200)
+    for idx in (1,2,3):
+        await pg.select_option('#qfM', index=idx); await pg.select_option('#qfN', '10'); await pg.click('[data-qgo]'); await pg.wait_for_timeout(200)
+        for k in range(12):
+            if not await pg.locator('.qfoco').count(): break
+            await pg.locator('[data-qans]').nth(k % 2 if k % 3 else 1).click(); await pg.wait_for_timeout(60)
+            await pg.click('[data-qnext]'); await pg.wait_for_timeout(60)
+        if await pg.locator('[data-qstop]').count(): await pg.click('[data-qstop]'); await pg.wait_for_timeout(150)
     await pg.click('[data-qtab=stats]'); await pg.wait_for_timeout(300)
-    ok(await pg.locator('.hm i').count() > 20, 'mapa de calor mostra os assuntos')
+    ok(await pg.locator('.hm .hmc').count() > 20, 'mapa de calor mostra os assuntos (tocáveis)')
+    txt = await pg.inner_text('main')
+    ok('Previsão de nota' in txt and 'de 60' in txt, 'previsão de nota usa os 60 itens da prova da PCPE')
+    ok('errar não desconta ponto' in txt or 'errar não tira ponto' in txt or 'não desconta ponto' in txt, 'explica que na PCPE errar não desconta ponto')
+    ok('Onde investir o tempo' in txt, 'ranking Onde investir o tempo aparece')
+    await pg.click('[data-qpeso]'); await pg.wait_for_timeout(200)
+    ok(await pg.locator('.pesos .st b').first.inner_text() in ('1','2'), 'botão de peso responde')
+    await pg.locator('.hm .hmc').first.click(); await pg.wait_for_timeout(400)
+    ok(await pg.locator('.qfoco').count() == 1, 'tocar no mapa de calor abre as questões do assunto')
+    await pg.click('[data-qstop]'); await pg.wait_for_timeout(200)
+    await pg.click('[data-qtab=stats]'); await pg.wait_for_timeout(300)
+    await pg.click('[data-qtab=pratica]'); await pg.wait_for_timeout(200)
+    await pg.select_option('#qfN', '10')
+    await pg.click('[data-qfraco]') if await pg.locator('[data-qfraco]:not([disabled])').count() else None
+    await pg.wait_for_timeout(300)
+    if await pg.locator('.qfoco').count():
+        ok(True, 'reforço dos pontos fracos monta a sessão'); await pg.click('[data-qstop]'); await pg.wait_for_timeout(200)
+    else:
+        ok(await pg.locator('[data-qfraco][disabled]').count() == 1, 'reforço desabilitado quando não há ponto fraco')
+    await pg.select_option('#qfM', ''); await pg.click('[data-qgo]'); await pg.wait_for_timeout(300)
+    await pg.locator('[data-qans]').first.click(); await pg.wait_for_timeout(200)
+    ok(await pg.locator('[data-qconf]').count() == 1, 'botão "conferi na fonte" aparece depois de responder')
+    await pg.click('[data-qconf]'); await pg.wait_for_timeout(200)
+    ok('Conferida por você' in await pg.inner_text('.qfoco'), 'selo "Conferida por você" aparece depois de marcar')
+    await pg.click('[data-qstop]'); await pg.wait_for_timeout(200)
+    await pg.click('[data-qtab=caderno]'); await pg.wait_for_timeout(300)
+    ok('Caderno' in await pg.inner_text('main'), 'aba Caderno de erros abre')
+    if await pg.locator('[data-qn]').count():
+        await pg.fill('[data-qn]', 'confundi o prazo'); await pg.locator('[data-qn]').first.blur(); await pg.wait_for_timeout(300)
+        await pg.click('[data-qtab=stats]'); await pg.click('[data-qtab=caderno]'); await pg.wait_for_timeout(300)
+        ok('confundi o prazo' in await pg.locator('[data-qn]').first.input_value(), 'anotação do caderno de erros fica salva')
+    await pg.click('[data-qtab=stats]'); await pg.wait_for_timeout(300)
     ok('Desempenho' in await pg.inner_text('main') or 'questões' in (await pg.inner_text('main')).lower(), 'tela de estatísticas abre')
     ok(not errs, f'sem erros de JS ({errs})'); await b.close()
 
@@ -64,6 +103,11 @@ async def ibge(pw):
     await pg.click('[data-qgo]'); await pg.wait_for_timeout(300)
     await pg.locator('[data-qans]').nth(0).click(); await pg.wait_for_timeout(200)
     ok(await pg.locator('.qfb, .qcom, [data-qnext]').count() > 0, 'responder mostra comentário/próxima')
+    await pg.click('[data-qstop]'); await pg.wait_for_timeout(200)
+    await pg.click('[data-qtab=stats]'); await pg.wait_for_timeout(300)
+    ti = await pg.inner_text('main')
+    ok('Previsão de nota' in ti and 'Onde investir o tempo' in ti and 'itens' in ti, 'IBGE: previsão e ranking usam os itens do edital')
+    ok(await pg.locator('.pesos .st').count() == 0, 'IBGE: pesos fixos pelo edital (sem botões)')
     ok(not errs, f'sem erros de JS ({errs})'); await b.close()
 
 async def vitrine(pw):

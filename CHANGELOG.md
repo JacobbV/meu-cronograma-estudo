@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## v4.20.0 · 08/12/2026
+- **Regra de prova lida do edital oficial (Cebraspe, Edital 1/2026 da PCPE)**: para Agente de Polícia a objetiva é de **múltipla escolha A a E, 60 questões** (20 de Noções de Direito + 40 de Conhecimentos Específicos), **sem desconto por erro** (subitem 8.11.2), e reprova quem faz menos de 30 pontos (8.11.4). O app assumia certo/errado com penalidade; agora o formato padrão da PCPE é A a E e o simulado deixa de descontar erros nesse concurso. Confira os subitens no edital.
+- **Previsão de nota** em Questões › Desempenho: estimativa com faixa provável, comparada ao mínimo da prova, com a conta explicada. Na PCPE os pesos por disciplina são seus (o edital não define); no IBGE, a proporção de itens do edital.
+- **Onde investir o tempo**: ranking de disciplinas por peso × o que falta acertar, com botão Treinar.
+- **Reforçar meus pontos fracos**: monta a sessão com os assuntos de menor acerto (abaixo de 70%, com pelo menos 2 respostas).
+- **Mapa de calor tocável**: tocar num quadradinho abre o treino daquele assunto.
+- **Caderno de erros**: lista o que você errou, com a explicação e um campo para anotar o motivo (sincroniza com a conta).
+- **Selo "Conferida por você"**: botão para marcar que você conferiu a questão na fonte. O selo "Revisada" continua só para revisão feita por outra pessoa (hoje, 0).
+- **Backup em arquivo**: baixar tudo em um arquivo .json, restaurar de arquivo e baixar o histórico de questões em CSV.
+- **16 questões da Lei nº 6.425/1972** (deveres, penas, competência, suspensão preventiva, processo disciplinar), escritas a partir do texto original de 1972; a lei foi alterada depois, então confira a redação vigente.
+- **14 questões novas para o IBGE** (Português e Matemática, nos assuntos que tinham uma só). Total: 612.
+
 ## v4.19.0 · 08/12/2026
 - **Inscrições (Novidades) abrem em PE e PB** por padrão, com a opção "Todos" e um filtro de banca (aparece quando o robô identifica a banca no título; hoje poucos itens trazem isso).
 - **Barra de baixo** do celular com rótulos um pouco maiores e sem encostar uns nos outros.
