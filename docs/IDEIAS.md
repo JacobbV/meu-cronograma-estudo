@@ -10,6 +10,10 @@ Regra de ouro: tudo precisa continuar de graça (Firebase Spark, GitHub Pages e 
 - Revisão espaçada: pergunta ao concluir um assunto, pilha de revisões no Hoje.
 - Lembrete diário: avisos do navegador e arquivo de calendário (.ics) com 30 dias.
 
+## Saiu na v4.18.0 e v4.19.0
+- Selo "revisada", aviso de nova versão, testes automáticos em PR, cobertura de todos os assuntos da PCPE.
+- Radar em PE/PB por padrão, mapa de calor de acertos por assunto, recado pessoal na nuvem.
+
 ## Próximas
 1. **Banco de questões** (saiu na 4.9.0 para a PCPE, 180 questões autorais). Falta: conferência por uma pessoa (campo `rev`), Legislação Estadual de PE, Português/Informática/Raciocínio Lógico, bancos de outros concursos.
    - Questões autorais por disciplina e assunto, com gabarito, comentário e fonte exata (artigo de lei, súmula).
@@ -19,11 +23,9 @@ Regra de ouro: tudo precisa continuar de graça (Firebase Spark, GitHub Pages e 
    - Simulado montado a partir do banco, com correção automática (hoje o simulado é livre: a pessoa faz as questões fora do app e anota o resultado).
 2. **Mais editais na vitrine** (PPPE, IFCE, IFRN, IFPE): mandar o PDF e rodar `tools/build_vitrine.py`.
 3. **Revisões no calendário do app** e no aviso do sino.
-4. **Tirar o recado pessoal do `index.html` público** e guardar na nuvem.
 
 ## Ideias soltas
 - Simulado por assunto: sortear só entre os assuntos já concluídos.
-- Mapa de calor de acertos por assunto.
 - Modo prova: tela cheia, sem distração, relógio discreto.
 - Compartilhar o resultado do simulado como imagem.
 - Metas semanais (ex.: 3 simulados por semana) com selo.

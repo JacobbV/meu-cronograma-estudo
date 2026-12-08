@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v4.19.0 · 08/12/2026
+- **Inscrições (Novidades) abrem em PE e PB** por padrão, com a opção "Todos" e um filtro de banca (aparece quando o robô identifica a banca no título; hoje poucos itens trazem isso).
+- **Barra de baixo** do celular com rótulos um pouco maiores e sem encostar uns nos outros.
+- **Recado pessoal fora do código público**: o texto agora vem do Firestore (`recados/<e-mail>`), que só a própria conta lê. Sem recado cadastrado, aparece a mensagem padrão. Regra nova em `firestore.rules`.
+- **Mapa de calor** em Questões › Desempenho: um quadradinho por assunto, do vermelho (poucos acertos) ao verde (muitos), cinza quando ainda não há respostas.
+- **20 questões novas** (582 no total): Constituição (art. 144, art. 5º, art. 37), Administrativo (atos, responsabilidade civil, abuso de poder), Penal (furto, roubo, lesão corporal, abuso de autoridade, hediondos, tortura), Processo Penal (inquérito, flagrante, prisão temporária, cautelares) e Raciocínio Lógico.
+
 ## v4.18.0 · 08/12/2026
 - **Aviso de nova versão**: quando sai uma versão nova, aparece no topo "Nova versão disponível" com o botão **Atualizar**. Chega de ficar preso na versão antiga por causa do cache.
 - **Edital da PCPE totalmente coberto**: agora os 97 assuntos têm questão (antes eram 72). Foram 29 questões novas em Legislação Estadual (Constituição de PE, Leis 6.425/1972 e 6.123/1968, LC 137/2008 e 317/2015), Informática, Estatística, Português (gêneros textuais e correspondência oficial), Constitucional, Administrativo, Penal (Lei Henry Borel) e Raciocínio Lógico. A legislação estadual foi conferida no texto oficial; o que não deu para conferir ficou de fora.

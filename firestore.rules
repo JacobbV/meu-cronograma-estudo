@@ -9,6 +9,13 @@ service cloud.firestore {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
 
+    // Recado pessoal (tela de boas-vindas e Avisos): cada conta lê só o documento com o próprio e-mail (em minúsculas).
+    // Quem escreve é o dono do projeto, direto no console do Firebase. Campos: titulo, texto, assinatura, para (opcional).
+    match /recados/{email} {
+      allow read: if request.auth != null && request.auth.token.email.lower() == email;
+      allow write: if false;
+    }
+
     // Modelos da comunidade: todo mundo lê; só o autor cria, edita e apaga; o admin também apaga.
     match /modelos/{id} {
       function valido() {
