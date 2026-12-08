@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## v4.20.1 · 08/12/2026
+- **Caderno de erros em cadernos**: primeiro aparece um card por disciplina (com o número de erros para rever, assuntos e data do último erro). Ao abrir um caderno, dá para filtrar por assunto e por "ainda erro / já acertei depois", anotar o motivo de cada erro e treinar só os erros daquele caderno. Funciona igual com 5 ou 500 erros.
+- **Previsão de nota**: corrigido o texto sobreposto no card (uma classe de CSS antiga estava atrapalhando o layout).
+
 ## v4.20.0 · 08/12/2026
 - **Regra de prova lida do edital oficial (Cebraspe, Edital 1/2026 da PCPE)**: para Agente de Polícia a objetiva é de **múltipla escolha A a E, 60 questões** (20 de Noções de Direito + 40 de Conhecimentos Específicos), **sem desconto por erro** (subitem 8.11.2), e reprova quem faz menos de 30 pontos (8.11.4). O app assumia certo/errado com penalidade; agora o formato padrão da PCPE é A a E e o simulado deixa de descontar erros nesse concurso. Confira os subitens no edital.
 - **Previsão de nota** em Questões › Desempenho: estimativa com faixa provável, comparada ao mínimo da prova, com a conta explicada. Na PCPE os pesos por disciplina são seus (o edital não define); no IBGE, a proporção de itens do edital.

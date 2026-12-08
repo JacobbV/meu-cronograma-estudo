@@ -504,7 +504,7 @@ fieldset.mated{border:0;border-left:5px solid var(--c);margin:0 0 14px;min-width
 .qh{font-size:20px;margin:0 0 12px}.qh small{display:block;font-size:12px;font-weight:500;color:var(--mut);margin-top:2px}
 .qgrid{display:grid;gap:4px}.qgrid label.f{display:block;margin:0 0 8px}.qgrid label.f select,.qgrid label.f input{display:block;width:100%;margin-top:4px}
 .qgo{min-height:54px;font-size:18px;border-radius:16px}
-.qnota{width:100%;min-height:64px;margin-top:8px;font:inherit}.qcad{border-top:1px solid var(--line);padding:12px 0}.qcad:first-of-type{border-top:0}.qcad p{margin:6px 0}.pesos{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}.pesos:first-of-type{border-top:0}.pesos .st{display:flex;gap:4px;align-items:center}.pesos .st button{min-width:30px;min-height:30px}.prev b.big{font-size:28px}.selo.me{background:color-mix(in srgb,var(--ct) 18%,var(--card));color:var(--tx)}.qquick{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.qquick .btn{flex:1;min-width:140px}
+.cadg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.cad{display:flex;flex-direction:column;gap:3px;align-items:flex-start;text-align:left;padding:12px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:14px;background:var(--bg);color:var(--tx);font:inherit;cursor:pointer}.cad b{font-size:15px}.cad .cn{font-size:28px;font-weight:800;color:var(--c);line-height:1}.cad .muted{font-size:12px}.qnota{width:100%;min-height:64px;margin-top:8px;font:inherit}.qcad{border-top:1px solid var(--line);padding:12px 0}.qcad:first-of-type{border-top:0}.qcad p{margin:6px 0}.pesos{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}.pesos:first-of-type{border-top:0}.pesos .st{display:flex;gap:4px;align-items:center}.pesos .st button{min-width:30px;min-height:30px}.pvn b.big{font-size:28px}.selo.me{background:color-mix(in srgb,var(--ct) 18%,var(--card));color:var(--tx)}.qquick{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.qquick .btn{flex:1;min-width:140px}
 .qvazio{text-align:center;padding:28px 16px}
 .qdon{display:flex;align-items:center;gap:14px}.qdon .dn{font:700 28px "Barlow Condensed";fill:var(--ink)}.qdon .ds{font-size:11px;fill:var(--mut)}
 .qkpi{flex:1;display:grid;gap:8px}.qkpi div{display:flex;align-items:baseline;gap:8px;border-radius:12px;padding:8px 12px;background:var(--bg)}.qkpi b{font:700 26px "Barlow Condensed"}.qkpi span{color:var(--mut);font-size:13px}
@@ -583,7 +583,7 @@ html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 <div class="volta" id="volta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>
 {
-const VERSAO = '4.20.0';
+const VERSAO = '4.20.1';
 /* Computador = tela de 1024 px ou mais E mouse/trackpad como ponteiro principal.
    Tablet (iPad, Android) e celular têm toque como ponteiro principal, então continuam com o layout do celular,
    mesmo um iPad de 11" deitado. */
@@ -1601,11 +1601,11 @@ function vPlano(c,p){
       const lo = Math.max(0, pts - 1.64*sd), hi = Math.min(total, pts + 1.64*sd), P1 = v => String(Math.round(v*10)/10).replace('.',',');
       const veredito = lo >= minimo ? 'Nesse ritmo, você passaria do mínimo com folga.' : hi < minimo ? 'Nesse ritmo, ainda ficaria abaixo do mínimo: vale reforçar as disciplinas fracas.' : 'Você está perto do mínimo: a estimativa passa pela linha de corte.';
       const falta = st.filter(x => x.acc === null).map(x => MAT[x.m].nome);
-      prev = `<section class="qcard prev"><h3 class="qh">Previsão de nota <small>estimativa, não promessa</small></h3>
+      prev = `<section class="qcard pvn"><h3 class="qh">Previsão de nota <small>estimativa, não promessa</small></h3>
         <p style="margin:0"><b class="big">${P1(pts)}</b> de ${total} <span class="muted">(provável entre ${P1(lo)} e ${P1(hi)})</span></p>
         <p style="margin:6px 0 0">Mínimo para passar na objetiva: <b>${minimo}</b> ${fixo ? 'pontos (30% do total)' : 'pontos'}. ${veredito}</p>
         <p class="muted fnt" style="margin:8px 0 0">Como calculei: tomei seu acerto nas últimas 40 respostas de cada disciplina (com pelo menos 5) e apliquei aos ${total} itens da prova${fixo ? ', na proporção de itens de cada disciplina no edital' : ', com o peso de cada disciplina que você definiu abaixo (por padrão, todas iguais, porque o edital só divide a prova em blocos, sem pesos por disciplina)'}. ${r && r.pen === false ? 'No edital, errar não desconta ponto. ' : ''}${fixo ? 'Além do total, a prova pede pelo menos 1 ponto em cada disciplina. ' : ''}As questões do app são autorais e podem ser mais fáceis ou mais difíceis que as da prova.${falta.length ? ' Ficaram de fora, por falta de respostas: '+esc(falta.join(', '))+'.' : ''}</p></section>`;
-    } else prev = `<section class="qcard prev"><h3 class="qh">Previsão de nota</h3><p class="muted" style="margin:0">Responda pelo menos 5 questões de uma disciplina para eu estimar sua nota. A prova tem ${total} itens e o mínimo é ${minimo}.</p></section>`;
+    } else prev = `<section class="qcard pvn"><h3 class="qh">Previsão de nota</h3><p class="muted" style="margin:0">Responda pelo menos 5 questões de uma disciplina para eu estimar sua nota. A prova tem ${total} itens e o mínimo é ${minimo}.</p></section>`;
   }
   const lin = st.map(x => ({...x, ganho:x.w*(1 - (x.acc === null ? .5 : x.acc))})).sort((a,b) => b.ganho - a.ganho);
   const peso = fixo ? '' : `<p class="muted fnt" style="margin:0 0 6px">${r ? 'O edital não dá peso por disciplina; ajuste o seu (1 a 5) conforme o que mais cai na banca.' : 'Ajuste o peso (1 a 5) pelo que mais cai na prova.'}</p>`;
@@ -1616,15 +1616,30 @@ function vPlano(c,p){
 }
 function vCaderno(c,p){
   const R = p.qr || {}, N = p.qnotas || {}, B = banco();
-  const L = B.filter(q => (R[q.id] && !R[q.id].ok) || N[q.id]).sort((a,b) => ((R[b.id] || {}).d || '').localeCompare((R[a.id] || {}).d || '')), vis = V.qcadAll ? L : L.slice(0,15);
-  if(!L.length) return `<section class="qcard qvazio"><b>Caderno vazio</b><p class="muted">As questões que você errar aparecem aqui, com a explicação e um espaço para anotar o motivo do erro.</p></section>`;
-  const nErr = L.filter(q => R[q.id] && !R[q.id].ok).length;
-  return `<section class="qcard"><h3 class="qh">Caderno de erros <small>${nErr} para rever</small></h3><p class="muted" style="margin:0 0 6px">Anote por que errou (confundiu o prazo, trocou a autoridade…). Quando você acertar a questão de novo, ela sai da lista, mas a anotação fica.</p>
-    ${vis.map(q => {const as = q.aid ? EDITAL.find(a => a.id === q.aid) : null, err = R[q.id] && !R[q.id].ok; return `<div class="qcad">${tag(q.mid)}${as ? `<span class="sub" style="display:inline">${esc(as.t.length > 50 ? as.t.slice(0,48)+'…' : as.t)}</span>` : ''}${err ? '' : '<span class="selo ok">acertou depois</span>'}
+  const L = B.filter(q => (R[q.id] && !R[q.id].ok) || N[q.id]), err = q => !!(R[q.id] && !R[q.id].ok);
+  if(!L.length) return `<section class="qcard qvazio"><b>Caderno vazio</b><p class="muted">As questões que você errar entram aqui, separadas por disciplina, com a explicação e um espaço para anotar o motivo do erro.</p></section>`;
+  const mids = SUBJ.filter(m => L.some(q => q.mid === m));
+  if(!V.qcm || !mids.includes(V.qcm)){
+    const tot = L.filter(err).length;
+    return `<section class="qcard"><h3 class="qh">Meus cadernos <small>um por disciplina · ${tot} ${tot === 1 ? 'questão' : 'questões'} para rever</small></h3>
+      <div class="cadg">${mids.map(m => {const Lm = L.filter(q => q.mid === m), ne = Lm.filter(err).length, ult = Lm.map(q => (R[q.id] || {}).d || '').sort().pop(), as = new Set(Lm.map(q => q.aid).filter(Boolean)).size;
+        return `<button class="cad" data-qcm="${m}" style="--c:${MAT[m].cor}"><b>${esc(MAT[m].nome)}</b><span class="cn">${ne}</span><span class="muted">${ne === 1 ? 'erro' : 'erros'} para rever${Lm.length > ne ? ' · '+(Lm.length - ne)+' com anotação' : ''}</span><span class="muted">${as} ${as === 1 ? 'assunto' : 'assuntos'}${ult ? ' · último em '+dm(ult).slice(0,5) : ''}</span></button>`}).join('')}</div></section>`;
+  }
+  const m = V.qcm, Lm = L.filter(q => q.mid === m), st = V.qcs || 'rever', ass = V.qca || '';
+  const as = [...new Set(Lm.map(q => q.aid))].map(id => id ? EDITAL.find(a => a.id === id) : null);
+  const F = Lm.filter(q => (!ass || (ass === '-' ? !q.aid : q.aid === ass)) && (st === 'todas' || (st === 'rever' ? err(q) : !err(q)))).sort((a,b) => ((R[b.id] || {}).d || '').localeCompare((R[a.id] || {}).d || '')), vis = V.qcadAll ? F : F.slice(0,15);
+  const optA = [...new Set(Lm.map(q => q.aid))].map(id => {const a = id ? EDITAL.find(x => x.id === id) : null, n = Lm.filter(q => q.aid === id).length, t = a ? a.t : 'Sem assunto no edital'; return `<option value="${id || '-'}"${ass === (id || '-') ? ' selected' : ''}>${esc(t.length > 44 ? t.slice(0,42)+'…' : t)} (${n})</option>`}).join('');
+  return `<section class="qcard"><button class="linkbtn" data-qcm="" style="margin-bottom:8px">‹ Todos os cadernos</button>
+    <h3 class="qh" style="color:${MAT[m].cor}">Caderno de ${esc(MAT[m].nome)} <small>${Lm.filter(err).length} para rever · ${Lm.length} no total</small></h3>
+    <div class="qgrid"><label class="f">Assunto<select id="qcA"><option value="">Todos os assuntos</option>${optA}</select></label>
+    <label class="f">Mostrar<select id="qcS">${[['rever','Só o que ainda erro'],['acertou','Já acertei depois'],['todas','Tudo']].map(([v,t]) => `<option value="${v}"${st === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label></div>
+    <button class="btn" style="width:100%;margin:6px 0 4px" data-qcadtreina="1"${Lm.some(err) ? '' : ' disabled'}>Treinar os erros deste caderno</button>
+    <p class="muted" style="margin:6px 0 0">Anote por que errou (confundiu o prazo, trocou a autoridade…). Ao acertar a questão de novo, ela sai de "ainda erro", mas a anotação fica.</p></section>
+    <section class="qcard">${F.length ? vis.map(q => {const a = q.aid ? EDITAL.find(x => x.id === q.aid) : null; return `<div class="qcad">${a ? `<span class="sub" style="display:inline;margin:0">${esc(a.t.length > 60 ? a.t.slice(0,58)+'…' : a.t)}</span>` : ''}${err(q) ? '' : '<span class="selo ok">acertou depois</span>'}
       <p>${esc(q.e)}</p><p><b>Gabarito:</b> ${gabTxt(q)}${R[q.id] && R[q.id].d ? ` <span class="muted">· errou em ${fmt(R[q.id].d)}</span>` : ''}</p><p class="muted">${esc(q.c)}</p>
       <textarea class="qnota" data-qn="${q.id}" maxlength="500" placeholder="Por que eu errei? (opcional)" aria-label="Anotação sobre esta questão">${esc(N[q.id] || '')}</textarea>
-      <button class="btn alt sm" data-qcad="${q.id}" style="margin-top:6px">Treinar de novo</button></div>`}).join('')}
-    ${L.length > 15 ? `<button class="btn alt sm" data-qcadall="1" style="margin-top:10px">${V.qcadAll ? 'Mostrar menos' : 'Ver todas ('+L.length+')'}</button>` : ''}</section>`;
+      <button class="btn alt sm" data-qcad="${q.id}" style="margin-top:6px">Treinar de novo</button></div>`}).join('') : '<p class="muted" style="margin:0">Nada neste filtro.</p>'}
+    ${F.length > 15 ? `<button class="btn alt sm" data-qcadall="1" style="margin-top:10px">${V.qcadAll ? 'Mostrar menos' : 'Ver todas ('+F.length+')'}</button>` : ''}</section>`;
 }
 function vDesempenho(c,p){
   const {F,L,hj,MB} = qStats(p), n = L.length, ok = L.filter(e => e.ok).length, er = n - ok, pc = pcT(ok,n);
@@ -2510,6 +2525,8 @@ document.addEventListener('click', e => {
   else if(d.qtreina){const p = PP(); V.qf = {m:d.qtreina, a:'', st:'todas', n:(V.qf && V.qf.n) || 10}; V.qtab = 'pratica'; V.qfim = false; if(!qIniciar(p,V.qf.n)) toast('Sem questões nessa disciplina'); keep(); scrollTo(0,0)}
   else if(d.qpeso){const p = PP(), [m,dl] = d.qpeso.split(':'); p.pesos = p.pesos || {}; p.pesos[m] = Math.max(1, Math.min(5, (p.pesos[m] || 1) + Number(dl))); save(); keep()}
   else if(d.qcad){const p = PP(); V.qsx = {ids:[d.qcad], i:0, ok:0, f:0}; V.qa = d.qcad; V.qresp = null; V.qfim = false; keep(); const e = document.querySelector('.qbody'); if(e) e.scrollTop = 0}
+  else if(d.qcm !== undefined){V.qcm = d.qcm; V.qca = ''; V.qcs = 'rever'; V.qcadAll = false; keep(); scrollTo(0,0)}
+  else if(d.qcadtreina){const p = PP(); V.qf = {m:V.qcm, a:(V.qca && V.qca !== '-') ? V.qca : '', st:'erradas', n:(V.qf && V.qf.n) || 10}; V.qtab = 'pratica'; V.qfim = false; if(!qIniciar(p,V.qf.n)) toast('Sem erros para treinar'); keep(); scrollTo(0,0)}
   else if(d.qcadall){V.qcadAll = !V.qcadAll; keep()}
   else if(d.qconf){const p = PP(), q = V.qa && qDoBanco(V.qa); if(!q) return; p.qconf = p.qconf || {}; const k = q.base || q.id; if(p.qconf[k]){delete p.qconf[k]; toast('Marcação tirada')} else {p.qconf[k] = hoje(); toast('Marcada como conferida por você')} save(); keep()}
   else if(d.qtab){V.qtab = d.qtab; V.qfim = false; keep(); scrollTo(0,0)}
@@ -2597,6 +2614,8 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', e => {
   if(e.target.dataset && e.target.dataset.qn !== undefined){const p = PP(); p.qnotas = p.qnotas || {}; const v = e.target.value.trim().slice(0,500); if(v) p.qnotas[e.target.dataset.qn] = v; else delete p.qnotas[e.target.dataset.qn]; save(); toast('Anotação salva'); return}
+  if(e.target.id === 'qcA'){V.qca = e.target.value; V.qcadAll = false; keep(); return}
+  if(e.target.id === 'qcS'){V.qcs = e.target.value; V.qcadAll = false; keep(); return}
   if(e.target.id === 'rstFile' && e.target.files[0]){const f = e.target.files[0], rd = new FileReader(); rd.onload = () => {try{const j = JSON.parse(rd.result), n = j && j.dados ? j.dados : j; if(!n || !Array.isArray(n.perfis)) throw 0; S = n; save(); toast('Progresso restaurado do arquivo'); render()}catch(err){toast('Esse arquivo não parece um backup do app')}}; rd.readAsText(f); e.target.value = ''; return}
   if(e.target.id === 'simTipo'){V.simTipo = e.target.value; keep(); return}
   if(/^qs[PDMAFR]$/.test(e.target.id || '')){const k = {P:'per', D:'dia', M:'m', A:'a', F:'f', R:'r'}[e.target.id[2]]; V.qst = {...(V.qst || {per:'7'}), [k]:e.target.value}; if(k === 'm') V.qst.a = ''; if(k === 'per' && e.target.value === 'dia' && !V.qst.dia) V.qst.dia = hoje(); keep(); return}
