@@ -29,6 +29,9 @@
 <script src="q-ibge2.js"></script>
 <script src="q-comentarios2.js"></script>
 <script src="q-cf.js"></script>
+<script src="q-pcpe.js"></script>
+<script src="q-alias.js"></script>
+<script src="q-rev.js"></script>
 <script src="q-penal.js"></script>
 <script src="q-leis.js"></script>
 <script src="q-cpp.js"></script>
@@ -521,6 +524,7 @@ fieldset.mated{border:0;border-left:5px solid var(--c);margin:0 0 14px;min-width
 .qexp h4{margin:0 0 6px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}.qexp p{margin:0;font-size:calc(var(--qfz,18px) - 1px);line-height:1.6}
 .qalts{list-style:none;margin:0;padding:0;display:grid;gap:8px}.qalts li{display:flex;gap:10px;align-items:flex-start;border:0;padding:0;font-weight:400;font-size:calc(var(--qfz,18px) - 3px);line-height:1.5}
 .qalts li>div{flex:1;min-width:0}.qalts li .ai{flex:none;margin-top:1px}.qalts li .ai svg{width:20px;height:20px}.qalts li.g .ai{color:var(--ct)}.qalts li.n .ai{color:var(--fx);opacity:.75}.qalts li.g{font-weight:600}
+.selo{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;margin-left:6px;background:var(--bg);color:var(--mut);vertical-align:middle}.selo.ok{background:color-mix(in srgb,#1d8a52 16%,transparent);color:#1d8a52}
 .qbase{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;margin:2px 0 10px}.qbase span{background:var(--bg);color:var(--mut);border-radius:8px;padding:3px 8px;font-weight:600}.qbase b{font-weight:600}
 .qmc button.ok .qL,.qmc button b{flex:none}
 .qmc button{border-radius:16px;padding:14px;min-height:56px}.qbtns button{border-radius:16px;min-height:60px}
@@ -560,6 +564,7 @@ body.qlock{overflow:hidden}
 .nv-it{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}.nv-it h3{font-size:19px;margin:6px 0 2px}.nv-it p{margin:0 0 8px}.nv-it .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .nv-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:color-mix(in srgb,var(--g) 14%,transparent);color:var(--g)}
 .nv-dica p{font-size:17px;line-height:1.5;margin:0 0 6px}
+#upd{position:fixed;left:12px;right:12px;top:max(12px,env(safe-area-inset-top));z-index:50;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--ink);color:var(--bg);font:600 15px 'Barlow',sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}#upd span{flex:1}#upd button{min-height:40px;padding:0 14px;border-radius:10px;border:0;font:700 15px 'Barlow',sans-serif;background:var(--g);color:#fff}#upd #updX{background:transparent;color:inherit;font-size:22px;padding:0 8px}
 .tabs.t6 button{font-size:11.5px;letter-spacing:-.1px}
 html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 .tabs.t7 button{font-size:10.5px;letter-spacing:-.2px}.tabs.t7 button svg{width:20px;height:20px}html.desk .tabs.t7 button{font-size:15px;letter-spacing:0}html.desk .tabs.t7 button svg{width:22px;height:22px}
@@ -573,7 +578,7 @@ html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 <div class="volta" id="volta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>
 {
-const VERSAO = '4.17.1';
+const VERSAO = '4.18.0';
 /* Computador = tela de 1024 px ou mais E mouse/trackpad como ponteiro principal.
    Tablet (iPad, Android) e celular têm toque como ponteiro principal, então continuam com o layout do celular,
    mesmo um iPad de 11" deitado. */
@@ -1448,10 +1453,11 @@ function banco(){
   if(K[fm]) return K[fm];
   const L = [];
   for(const q of window.BANCO.qs){
+    if(q.ni && CX.ibge) continue;
     const mid = SUBJ.find(m => canonM(MAT[m].nome) === canonM(q.m)); if(!mid) continue;
-    const as = EDITAL.find(a => a.m === mid && nrm(a.t).startsWith(nrm(q.a))), aid = as ? as.id : '', lei = leiDe(q.f);
-    if(q.o && fm === 'ce') q.o.forEach((t,i) => L.push({id:q.id+'.'+i, base:q.id, m:q.m, a:q.a, e:q.e+' '+t, g:i === q.g, c:(q.ca && q.ca[i]) || q.c, ctx:q.ca && q.ca[i] ? ((window.BANCO.com && window.BANCO.com[q.id]) || q.c) : '', f:q.f, rev:q.rev, mid, aid, lei}));
-    else L.push({...(q.o ? embaralha(q) : q), c:(window.BANCO.com && window.BANCO.com[q.id]) || q.c, base:q.id, mid, aid, lei});
+    const AL = window.BANCO.alias || {}, as = EDITAL.find(a => a.m === mid && (nrm(a.t).startsWith(nrm(q.a)) || (AL[nrm(a.t)] || []).some(x => nrm(x) === nrm(q.a)))), aid = as ? as.id : '', lei = leiDe(q.f), rv = q.rev || (window.BANCO.rev || {})[q.id] || '';
+    if(q.o && fm === 'ce') q.o.forEach((t,i) => L.push({id:q.id+'.'+i, base:q.id, m:q.m, a:q.a, e:q.e+' '+t, g:i === q.g, c:(q.ca && q.ca[i]) || q.c, ctx:q.ca && q.ca[i] ? ((window.BANCO.com && window.BANCO.com[q.id]) || q.c) : '', f:q.f, rev:rv, mid, aid, lei}));
+    else L.push({...(q.o ? embaralha(q) : q), c:(window.BANCO.com && window.BANCO.com[q.id]) || q.c, base:q.id, rev:rv, mid, aid, lei});
   }
   K[fm] = L; return L;
 }
@@ -1524,7 +1530,7 @@ function qCard(c,p,q){
   const resp = V.qresp && V.qresp.id === q.id ? V.qresp.r : null, as = q.aid ? EDITAL.find(a => a.id === q.aid) : null;
   return `<div class="qfoco" style="--qfz:${qfz()}px"><div class="qtop"><button class="btn alt sm" data-qstop="1">‹ Sair</button><span class="qpos">Questão ${X.i+1} de ${n}</span><span class="qz"><button data-qfz="-1" aria-label="Diminuir a letra">A−</button><button data-qfz="1" aria-label="Aumentar a letra">A+</button></span></div>
     <div class="qbar"><i style="width:${Math.round(100*(X.i + (resp === null ? 0 : 1))/n)}%"></i></div>
-    <div class="qbody"><div>${tag(q.mid)}${as ? `<span class="sub" style="display:inline">${esc(as.t.length > 60 ? as.t.slice(0,58)+'…' : as.t)}</span>` : ''}</div>
+    <div class="qbody"><div>${tag(q.mid)}${as ? `<span class="sub" style="display:inline">${esc(as.t.length > 60 ? as.t.slice(0,58)+'…' : as.t)}</span>` : ''}${q.rev ? '<span class="selo ok" title="Conferida por uma pessoa na fonte">✓ Revisada</span>' : '<span class="selo" title="Questão autoral ainda não conferida por outra pessoa: confira na fonte">Aguardando revisão</span>'}</div>
     <p class="qenun">${esc(q.e)}</p>
     ${resp === null ? qBotoes(q,'') : qBotoes(q,resp,'data-qx',true) + qFeedback(q,resp,p)}</div>
     <div class="qfoot">${resp === null ? '<button class="btn alt" data-qnext="1">Pular</button>' : `<button class="btn" data-qnext="1">${X.i + 1 >= n ? 'Ver resultado' : 'Próxima questão'}</button>`}</div></div>`;
@@ -1601,6 +1607,8 @@ function vQuestoes(c,p){
   if(cur) return qCard(c,p,cur);
   const tb = V.qtab === 'stats' ? 'stats' : 'pratica';
   let html = `<div class="qseg qtabs" role="tablist"><button data-qtab="pratica" class="${tb === 'pratica' ? 'sel' : ''}" role="tab">Praticar</button><button data-qtab="stats" class="${tb === 'stats' ? 'sel' : ''}" role="tab">Desempenho</button></div>`;
+  const B = banco(), nr = B.filter(q => q.rev).length;
+  html += `<p class="muted fnt" style="margin:6px 2px 0">${nr} de ${B.length} questões revisadas por uma pessoa${nr ? '' : '. As demais são autorais e ainda aguardam conferência: confira sempre na fonte'}.</p>`;
   if(V.qfim && tb === 'pratica') html += qResultado(p);
   return html + (tb === 'stats' ? vDesempenho(c,p) : vPratica(c,p));
 }
@@ -1790,6 +1798,7 @@ function telaSobre(app){
   <li>Login e nuvem: Firebase Authentication e Cloud Firestore, do Google (SDK sob Apache License 2.0).</li>
   <li>Apostila "Conhecimentos básicos para o Censo Agropecuário, Florestal e Aquícola" (IBGE / ENCE / CTA), distribuída sem alterações, como publicada pela Fundação Cesgranrio.</li>
   <li>Conteúdo baseado no Edital IBGE nº 03/2026 e sua retificação.</li>
+  <li>Radar e Novidades: um robô (GitHub Actions) lê, uma vez por dia, só os títulos e links públicos de listas do <a href="https://www.pciconcursos.com.br/concursos/nordeste/" target="_blank" rel="noopener">PCI Concursos</a>, do <a href="https://blog.grancursosonline.com.br/ultimas-noticias/" target="_blank" rel="noopener">Blog do Gran</a> e do <a href="https://concursos.estrategia.com/portal/" target="_blank" rel="noopener">Estratégia Concursos</a>. O app guarda apenas o título, o estado, a data e o link e sempre leva à página de origem; o conteúdo completo pertence a cada site. Sem relação oficial com eles.</li>
   <li>Nomes das aulas citados como referência do curso Gran. Sem relação oficial com Gran, Cesgranrio ou IBGE.</li>
   <li>Vitrine de concursos montada a partir dos editais oficiais (Cebraspe, Instituto AOCP, CPCon/UEPB e COMPEC/IFPB). Datas e conteúdos podem mudar: confira sempre o site da banca.</li>
   <li>Gran, Estratégia, Aprova, Focus, Direção, AlfaCon, QConcursos e YouTube são marcas dos seus donos. O app só abre o link do curso que você salvar.</li></ul></section>
@@ -2564,6 +2573,27 @@ setInterval(() => {
 setInterval(lembreteTick, 30000);
 document.addEventListener('visibilitychange', () => {if(!document.hidden) lembreteTick()});
 iniciarNuvem();
+/* v4.18: aviso de versão nova. Compara a versão desta página com a do sw.js publicado (o nome do cache tem a versão) */
+const UPD = {ver:null, ult:0};
+function mostraUpd(v){
+  if(UPD.ver === v) return; UPD.ver = v;
+  document.getElementById('upd')?.remove();
+  const el = document.createElement('div'); el.id = 'upd'; el.setAttribute('role','status');
+  el.innerHTML = `<span>Nova versão disponível (v${esc(v)}).</span><button type="button" id="updOk">Atualizar</button><button type="button" id="updX" aria-label="Agora não">×</button>`;
+  document.body.appendChild(el);
+  el.querySelector('#updOk').onclick = async () => {
+    try{const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(r => r.update()))}catch(e){}
+    try{for(const k of await caches.keys()) await caches.delete(k)}catch(e){}
+    location.reload();
+  };
+  el.querySelector('#updX').onclick = () => el.remove();
+}
+function checaVersao(){
+  if(!(location.protocol === 'https:' || location.hostname === 'localhost') || /claude\.ai$|claudeusercontent\.com$/.test(location.hostname)) return;
+  if(Date.now() - UPD.ult < 60000) return; UPD.ult = Date.now();
+  fetch('sw.js', {cache:'no-store'}).then(r => r.text()).then(t => {const m = /const C = 'estudos-v([\d-]+)'/.exec(t); if(m){const v = m[1].replace(/-/g,'.'); if(v !== VERSAO) mostraUpd(v)}}).catch(() => {});
+}
+setTimeout(checaVersao, 4000); document.addEventListener('visibilitychange', () => {if(document.visibilityState === 'visible') checaVersao()});
 try{if('serviceWorker' in navigator && location.protocol === 'https:' && !/claude\.ai$|claudeusercontent\.com$/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {})}catch(e){}
 }
 </script>

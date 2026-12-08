@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v4.18.0 · 08/12/2026
+- **Aviso de nova versão**: quando sai uma versão nova, aparece no topo "Nova versão disponível" com o botão **Atualizar**. Chega de ficar preso na versão antiga por causa do cache.
+- **Edital da PCPE totalmente coberto**: agora os 97 assuntos têm questão (antes eram 72). Foram 29 questões novas em Legislação Estadual (Constituição de PE, Leis 6.425/1972 e 6.123/1968, LC 137/2008 e 317/2015), Informática, Estatística, Português (gêneros textuais e correspondência oficial), Constitucional, Administrativo, Penal (Lei Henry Borel) e Raciocínio Lógico. A legislação estadual foi conferida no texto oficial; o que não deu para conferir ficou de fora.
+- **Assuntos de Português da PCPE** passam a contar as questões de Português que já existiam (mapa em `q-alias.js`), sem reescrever nada.
+- **Selo "Revisada"** em cada questão, com o contador "N de M questões revisadas por uma pessoa" em Questões. Hoje nenhuma foi revisada por pessoa, então todas aparecem como "Aguardando revisão". `python3 tools/pendentes.py` lista o que falta.
+- **Créditos**: Sobre e créditos agora cita PCI Concursos, Blog do Gran e Estratégia Concursos como origem do Radar, com links.
+- **Testes automáticos**: cada PR roda sintaxe, validação do banco de questões e testes no navegador (GitHub Actions, pasta `tools/testes`).
+
 ## v4.17.1 · 08/12/2026
 - **Abinhas dentro das Novidades**: o cartão agora tem quatro abas, **Resumo** (contadores, fecha em breve e as próximas datas de todos os seus concursos), **Inscrições** (o antigo Radar de concursos, com filtro por estado), **Notícias** e **Dicas**. Dá para recolher o cartão. O Radar e as Notícias que ficavam no fim da página foram para dentro dele, e a página ficou bem mais curta.
 
