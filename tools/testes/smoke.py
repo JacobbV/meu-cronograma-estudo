@@ -38,8 +38,10 @@ async def pcpe(pw):
     await pg.click('[data-usar="pcpe-agente-2026"]'); await pg.wait_for_timeout(600)
     if await pg.locator('#bvOk').count(): await pg.click('#bvOk')
     await pg.click('[data-tab=questoes]'); await pg.wait_for_timeout(300)
+    ok('questões revisadas por uma pessoa' in await pg.inner_text('main'), 'contador de questões revisadas aparece')
     await pg.click('[data-qtab=pratica]'); await pg.click('[data-qfmt=mc]')
     await pg.select_option('#qfN', '5'); await pg.click('[data-qgo]'); await pg.wait_for_timeout(300)
+    ok(await pg.locator('.selo').count() >= 1, 'selo Revisada/Aguardando aparece na questão')
     for _ in range(5):
         await pg.locator('[data-qans]').nth(0).click(); await pg.wait_for_timeout(100)
         await pg.click('[data-qnext]'); await pg.wait_for_timeout(100)

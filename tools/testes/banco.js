@@ -7,6 +7,7 @@ const arqs=fs.readdirSync(R).filter(f=>/^q-.*\.js$/.test(f)&&!/comentarios/.test
 load('questoes.js'); arqs.forEach(load);
 const w={};(new Function('window',fs.readFileSync(path.join(R,'vitrine.js'),'utf8')))(w);
 const nrm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const canon=x=>nrm(x).replace(/^nocoes (de|do|da|dos|das) /,'').replace(/^lingua portuguesa$/,'portugues').replace(/^matematica e raciocinio logico$/,'matematica');
 const ali=(window.BANCO.alias)||{};
 let bad=0;const ids=new Set();
 const erro=(m)=>{console.log('ERRO',m);bad++};
@@ -25,7 +26,7 @@ const t=w.VITRINE.find(x=>x.id==='pcpe-agente-2026');
 let tem=0,tot=0;
 for(const m of t.materias){let ok=0;
   for(const tp of m.topicos){tot++;
-    const n=window.BANCO.qs.filter(q=>nrm(m.nome).slice(0,12)===nrm(q.m).slice(0,12)&&(nrm(tp[0]).startsWith(nrm(q.a))||(ali[nrm(tp[0])]||[]).some(a=>nrm(a)===nrm(q.a)))).length;
+    const n=window.BANCO.qs.filter(q=>canon(m.nome)===canon(q.m)&&(nrm(tp[0]).startsWith(nrm(q.a))||(ali[String(tp[0]).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()]||[]).some(a=>nrm(a)===nrm(q.a)))).length;
     if(n){ok++;tem++}}
   console.log(`${ok}/${m.topicos.length} assuntos com questão | ${m.nome}`);}
 console.log(`\nquestões: ${window.BANCO.qs.length} | cobertura PCPE Agente: ${tem}/${tot} | com erro: ${bad}`);
