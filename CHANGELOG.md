@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## v4.17.1 · 08/12/2026
+- **Abinhas dentro das Novidades**: o cartão agora tem quatro abas, **Resumo** (contadores, fecha em breve e as próximas datas de todos os seus concursos), **Inscrições** (o antigo Radar de concursos, com filtro por estado), **Notícias** e **Dicas**. Dá para recolher o cartão. O Radar e as Notícias que ficavam no fim da página foram para dentro dele, e a página ficou bem mais curta.
+
 ## v4.17.0 · 08/12/2026
 - **Novidades foi para a Vitrine**: saiu da barra de baixo (que voltou a ter 6 abas no PCPE e 7 no IBGE) e agora é um cartão logo acima da Vitrine, na tela "Meus concursos". Mostra contadores, "Fecha em breve", as próximas datas de todos os seus concursos, novas inscrições e uma dica de estudo. O botão "Ver mais novidades e notícias" abre a lista completa. O selo "novo" some quando você abre.
 - **Vitrine repaginada**: cada cartão agora mostra vagas, data da prova e fim da inscrição em três caixinhas, com os dias que faltam (em vermelho quando a inscrição fecha em até 7 dias).

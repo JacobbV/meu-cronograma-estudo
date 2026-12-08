@@ -444,6 +444,7 @@ fieldset.mated{border:0;border-left:5px solid var(--c);margin:0 0 14px;min-width
 .bar2{height:10px;border-radius:6px;background:var(--rest);overflow:hidden;margin:6px 0}
 .bar2 i{display:block;height:100%;background:var(--g);border-radius:6px;transition:width .4s}
 .nv .nv-met{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nv .nv-met div{padding:8px 10px}.nv .nv-met b{font-size:28px}.nv .nv-met span{font-size:12px;line-height:1.25;display:block}
+.nv-ac{display:flex;align-items:center;gap:10px}.nv-tabs{display:flex;gap:18px;overflow-x:auto;border-bottom:1px solid var(--line);margin:0 0 14px;scrollbar-width:none}.nv-tabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:8px 0;min-height:44px;font:600 16px 'Barlow',sans-serif;color:var(--mut)}.nv-tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--g)}.nv-row .linkbtn{font-size:13px}
 .nv-top{display:flex;align-items:center;gap:14px;margin-bottom:8px}
 .nv-n{width:60px;height:60px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:700 30px 'Barlow Condensed',sans-serif;box-shadow:0 0 0 4px var(--g2);flex:none}
 .nv-top b{display:block;font:700 24px/1.1 'Barlow Condensed',sans-serif}
@@ -572,7 +573,7 @@ html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 <div class="volta" id="volta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>
 {
-const VERSAO = '4.17.0';
+const VERSAO = '4.17.1';
 /* Computador = tela de 1024 px ou mais E mouse/trackpad como ponteiro principal.
    Tablet (iPad, Android) e celular têm toque como ponteiro principal, então continuam com o layout do celular,
    mesmo um iPad de 11" deitado. */
@@ -1816,22 +1817,6 @@ function carregaRadar(){
   fetch('radar.json', {cache:'no-cache'}).then(r => r.json()).then(j => {RADAR = j && Array.isArray(j.itens) ? j : {itens:[]}; if(V.view === 'concursos') keep()}).catch(() => {RADAR = {itens:[], erro:1}; if(V.view === 'concursos') keep()});
 }
 const FONTEN = {pci:'PCI Concursos', gran:'Blog do Gran', 'estrategia-mapa':'Estratégia', estrategia:'Estratégia'};
-function radarCard(x){
-  const info = [x.vagas ? x.vagas+' vagas' : '', x.salario ? 'até '+x.salario : '', (x.niveis||[]).join(' / '), x.inscricoesAte ? 'Inscrições até '+dmy(x.inscricoesAte) : ''].filter(Boolean).join(' · ');
-  return `<article class="card vit"><div class="vt"><span class="st st-novo">Novo · sem conteúdo ainda</span><span class="muted">${esc(x.uf||'')}</span></div><h3>${esc(x.nome)}</h3>
-    ${info ? `<p class="vi">${esc(info)}</p>` : ''}<div class="row" style="margin-top:10px"><button class="btn sm" data-radar="${esc(x.id)}">Montar cronograma</button>${seguro(x.link) ? `<a class="btn alt sm" href="${esc(seguro(x.link))}" target="_blank" rel="noopener">Ver detalhes</a>` : ''}</div></article>`;
-}
-function radarUI(){
-  carregaRadar();
-  const it = RADAR && RADAR.itens || []; if(!it.length) return '';
-  const uf = V.ruf || '', ufs = [...new Set(it.map(x => x.uf).filter(Boolean))].sort();
-  const ins = it.filter(x => x.tipo === 'inscricoes' && (!uf || x.uf === uf)), nots = it.filter(x => x.tipo === 'noticia' && (!uf || x.uf === uf)).slice(0, 20);
-  return `<h2 style="font-size:26px;margin:22px 0 4px">Radar de concursos</h2><p class="muted" style="margin:0 0 10px">Um robô olha todo dia o PCI Concursos, o blog do Gran e o Estratégia${RADAR.atualizado ? ' (última vez em '+dmy(RADAR.atualizado)+')' : ''}. São cards básicos: para ter o cronograma, monte com o edital.</p>
-    <label class="f">Estado<select id="rUf"><option value="">Todos</option>${ufs.map(u => `<option${u===uf?' selected':''}>${u}</option>`).join('')}</select></label>
-    <div class="gridv">${ins.slice(0, V.rmais ? 300 : (DESK() ? 12 : 10)).map(radarCard).join('') || '<p class="muted">Nenhum concurso com inscrição aberta nesse estado.</p>'}</div>
-    ${ins.length > (DESK() ? 12 : 10) && !V.rmais ? `<button class="btn alt" data-rmais="1" style="width:100%;margin-bottom:12px">Ver mais ${ins.length - (DESK() ? 12 : 10)}</button>` : ''}
-    ${nots.length ? `<details class="card"><summary><h3 style="margin:0">Notícias de concursos (${nots.length})</h3></summary><ul class="dots-list" style="margin-top:10px">${nots.map(n => `<li><a href="${esc(seguro(n.link))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="muted">· ${esc(FONTEN[n.fonte]||'')} · </span><button class="linkbtn" data-radar="${esc(n.id)}" style="min-height:0;padding:0">montar cronograma</button></li>`).join('')}</ul></details>` : ''}`;
-}
 /* Comunidade: modelos publicados por quem montou o cronograma a partir do edital (coleção "modelos" no Firestore) */
 const COM = {lista:null, carregando:false};
 function modeloDaComunidade(id, d){
@@ -1899,7 +1884,6 @@ function vitrine(pf){
   return `<h2 style="font-size:26px;margin:22px 0 4px">Vitrine de concursos</h2><p class="muted" style="margin:0 0 10px">Cronogramas prontos, montados a partir dos editais. Escolha um e ele vem com o edital verticalizado, a fila do dia e o foguinho.</p>
     <div class="filtros" role="group" aria-label="Filtro da vitrine">${[['todos','Todos',ms.length],['abertas','Inscrições abertas',n('abertas')],['pos','Pós-edital',n('pos')],['pre','Pré-edital',n('pre')], ...(COM.lista && COM.lista.length ? [['com','Comunidade',COM.lista.length]] : [])].map(([k,l,q]) => `<button data-vf="${k}" aria-pressed="${f===k}">${l} <span>${q}</span></button>`).join('')}</div>
     <div class="gridv">${lista.map(([t]) => cardVitrine(t,pf)).join('') || '<p class="muted">Nada nesse filtro.</p>'}</div>
-    ${f === 'todos' || f === 'abertas' ? radarUI() : ''}
     <section class="card novo"><h2>Seu concurso não está aqui?</h2><p class="muted" style="margin:-4px 0 12px">Envie o PDF do edital ou cole o conteúdo programático. O app separa as matérias e os assuntos e monta o cronograma igual ao dos concursos da vitrine.</p><button class="btn" data-go="novo">Montar a partir do edital</button></section>`;
 }
 /* cria o concurso do usuário a partir de um modelo da vitrine */
@@ -2103,28 +2087,38 @@ const DICAS = [
 const semKey = () => {const d = parse(hoje()); return addD(hoje(), -((d.getDay()+6)%7))};
 function novidades(pf){
   carregaRadar();
-  const h = hoje(), IT = RADAR && RADAR.itens || [], mais = !!V.nvMais, visto = S.nvSem === semKey();
+  const h = hoje(), IT = RADAR && RADAR.itens || [], visto = S.nvSem === semKey(), aba = V.nvTab || 'resumo', fechado = !!S.nvFechado;
+  const PRI = x => ['PE','PB'].includes(x.uf) ? 0 : 1, sem = addD(h,-7);
   const ins = IT.filter(x => x.tipo === 'inscricoes' && (!x.inscricoesAte || x.inscricoesAte >= h));
-  const PRI = x => ['PE','PB'].includes(x.uf) ? 0 : 1, sem = addD(h,-7), vagas = x => parseInt(String(x.vagas).replace(/\D/g,'')) || 0;
-  const novos = ins.filter(x => (x.visto||'') >= sem).sort((a,b) => PRI(a) - PRI(b) || vagas(b) - vagas(a));
-  const fecham = ins.filter(x => x.inscricoesAte && x.inscricoesAte <= addD(h,7)).sort((a,b) => PRI(a) - PRI(b) || a.inscricoesAte.localeCompare(b.inscricoesAte));
-  let nots = IT.filter(x => x.tipo === 'noticia'); const nn = nots.filter(x => (x.visto||'') >= sem); nots = (nn.length ? nn : nots).slice(0,5);
-  const datas = []; for(const id of pf.concursos){const c = concById(id); if(!c) continue; for(const x of (c.datas||[]).filter(x => x[0] >= h).slice(0,2)) datas.push([x[0], c.nome, x[1]]); if(c.data && c.data >= h) datas.push([c.data, c.nome, 'Prova'])}
-  datas.sort((a,b) => a[0].localeCompare(b[0])); const dts = datas.slice(0, mais ? 8 : 3);
-  const dica = DICAS[(Math.floor(parse(semKey()).getTime()/6048e5) + (V.dicaN||0)) % DICAS.length];
+  const novos = ins.filter(x => (x.visto||'') >= sem), fecham = ins.filter(x => x.inscricoesAte && x.inscricoesAte <= addD(h,7)).sort((a,b) => PRI(a) - PRI(b) || a.inscricoesAte.localeCompare(b.inscricoesAte));
   const quando = d => {const n = diasAte(d); return n === 0 ? 'hoje' : n === 1 ? 'amanhã' : 'em '+n+' dias'};
   const info = x => [x.vagas ? x.vagas+' vagas' : '', x.salario ? 'até '+x.salario : '', x.inscricoesAte ? 'inscrições até '+dm(x.inscricoesAte) : ''].filter(Boolean).join(' · ');
-  const linha = x => `<li class="nv-row"><div><span class="nv-tag">${esc(x.uf || 'BR')}</span> <b>${esc(x.nome)}</b><div class="muted">${esc(info(x))}</div></div><button class="btn alt sm" data-radar="${esc(x.id)}">Montar</button></li>`;
-  const vazio = !IT.length;
-  return `<section class="card nv" aria-label="Novidades da semana"><div class="nv-top"><div><div class="nv-k">Semana de ${dm(semKey())}</div><h2>Novidades da semana</h2></div>${visto ? '' : '<span class="nv-novo">novo</span>'}</div>
-    ${vazio ? `<p class="muted" style="margin:0">${RADAR && RADAR.erro ? 'Não deu para carregar o radar agora. Tente de novo mais tarde.' : 'Carregando as novidades…'}</p>` : `
-    <div class="nv-met"><div><b>${ins.length}</b><span>inscrições abertas</span></div><div><b>${novos.length}</b><span>novas na semana</span></div><div><b>${fecham.length}</b><span>fecham em 7 dias</span></div></div>
-    ${fecham.length ? `<h3 class="nv-h">Fecha em breve</h3><ul class="tl">${fecham.slice(0, mais ? 8 : 2).map(x => `<li><b>${dm(x.inscricoesAte)}</b><span>${esc(x.nome)}${x.uf ? ' · '+esc(x.uf) : ''}<small class="muted"> · ${quando(x.inscricoesAte)}</small></span></li>`).join('')}</ul>` : ''}
-    ${dts.length ? `<h3 class="nv-h">Suas próximas datas</h3><ul class="tl">${dts.map(([d,n,t]) => `<li class="${t === 'Prova' ? 'big' : ''}"><b>${dm(d)}/${d.slice(2,4)}</b><span>${esc(n)}: ${esc(t)}</span></li>`).join('')}</ul>` : ''}
-    ${novos.length ? `<h3 class="nv-h">Novas inscrições</h3><ul class="nv-list">${novos.slice(0, mais ? 8 : 2).map(linha).join('')}</ul>` : ''}
-    ${mais && nots.length ? `<h3 class="nv-h">Notícias</h3><ul class="dots-list">${nots.map(n => `<li><a href="${esc(seguro(n.link))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="muted">· ${esc(FONTEN[n.fonte]||'')}</span></li>`).join('')}</ul>` : ''}`}
-    <div class="nv-dica"><div class="nv-k">Dica de estudo</div><p>${esc(dica)}</p><button class="linkbtn" data-dica="1">Outra dica</button></div>
-    ${vazio ? '' : `<button class="btn alt" data-nvmais="1" style="width:100%;margin-top:12px">${mais ? 'Ver menos' : 'Ver mais novidades e notícias'}</button><p class="muted" style="text-align:center;font-size:12px;margin:10px 0 0">Fonte: radar diário do PCI Concursos, do blog do Gran e do Estratégia${RADAR && RADAR.atualizado ? ' (última leitura em '+dmy(RADAR.atualizado)+')' : ''}. Os títulos levam à página de origem.</p>`}</section>`;
+  const linha = x => `<li class="nv-row"><div><span class="nv-tag">${esc(x.uf || 'BR')}</span> <b>${esc(x.nome)}</b><div class="muted">${esc(info(x))}</div>${seguro(x.link) ? `<a class="linkbtn" href="${esc(seguro(x.link))}" target="_blank" rel="noopener">Ver detalhes</a>` : ''}</div><button class="btn alt sm" data-radar="${esc(x.id)}">Montar</button></li>`;
+  const TB = [['resumo','Resumo'],['insc','Inscrições'],['not','Notícias'],['dicas','Dicas']];
+  let corpo = '';
+  if(!IT.length && aba !== 'dicas') corpo = `<p class="muted" style="margin:0">${RADAR && RADAR.erro ? 'Não deu para carregar o radar agora. Tente de novo mais tarde.' : 'Carregando as novidades…'}</p>`;
+  else if(aba === 'resumo'){
+    const datas = []; for(const id of pf.concursos){const c = concById(id); if(!c) continue; for(const x of (c.datas||[]).filter(x => x[0] >= h).slice(0,2)) datas.push([x[0], c.nome, x[1]]); if(c.data && c.data >= h) datas.push([c.data, c.nome, 'Prova'])}
+    datas.sort((a,b) => a[0].localeCompare(b[0]));
+    corpo = `<div class="nv-met"><div><b>${ins.length}</b><span>inscrições abertas</span></div><div><b>${novos.length}</b><span>novas na semana</span></div><div><b>${fecham.length}</b><span>fecham em 7 dias</span></div></div>
+    ${fecham.length ? `<h3 class="nv-h">Fecha em breve</h3><ul class="tl">${fecham.slice(0,3).map(x => `<li><b>${dm(x.inscricoesAte)}</b><span>${esc(x.nome)}${x.uf ? ' · '+esc(x.uf) : ''}<small class="muted"> · ${quando(x.inscricoesAte)}</small></span></li>`).join('')}</ul>${fecham.length > 3 ? `<button class="linkbtn" data-nvtab="insc">Ver todas as inscrições</button>` : ''}` : ''}
+    ${datas.length ? `<h3 class="nv-h">Suas próximas datas</h3><ul class="tl">${datas.slice(0,4).map(([d,n,t]) => `<li class="${t === 'Prova' ? 'big' : ''}"><b>${dm(d)}/${d.slice(2,4)}</b><span>${esc(n)}: ${esc(t)}</span></li>`).join('')}</ul>` : ''}`;
+  } else if(aba === 'insc'){
+    const uf = V.ruf || '', ufs = [...new Set(ins.map(x => x.uf).filter(Boolean))].sort(), lista = ins.filter(x => !uf || x.uf === uf).sort((a,b) => PRI(a) - PRI(b) || (a.inscricoesAte || '9').localeCompare(b.inscricoesAte || '9')), lim = V.rmais ? 300 : 8;
+    corpo = `<p class="muted" style="margin:0 0 8px">Concursos com inscrição aberta que o robô achou. Para ter o cronograma, toque em Montar e use o edital.</p>
+    <label class="f">Estado<select id="rUf"><option value="">Todos</option>${ufs.map(u => `<option${u===uf?' selected':''}>${u}</option>`).join('')}</select></label>
+    <ul class="nv-list">${lista.slice(0,lim).map(linha).join('') || '<li class="muted">Nenhum concurso com inscrição aberta nesse estado.</li>'}</ul>
+    ${lista.length > lim ? `<button class="btn alt" data-rmais="1" style="width:100%;margin-top:8px">Ver mais ${lista.length - lim}</button>` : ''}`;
+  } else if(aba === 'not'){
+    const nots = IT.filter(x => x.tipo === 'noticia').slice(0,20);
+    corpo = nots.length ? `<ul class="dots-list">${nots.map(n => `<li><a href="${esc(seguro(n.link))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="muted">· ${esc(FONTEN[n.fonte]||'')}</span></li>`).join('')}</ul>` : '<p class="muted" style="margin:0">Sem notícias por enquanto.</p>';
+  } else {
+    const i0 = Math.floor(parse(semKey()).getTime()/6048e5) + (V.dicaN||0)*3;
+    corpo = [0,1,2].map(k => `<div class="nv-dica"><div class="nv-k">${k === 0 ? 'Dica da semana' : 'Mais uma'}</div><p>${esc(DICAS[(i0+k) % DICAS.length])}</p></div>`).join('') + `<button class="linkbtn" data-dica="1">Mostrar outras dicas</button>`;
+  }
+  const rod = IT.length && aba !== 'dicas' ? `<p class="muted" style="text-align:center;font-size:12px;margin:12px 0 0">Fonte: radar diário do PCI Concursos, do blog do Gran e do Estratégia${RADAR && RADAR.atualizado ? ' (última leitura em '+dmy(RADAR.atualizado)+')' : ''}. Os títulos levam à página de origem.</p>` : '';
+  return `<section class="card nv" aria-label="Novidades da semana"><div class="nv-top"><div><div class="nv-k">Semana de ${dm(semKey())}</div><h2>Novidades da semana</h2></div><div class="nv-ac">${visto ? '' : '<span class="nv-novo">novo</span>'}<button class="linkbtn" data-nvtoggle="1" aria-expanded="${!fechado}">${fechado ? 'Abrir' : 'Recolher'}</button></div></div>
+    ${fechado ? '' : `<div class="nv-tabs" role="tablist">${TB.map(([k,l]) => `<button role="tab" data-nvtab="${k}" aria-selected="${aba===k}">${l}</button>`).join('')}</div><div class="nv-corpo">${corpo}${rod}</div>`}</section>`;
 }
 const TABS = [['hoje','Hoje','<path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/><circle cx="12" cy="12" r="4"/>'],
   ['semana','Calendário','<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
@@ -2439,7 +2433,8 @@ document.addEventListener('click', e => {
   else if(d.vf){V.vf = d.vf; keep()}
   else if(d.rmais){V.rmais = true; keep()}
   else if(d.dica){V.dicaN = (V.dicaN||0) + 1; keep()}
-  else if(d.nvmais){V.nvMais = !V.nvMais; if(S.nvSem !== semKey()){S.nvSem = semKey(); save()} keep()}
+  else if(d.nvtab){V.nvTab = d.nvtab; V.rmais = false; if(S.nvSem !== semKey()){S.nvSem = semKey(); save()} keep()}
+  else if(d.nvtoggle){S.nvFechado = !S.nvFechado; if(S.nvSem !== semKey()) S.nvSem = semKey(); save(); keep()}
   else if(d.radar){const x = (RADAR && RADAR.itens || []).find(y => y.id === d.radar); if(!x) return;
     V.rascunho = {...novoRasc(), nome:x.nome || String(x.titulo||'').split(/[:!;|]/)[0].trim(), links:{inscricao:'', edital:seguro(x.link), banca:''}}; V.view = 'novo'; render(); scrollTo(0,0)}
   else if(d.publicar){const c = S.extras[d.publicar]; if(c) publicar(c)}
