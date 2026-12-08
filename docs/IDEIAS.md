@@ -14,6 +14,18 @@ Regra de ouro: tudo precisa continuar de graça (Firebase Spark, GitHub Pages e 
 - Selo "revisada", aviso de nova versão, testes automáticos em PR, cobertura de todos os assuntos da PCPE.
 - Radar em PE/PB por padrão, mapa de calor de acertos por assunto, recado pessoal na nuvem.
 
+## Saiu na v4.20.0
+- Previsão de nota, onde investir o tempo, reforço dos pontos fracos, mapa de calor tocável, caderno de erros com anotações, backup em arquivo e CSV.
+- Selo "Conferida por você" (conferência pessoal; o "Revisada" segue só para revisão feita por outra pessoa).
+- Regra de prova da PCPE lida do edital (A a E, sem desconto por erro, mínimo de 30 de 60).
+- 16 questões da Lei 6.425/1972 (partes disciplinares, texto original) e 14 questões de Português/Matemática do IBGE.
+
+## Em aberto da v4.20.0
+- Confirmar na redação vigente da Lei 6.425 (alterada depois de 1972) os artigos das questões novas.
+- Descobrir quais disciplinas compõem P1 (Noções de Direito) e P2 (Conhecimentos Específicos) no anexo do edital; só aí dá para pesar por bloco em vez de por disciplina.
+- Banca no Radar: o robô precisa extrair a banca de cada aviso (hoje o filtro depende de achar a banca no título).
+- Banco do IBGE ainda é bem menor que o da PCPE: seguir equilibrando, principalmente Conhecimentos Técnicos (apostila do Censo Agro).
+
 ## Próximas
 1. **Banco de questões** (saiu na 4.9.0 para a PCPE, 180 questões autorais). Falta: conferência por uma pessoa (campo `rev`), Legislação Estadual de PE, Português/Informática/Raciocínio Lógico, bancos de outros concursos.
    - Questões autorais por disciplina e assunto, com gabarito, comentário e fonte exata (artigo de lei, súmula).
