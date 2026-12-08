@@ -30,6 +30,7 @@
 <script src="q-comentarios2.js"></script>
 <script src="q-cf.js"></script>
 <script src="q-pcpe.js"></script>
+<script src="q-pcpe2.js"></script>
 <script src="q-alias.js"></script>
 <script src="q-rev.js"></script>
 <script src="q-penal.js"></script>
@@ -274,6 +275,7 @@ body.travado{overflow:hidden}
 .sw.on{background:var(--g)}.sw.on::after{left:21px}
 .perfhd{display:flex;align-items:center;gap:14px;padding:4px 0 12px;background:var(--g2);margin:-16px -16px 8px;padding:16px;border-radius:12px 12px 0 0}
 .perfhd .avp{width:56px;height:56px;font-size:26px}
+.hm-l{margin:8px 0}.hm-l>span{font-size:13px;font-weight:700;color:var(--c)}.hm{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.hm i{width:22px;height:22px;border-radius:5px;display:block}.hm-k{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}
 .selo{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--g);border-radius:20px;padding:1px 10px;margin-bottom:3px}
 
 .pop-bg{position:fixed;inset:0;z-index:29;background:rgba(0,0,0,.18)}
@@ -334,6 +336,7 @@ details.subj[open] > summary{margin-bottom:6px}
 .bv .ass svg{width:24px;height:24px}
 @keyframes fd{from{opacity:0}to{opacity:1}}
 
+.nv-fil{display:grid;grid-template-columns:1fr 1fr;gap:8px}.nv-fil .f{margin:0 0 8px}
 .fixo{background:var(--g2);border-radius:12px;padding:12px 14px;margin:6px 0 12px}
 .fixo h2{font-size:22px;margin:4px 0 6px;color:var(--ink)}
 .fixo p{margin:0 0 8px;font-size:15px;line-height:1.5}
@@ -565,7 +568,7 @@ body.qlock{overflow:hidden}
 .nv-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:color-mix(in srgb,var(--g) 14%,transparent);color:var(--g)}
 .nv-dica p{font-size:17px;line-height:1.5;margin:0 0 6px}
 #upd{position:fixed;left:12px;right:12px;top:max(12px,env(safe-area-inset-top));z-index:50;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--ink);color:var(--bg);font:600 15px 'Barlow',sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}#upd span{flex:1}#upd button{min-height:40px;padding:0 14px;border-radius:10px;border:0;font:700 15px 'Barlow',sans-serif;background:var(--g);color:#fff}#upd #updX{background:transparent;color:inherit;font-size:22px;padding:0 8px}
-.tabs.t6 button{font-size:11.5px;letter-spacing:-.1px}
+.tabs.t6 button{font-size:11.5px;letter-spacing:-.2px;padding:0 1px}.tabs button span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 .tabs.t7 button{font-size:10.5px;letter-spacing:-.2px}.tabs.t7 button svg{width:20px;height:20px}html.desk .tabs.t7 button{font-size:15px;letter-spacing:0}html.desk .tabs.t7 button svg{width:22px;height:22px}
 .tabs.t8 button{font-size:9.5px;letter-spacing:-.3px}.tabs.t8 button svg{width:19px;height:19px}html.desk .tabs.t8 button{font-size:15px;letter-spacing:0}html.desk .tabs.t8 button svg{width:22px;height:22px}
@@ -578,7 +581,7 @@ html.desk .tabs.t6 button{font-size:15px;letter-spacing:0}
 <div class="volta" id="volta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div>
 <script>
 {
-const VERSAO = '4.18.0';
+const VERSAO = '4.19.0';
 /* Computador = tela de 1024 px ou mais E mouse/trackpad como ponteiro principal.
    Tablet (iPad, Android) e celular têm toque como ponteiro principal, então continuam com o layout do celular,
    mesmo um iPad de 11" deitado. */
@@ -1574,11 +1577,14 @@ function vDesempenho(c,p){
   const porM = `<section class="qcard"><h3 class="qh">Por disciplina</h3>${pm.map(x => `<button class="qrow" data-qsm="${x.k}" style="--c:${MAT[x.k].cor}"><span class="qn"><i></i>${esc(MAT[x.k].nome)}</span><span class="qbr"><i class="a" style="width:${pcT(x.a,x.n)}%"></i><i class="e" style="width:${100-pcT(x.a,x.n)}%"></i></span><b class="f-${faixa(x.pc)}">${x.pc}%</b><small>${x.a}/${x.n}</small></button>`).join('')}</section>`;
   const pa = grp(e => e.q.aid).sort((a,b) => a.pc - b.pc || b.n - a.n), vis = V.qstAll ? pa : pa.slice(0,6);
   const porA = pa.length ? `<section class="qcard"><h3 class="qh">Por assunto <small>do que mais precisa de reforço ao que domina</small></h3>${vis.map(x => {const a = EDITAL.find(z => z.id === x.k); return a ? `<div class="qrow2"><span>${tag(a.m)}${esc(a.t.length > 44 ? a.t.slice(0,42)+'…' : a.t)}</span><b class="f-${faixa(x.pc)}">${x.pc}%</b><small>${x.a}/${x.n}</small></div>` : ''}).join('')}${pa.length > 6 ? `<button class="btn alt sm" data-qstall="1" style="margin-top:10px">${V.qstAll ? 'Mostrar menos' : 'Ver todos ('+pa.length+')'}</button>` : ''}</section>` : '';
+  const pam = new Map(pa.map(x => [x.k,x])), hmM = SUBJ.filter(m => EDITAL.some(a => a.m === m && qNoAssunto(a.id)));
+  const cel = a => {const x = pam.get(a.id), t = esc(a.t) + (x ? ': ' + x.pc + '% (' + x.a + '/' + x.n + ')' : ': ainda sem respostas'), cor = x ? `color-mix(in srgb,var(--ct) ${x.pc}%,var(--fx))` : 'var(--line)'; return `<i style="background:${cor}" title="${t}" aria-label="${t}"></i>`};
+  const mapa = hmM.length ? `<section class="qcard"><h3 class="qh">Mapa de calor <small>cada quadradinho é um assunto</small></h3>${hmM.map(m => `<div class="hm-l"><span style="--c:${MAT[m].cor}">${esc(MAT[m].nome)}</span><div class="hm">${EDITAL.filter(a => a.m === m && qNoAssunto(a.id)).map(cel).join('')}</div></div>`).join('')}<p class="muted fnt" style="margin:8px 0 0"><i class="hm-k" style="background:var(--fx)"></i> poucos acertos &nbsp;<i class="hm-k" style="background:var(--ct)"></i> muitos acertos &nbsp;<i class="hm-k" style="background:var(--line)"></i> sem respostas. Toque e segure um quadradinho para ver o nome.</p></section>` : '';
   const pf = grp(e => e.f), fx = k => pf.find(x => x.k === k) || {a:0,n:0,pc:0};
   const porF = `<section class="qcard"><h3 class="qh">Por formato</h3><div class="qfm">${[['ce','Certo ou errado'],['mc','Múltipla escolha']].map(([k,t]) => {const x = fx(k); return `<div><span>${t}</span><b class="f-${x.n ? faixa(x.pc) : 'x'}">${x.n ? x.pc+'%' : '—'}</b><small>${x.a}/${x.n}</small></div>`}).join('')}</div></section>`;
   const nErr = new Set(L.filter(e => !e.ok).map(e => e.i)).size;
   const rev = `<button class="btn" style="width:100%" data-qsrev="1"${nErr ? '' : ' disabled'}>${nErr ? `Treinar as ${nErr} que errei` : 'Sem erros neste filtro'}</button>`;
-  return filtros + kpi + graf + porM + porA + porF + rev;
+  return filtros + kpi + graf + porM + mapa + porA + porF + rev;
 }
 function vPratica(c,p){
   const B = banco(), R = p.qr || {}, f = V.qf || {}, pool = qFiltro(p);
@@ -2113,10 +2119,15 @@ function novidades(pf){
     ${fecham.length ? `<h3 class="nv-h">Fecha em breve</h3><ul class="tl">${fecham.slice(0,3).map(x => `<li><b>${dm(x.inscricoesAte)}</b><span>${esc(x.nome)}${x.uf ? ' · '+esc(x.uf) : ''}<small class="muted"> · ${quando(x.inscricoesAte)}</small></span></li>`).join('')}</ul>${fecham.length > 3 ? `<button class="linkbtn" data-nvtab="insc">Ver todas as inscrições</button>` : ''}` : ''}
     ${datas.length ? `<h3 class="nv-h">Suas próximas datas</h3><ul class="tl">${datas.slice(0,4).map(([d,n,t]) => `<li class="${t === 'Prova' ? 'big' : ''}"><b>${dm(d)}/${d.slice(2,4)}</b><span>${esc(n)}: ${esc(t)}</span></li>`).join('')}</ul>` : ''}`;
   } else if(aba === 'insc'){
-    const uf = V.ruf || '', ufs = [...new Set(ins.map(x => x.uf).filter(Boolean))].sort(), lista = ins.filter(x => !uf || x.uf === uf).sort((a,b) => PRI(a) - PRI(b) || (a.inscricoesAte || '9').localeCompare(b.inscricoesAte || '9')), lim = V.rmais ? 300 : 8;
+    const BQ_ = [['Cebraspe',/cebraspe|cespe/i],['FGV',/\bfgv\b/i],['Vunesp',/vunesp/i],['FCC',/\bfcc\b/i],['Cesgranrio',/cesgranrio/i],['IBFC',/ibfc/i],['Quadrix',/quadrix/i],['Idecan',/idecan/i],['AOCP',/aocp/i],['Instituto Consulplan',/consulplan/i],['IDIB',/idib/i],['Itame',/itame/i],['Fadesp',/fadesp/i]],
+      bancaDe = x => {const t = (x.nome||'')+' '+(x.titulo||''); const b = BQ_.find(y => y[1].test(t)); return b ? b[0] : ''},
+      uf = V.ruf === undefined ? 'PE+PB' : V.ruf, bn = V.rban || '', ufs = [...new Set(ins.map(x => x.uf).filter(Boolean))].sort(), bans = [...new Set(ins.map(bancaDe).filter(Boolean))].sort(),
+      okUf = x => !uf || (uf === 'PE+PB' ? ['PE','PB'].includes(x.uf) : x.uf === uf),
+      lista = ins.filter(x => okUf(x) && (!bn || bancaDe(x) === bn)).sort((a,b) => PRI(a) - PRI(b) || (a.inscricoesAte || '9').localeCompare(b.inscricoesAte || '9')), lim = V.rmais ? 300 : 8;
     corpo = `<p class="muted" style="margin:0 0 8px">Concursos com inscrição aberta que o robô achou. Para ter o cronograma, toque em Montar e use o edital.</p>
-    <label class="f">Estado<select id="rUf"><option value="">Todos</option>${ufs.map(u => `<option${u===uf?' selected':''}>${u}</option>`).join('')}</select></label>
-    <ul class="nv-list">${lista.slice(0,lim).map(linha).join('') || '<li class="muted">Nenhum concurso com inscrição aberta nesse estado.</li>'}</ul>
+    <div class="nv-fil"><label class="f">Estado<select id="rUf"><option value="PE+PB"${uf==='PE+PB'?' selected':''}>PE e PB</option><option value=""${uf===''?' selected':''}>Todos</option>${ufs.map(u => `<option${u===uf?' selected':''}>${u}</option>`).join('')}</select></label>
+    ${bans.length ? `<label class="f">Banca<select id="rBan"><option value="">Todas</option>${bans.map(b => `<option${b===bn?' selected':''}>${b}</option>`).join('')}</select></label>` : ''}</div>
+    <ul class="nv-list">${lista.slice(0,lim).map(linha).join('') || '<li class="muted">Nenhum concurso com inscrição aberta nesse filtro. Troque o estado para "Todos".</li>'}</ul>
     ${lista.length > lim ? `<button class="btn alt" data-rmais="1" style="width:100%;margin-top:8px">Ver mais ${lista.length - lim}</button>` : ''}`;
   } else if(aba === 'not'){
     const nots = IT.filter(x => x.tipo === 'noticia').slice(0,20);
@@ -2230,6 +2241,7 @@ async function entrou(u){
   NV.carregando = true; render();
   const em = (u.email||'').trim().toLowerCase();
   try{const hs = em ? await sha256(em) : ''; NV.especial = ESPECIAIS.includes(hs); NV.admin = hs === ESPECIAIS[0]}catch(e){NV.especial = false; NV.admin = false}
+  carregaRecado(u);
   try{localStorage.setItem('cronograma-ultima-conta', JSON.stringify({uid:u.uid, email:u.email||'', especial:NV.especial}))}catch(e){}
   let cache = null, remoto = null;
   try{cache = JSON.parse(localStorage.getItem(chaveConta(u.uid)))}catch(e){}
@@ -2346,12 +2358,18 @@ function desenha(){
 
 const PIN_IC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5M9 10.8V4h6v6.8l3 3.2H6z"/></svg>';
 const CORACAO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.4C.4 8.3 2.3 4 6.3 4c2.2 0 3.7 1.3 4.7 2.8C12 5.3 13.5 4 15.7 4c4 0 5.9 4.3 4.3 7.6C19.5 16.4 12 21 12 21z" fill="var(--g)"/></svg>';
+/* O recado pessoal não fica mais no código público: vem do Firestore (recados/<e-mail>), que só a própria conta lê (ver firestore.rules). Sem recado cadastrado, mostra a mensagem padrão. */
+async function carregaRecado(u){
+  const em = (u.email||'').trim().toLowerCase(), ch = 'cronograma-recado-'+u.uid; NV.recado = null;
+  try{NV.recado = JSON.parse(localStorage.getItem(ch))}catch(e){}
+  if(!em) return;
+  try{const d = await NV.fb.F.getDoc(NV.fb.F.doc(NV.fb.db,'recados',em)); if(d.exists()){NV.recado = d.data(); localStorage.setItem(ch, JSON.stringify(NV.recado))} else {NV.recado = null; localStorage.removeItem(ch)}; if(NV.user === u) keep()}catch(e){}
+}
 function recado(pf){
-  const n = pf.nome.toLowerCase().normalize('NFD').replace(/[^a-z ]/g,'').trim();
-  const bia = /^(beatriz|bia|ana beatriz)\b/.test(n);
-  return bia
-    ? `<h2>Bia,</h2><p>Fiz esse app pra te acompanhar até o dia 31. Um assunto por dia, no teu ritmo, sem culpa se atrasar: a fila se ajeita sozinha. Eu acredito em você!</p><p class="ass">${CORACAO}<span>Seu amor, Jacó</span></p>`
-    : `<h2>Bem-vindo(a), ${esc(pf.nome)}!</h2><p>Seu cronograma${CX ? ' do '+esc(CX.c.nome) : ''} já está pronto. Um assunto por dia, no seu ritmo, sem culpa se atrasar: a fila se ajeita sozinha.</p>`;
+  const R = NV.recado, nn = x => String(x||'').toLowerCase().normalize('NFD').replace(/[^a-z ]/g,'').trim();
+  if(R && R.texto && (!R.para || nn(pf.nome).startsWith(nn(R.para))))
+    return `<h2>${esc(R.titulo || 'Olá,')}</h2>${String(R.texto).split(/\n\s*\n/).map(p => `<p>${esc(p)}</p>`).join('')}${R.assinatura ? `<p class="ass">${CORACAO}<span>${esc(R.assinatura)}</span></p>` : ''}`;
+  return `<h2>Bem-vindo(a), ${esc(pf.nome)}!</h2><p>Seu cronograma${CX ? ' do '+esc(CX.c.nome) : ''} já está pronto. Um assunto por dia, no seu ritmo, sem culpa se atrasar: a fila se ajeita sozinha.</p>`;
 }
 function boasVindas(pf){
   const corpo = recado(pf);
@@ -2503,6 +2521,7 @@ document.addEventListener('change', e => {
   if(e.target.id === 'qfA'){V.qf = {...(V.qf||{}), a:e.target.value}; keep(); return}
   if(e.target.id === 'qfS'){V.qf = {...(V.qf||{}), st:e.target.value}; keep(); return}
   if(e.target.id === 'rUf'){V.ruf = e.target.value; V.rmais = false; keep(); return}
+  if(e.target.id === 'rBan'){V.rban = e.target.value; V.rmais = false; keep(); return}
   if(e.target.id === 'fotoIn' && e.target.files[0]){
     const img = new Image(), url = URL.createObjectURL(e.target.files[0]);
     img.onload = () => {const c = document.createElement('canvas'), z = 192; c.width = c.height = z; const s = Math.min(img.width,img.height);

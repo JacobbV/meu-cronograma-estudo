@@ -157,7 +157,7 @@ EDITAIS=editais/ python3 tools/build_vitrine.py
 
 ## 🗒️ Versões
 
-**Atual: v4.18.0** — banco de 562 questões (PCPE e IBGE), com todos os 97 assuntos do edital da PCPE cobertos, selo "Revisada", aviso de nova versão e testes automáticos em cada PR, com filtro por matéria, assunto e lei (certo/errado ou A a E) em modo foco, com comentário e curtir/não curtir, simulado gerado do banco, com simulados livres, nível, revisão espaçada e lembrete diário. Ideias futuras: [docs/IDEIAS.md](docs/IDEIAS.md).<br>
+**Atual: v4.19.0** — banco de 582 questões, mapa de calor por assunto, recado pessoal na nuvem (PCPE e IBGE), com todos os 97 assuntos do edital da PCPE cobertos, selo "Revisada", aviso de nova versão e testes automáticos em cada PR, com filtro por matéria, assunto e lei (certo/errado ou A a E) em modo foco, com comentário e curtir/não curtir, simulado gerado do banco, com simulados livres, nível, revisão espaçada e lembrete diário. Ideias futuras: [docs/IDEIAS.md](docs/IDEIAS.md).<br>
 Histórico completo no [CHANGELOG](CHANGELOG.md).
 
 ---

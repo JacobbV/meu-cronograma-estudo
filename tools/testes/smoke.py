@@ -47,6 +47,7 @@ async def pcpe(pw):
         await pg.click('[data-qnext]'); await pg.wait_for_timeout(100)
     await pg.click('[data-qstop]'); await pg.wait_for_timeout(200)
     await pg.click('[data-qtab=stats]'); await pg.wait_for_timeout(300)
+    ok(await pg.locator('.hm i').count() > 20, 'mapa de calor mostra os assuntos')
     ok('Desempenho' in await pg.inner_text('main') or 'questões' in (await pg.inner_text('main')).lower(), 'tela de estatísticas abre')
     ok(not errs, f'sem erros de JS ({errs})'); await b.close()
 
