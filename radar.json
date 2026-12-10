@@ -1,32 +1,554 @@
 {
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-08",
-   "n": 111
+   "ok": "2026-12-09",
+   "n": 123
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-08",
+   "ok": "2026-12-09",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-08",
+   "ok": "2026-12-09",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-08",
+   "ok": "2026-12-09",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "pci-spt-secretaria-municipal-de-patrimonio-e-transporte-ce",
+   "nome": "SPT - Secretaria Municipal de Patrimônio e Transporte",
+   "uf": "CE",
+   "vagas": "85",
+   "salario": "R$ 1.741,00",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoesAte": "2026-12-10",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-patrimonio-e-transporte-de-caucaia-ce-abre-85-vagas-temporarias",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-secretaria-municipal-de-obras-e-infraestrutura-de-mombaca-ce",
+   "nome": "Secretaria Municipal de Obras e Infraestrutura de Mombaça",
+   "uf": "CE",
+   "vagas": "249",
+   "salario": "R$ 3.000,00",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoesAte": "2026-12-11",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mombaca-ce-abre-selecao-com-249-vagas-e-salarios-de-ate-3000",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-sao-bento-do-norte-rn",
+   "nome": "Prefeitura de São Bento do Norte",
+   "uf": "RN",
+   "vagas": "3",
+   "salario": "R$ 3.000,00",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-15",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-bento-do-norte-rn-abre-vagas-com-salarios-de-ate-3000",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-ifrn-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte-r",
+   "nome": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
+   "uf": "RN",
+   "vagas": "2",
+   "salario": "R$ 8.340,33",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-18",
+   "link": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-selecao-para-professor-substituto-com-salarios-de-ate-8340",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-sao-mateus-do-maranhao-ma",
+   "nome": "Prefeitura de São Mateus do Maranhão",
+   "uf": "MA",
+   "vagas": "314",
+   "salario": "R$ 5.130,65",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-21",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-camara-de-graca-ce",
+   "nome": "Câmara de Graça",
+   "uf": "CE",
+   "vagas": "11",
+   "salario": "R$ 4.300,00",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-28",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-graca-ce-abre-concurso-publico-com-11-vagas-e-cadastro-de-reserva",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-moreilandia-pe",
+   "nome": "Prefeitura de Moreilândia",
+   "uf": "PE",
+   "vagas": "381",
+   "salario": "R$ 10.000,00",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-28",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-jardim-do-serido-rn",
+   "nome": "Prefeitura de Jardim do Seridó",
+   "uf": "RN",
+   "vagas": "25",
+   "salario": "R$ 10.000,00",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-28",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-jucurutu-rn",
+   "nome": "Prefeitura de Jucurutu",
+   "uf": "RN",
+   "vagas": "144",
+   "salario": "R$ 4.867,69",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-07",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-extremoz-rn",
+   "nome": "Prefeitura de Extremoz",
+   "uf": "RN",
+   "vagas": "474",
+   "salario": "R$ 5.130,63",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-08",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-extremoz-secretaria-municipal-de-educacao-rn",
+   "nome": "Prefeitura de Extremoz - Secretaria Municipal de Educação",
+   "uf": "RN",
+   "vagas": "474",
+   "salario": "R$ 5.130,63",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-08",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-extremoz-rn-oferece-474-vagas-de-nivel-superior-na-educacao",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-prefeitura-de-quiterianopolis-ce",
+   "nome": "Prefeitura de Quiterianópolis",
+   "uf": "CE",
+   "vagas": "67",
+   "salario": "R$ 6.152,15",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-10",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quiterianopolis-ce-abre-concurso-publico-para-diversos-cargos",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-camara-de-petrolina-pe",
+   "nome": "Câmara de Petrolina",
+   "uf": "PE",
+   "vagas": "17",
+   "salario": "R$ 8.561,42",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-11",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-integrado-pi-mais-de-3-5-mil-vagas-em-30-prefeituras",
+   "titulo": "Concurso Integrado PI: mais de 3,5 mil vagas em 30 prefeituras!",
+   "uf": "PI",
+   "link": "https://concursos.estrategia.com/portal/concurso-integrado-pi/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-de-prefeituras-previsoes-para-todo-o-brasil",
+   "titulo": "Concursos de Prefeituras: previsões para todo o Brasil!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-prefeituras/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-nordeste-oportunidades-atualizadas-para-a-regiao",
+   "titulo": "Concursos Nordeste: oportunidades ATUALIZADAS para a região",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-nordeste/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-camara-de-petrolina-provas-em-fevereiro-68-vagas",
+   "titulo": "Concurso Câmara de Petrolina: provas em fevereiro; 68 vagas!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-camara-de-petrolina-pe/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-piaui-editais-anunciados-para-2026",
+   "titulo": "Concursos Piauí: editais anunciados para 2026!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-pi/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-noticias-sobre-edital-de-9-de-dezembro-de-2026",
+   "titulo": "Notícias sobre edital de 9 de dezembro de 2026",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-uniao-pi-166-vagas-e-ate-r-6-1-mil-edital-este-mes",
+   "titulo": "Concurso União PI: 166 vagas e até R$ 6,1 mil; edital este mês!",
+   "uf": "PI",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-uniao-pi/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-luzilandia-pi-160-vagas-neste-ano",
+   "titulo": "Concurso Luzilândia PI: 160 vagas neste ano!",
+   "uf": "PI",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-luzilandia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-bom-jesus-pi-159-vagas-e-r-6-1-mil-edital-iminente",
+   "titulo": "Concurso Bom Jesus PI: 159 vagas e R$ 6,1 mil; edital iminente",
+   "uf": "PI",
+   "link": "https://concursos.estrategia.com/portal/concurso-bom-jesus-pi/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-itaueira-pi-263-vagas-neste-ano",
+   "titulo": "Concurso Itaueira PI: 263 vagas neste ano!",
+   "uf": "PI",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-itaueira/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-demerval-lobao-pi-376-vagas-em-2026",
+   "titulo": "Concurso Demerval Lobão PI: 376 vagas em 2026!",
+   "uf": "PI",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-demerval-lobao/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-campo-maior-edital-ainda-este-mes-297-vagas",
+   "titulo": "Concurso Campo Maior: edital ainda este mês; 297 vagas!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-campo-maior/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-unificado-ma-como-sera-a-prova-objetiva",
+   "titulo": "Concurso Unificado MA: como será a prova objetiva?",
+   "uf": "MA",
+   "link": "https://concursos.estrategia.com/portal/concurso-unificado-ma-como-sera-a-prova-objetiva/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-ifap-sairam-os-gabaritos-das-provas",
+   "titulo": "Concurso IFAP: saíram os gabaritos das provas",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-ifap/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-hspm-sp-comissao-formada-novo-edital-tera-11-vagas",
+   "titulo": "Concurso HSPM SP: comissão formada; novo edital terá 11 vagas",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-hspm-sp-comissao-formada/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-hspm-sp-2027-comissao-formada-para-11-vagas",
+   "titulo": "Concurso HSPM SP 2027: comissão formada para 11 vagas",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-hspm-sp/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-pc-ma-veja-as-sugestoes-de-recursos",
+   "titulo": "Concurso PC MA: veja as sugestões de recursos!",
+   "uf": "MA",
+   "link": "https://concursos.estrategia.com/portal/concurso-pc-ma-2027-sugestoes-para-recursos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-pc-al-escrivao-veja-as-sugestoes-de-recursos",
+   "titulo": "Concurso PC AL Escrivão: veja as sugestões de recursos",
+   "uf": "AL",
+   "link": "https://concursos.estrategia.com/portal/concurso-pc-al-2027-escrivao-sugestoes-para-recursos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-relatorio-de-auditoria-resumo-pratico-para-concursos-publicos",
+   "titulo": "Relatório de Auditoria: Resumo prático para Concursos Públicos",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/relatorio-auditoria-concursos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-sefaz-rs-2027-edital-iminente-iniciais-ate-r-39-mil",
+   "titulo": "Concurso Sefaz RS 2027: edital iminente; iniciais até R$ 39 mil!",
+   "uf": "RS",
+   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-rs/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-ale-to-novas-convocacoes-e-posse-veja",
+   "titulo": "Concurso ALE TO: novas convocações e posse; veja!",
+   "uf": "TO",
+   "link": "https://concursos.estrategia.com/portal/concurso-assembleia-legislativa-to/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-sema-mt-14-mil-fazem-as-provas-no-domingo",
+   "titulo": "Concurso SEMA MT: 14 mil fazem as provas no domingo",
+   "uf": "MT",
+   "link": "https://concursos.estrategia.com/portal/concurso-sema-mt/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-sema-mt-2026-demanda-de-inscritos-e-divulgada",
+   "titulo": "Concurso SEMA MT 2026: demanda de inscritos é divulgada!",
+   "uf": "MT",
+   "link": "https://concursos.estrategia.com/portal/concurso-sema-mt-2026-demanda-inscritos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-pc-ac-como-sera-a-prova-objetiva",
+   "titulo": "Concurso PC AC: como será a prova objetiva?",
+   "uf": "AC",
+   "link": "https://concursos.estrategia.com/portal/concurso-pc-ac-2027-prova-objetiva/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-sefaz-rs-deve-ficar-para-2027-entenda",
+   "titulo": "Concurso Sefaz RS deve ficar para 2027; entenda!",
+   "uf": "RS",
+   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-rs-deve-ficar-para-2027/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-tacuru-ms-edital-publicado-com-154-vagas",
+   "titulo": "Concurso Tacuru MS: edital publicado com 154 vagas!",
+   "uf": "MS",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-tacuru/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-aleac-banca-definida-edital-preve-50-vagas",
+   "titulo": "Concurso ALEAC: banca definida; edital prevê 50 vagas",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-aleac/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-quando-saem-os-resultados-da-prova-do-concurso-transpetro",
+   "titulo": "Quando saem os resultados da prova do Concurso Transpetro?",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2027-quando-saem-resultados/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-fiscais-2027-salarios-acima-dos-r-30-mil",
+   "titulo": "Concursos Fiscais 2027: salários acima dos R$ 30 mil!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-fiscais/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-guarda-municipal-as-oportunidades-de-2027",
+   "titulo": "Concursos Guarda Municipal: as oportunidades de 2027!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-guarda-municipal/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-rs-2027-as-principais-oportunidades-previstas",
+   "titulo": "Concursos RS 2027: as principais oportunidades previstas!",
+   "uf": "RS",
+   "link": "https://concursos.estrategia.com/portal/concursos-rs/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-sul-as-principais-oportunidades-de-2027",
+   "titulo": "Concursos Sul: as principais OPORTUNIDADES de 2027!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sul/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-gcm-sapucaia-do-sul-saiu-edital-r-4-3-mil",
+   "titulo": "Concurso GCM Sapucaia do Sul: saiu edital; R$ 4,3 mil!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-guarda-sapucaia-do-sul-rs/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concursos-abertos-milhares-de-vagas-e-iniciais-de-ate-r-32-mil",
+   "titulo": "Concursos Abertos: milhares de vagas e iniciais de até R$ 32 mil",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-abertos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "estrategia-concurso-camara-de-caratinga-inscricoes-abertas-r-5-1-mil",
+   "titulo": "Concurso Câmara de Caratinga: inscrições abertas! R$ 5,1 mil",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-camara-de-caratinga/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-09"
+  },
   {
    "id": "pci-secretaria-municipal-de-educacao-de-pitimbu-pb",
    "nome": "Secretaria Municipal de Educação de Pitimbu",
@@ -104,321 +626,6 @@
    "link": "https://www.pciconcursos.com.br/noticias/ufca-ce-abre-concurso-para-professor-do-magisterio-superior-com-10-vagas-e-cadastro-reserva",
    "fonte": "pci",
    "tipo": "inscricoes",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-pm-pi-2026-provas-aplicadas-e-gabaritos-divulgados",
-   "titulo": "Concurso PM PI 2026: provas aplicadas e gabaritos divulgados",
-   "uf": "PI",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-pi/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-manausprev-provas-em-6-12",
-   "titulo": "Concurso ManausPrev: provas em 6/12!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-manausprev/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-adeal-veja-locais-e-horas-das-provas-mil-inscritos",
-   "titulo": "Concurso ADEAL: veja locais e horas das provas; mil inscritos!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-adeal-orientacoes-das-provas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-adeal-2026-provas-no-proximo-domingo-13",
-   "titulo": "Concurso ADEAL 2026: provas no próximo domingo (13)!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-adeal-al/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-camara-de-bage-gabaritos-divulgados-confira",
-   "titulo": "Concurso Câmara de Bagé: gabaritos divulgados; confira!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-camara-de-bage-rs/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-sefaz-sp-provas-em-20-de-dezembro",
-   "titulo": "Concurso Sefaz SP: provas em 20 de dezembro!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-sp/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-sefaz-sp-analista-registra-6-mil-inscritos",
-   "titulo": "Concurso Sefaz SP – Analista registra 6 mil inscritos",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-sp-2027-analista-inscritos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-sefaz-sp-fcc-divulga-horarios-e-locais-de-provas",
-   "titulo": "Concurso Sefaz SP: FCC divulga horários e locais de provas",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-sp-2026-horarios-locais-provas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concursos-abertos-de-prefeituras-mais-de-40-editais",
-   "titulo": "Concursos Abertos de Prefeituras: mais de 40 editais",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-abertos-prefeituras/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-iss-curitiba-provas-aplicadas-e-gabaritos-divulgados",
-   "titulo": "Concurso ISS Curitiba: provas aplicadas e gabaritos divulgados",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-iss-curitiba/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-itapira-sp-saiu-edital-ate-r-10-4-mil",
-   "titulo": "Concurso Itapira SP: saiu edital; até R$ 10,4 mil!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-itapira-sp/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-varzea-grande-mt-gabaritos-aqui",
-   "titulo": "Concurso Várzea Grande MT: gabaritos aqui!",
-   "uf": "MT",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-varzea-grande-mt/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-curitiba-pr-confira-os-gabaritos-do-1-dia-de-prova",
-   "titulo": "Concurso Curitiba PR: confira os gabaritos do 1º dia de prova!",
-   "uf": "PR",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-curitiba/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-pc-pe-saiba-tudo-sobre-o-edital",
-   "titulo": "Concurso PC PE: saiba tudo sobre o edital",
-   "uf": "PE",
-   "link": "https://concursos.estrategia.com/portal/concurso-pc-pe-saiba-tudo-sobre-o-edital/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-ipero-sp-confira-os-gabaritos-da-prova-objetiva",
-   "titulo": "Concurso Iperó SP: confira os gabaritos da prova objetiva!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-ipero/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-transpetro-ultimo-dia-de-recursos-nao-perca",
-   "titulo": "Concurso Transpetro: último dia de recursos; não perca!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-ultimo-dia-recursos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-noticias-sobre-edital-de-8-de-dezembro-de-2026",
-   "titulo": "Notícias sobre edital de 8 de dezembro de 2026",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-mp-pe-fgv-e-a-banca-edital-ainda-em-2026",
-   "titulo": "Concurso MP PE: FGV é a banca! Edital ainda em 2026",
-   "uf": "PE",
-   "link": "https://concursos.estrategia.com/portal/concurso-mp-pe/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-mp-pe-edital-para-servidores-ainda-em-2026",
-   "titulo": "Concurso MP PE: edital para servidores ainda em 2026!",
-   "uf": "PE",
-   "link": "https://concursos.estrategia.com/portal/concurso-mp-pe-2027-novo-edital-anunciado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-alvorada-rs-resultados-divulgados-ate-r-18-mil",
-   "titulo": "Concurso Alvorada RS: resultados divulgados; até R$ 18 mil",
-   "uf": "RS",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-alvorada-rs/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-sema-mt-locais-de-prova-disponiveis-para-consulta",
-   "titulo": "Concurso SEMA MT: locais de prova disponíveis para consulta!",
-   "uf": "MT",
-   "link": "https://concursos.estrategia.com/portal/concurso-sema-mt-locais-de-prova/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-cetesb-passo-a-passo-da-inscricao",
-   "titulo": "Concurso CETESB: passo a passo da inscrição",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-cetesb-passo-a-passo-da-inscricao/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-sema-mt-provas-no-proximo-domingo-13-confira",
-   "titulo": "Concurso SEMA MT: provas no próximo domingo (13); confira!",
-   "uf": "MT",
-   "link": "https://concursos.estrategia.com/portal/concurso-sema-mt/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-pm-sp-2027-como-sera-a-prova-objetiva",
-   "titulo": "Concurso PM SP 2027: como será a prova objetiva",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-sp-2027-detalhes-prova-objetiva/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-cgu-consulta-aos-locais-de-prova-e-liberada",
-   "titulo": "Concurso CGU: consulta aos locais de prova é liberada!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-cgu-2026-consulta-locais-de-prova/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concursos-abertos-as-provas-confirmadas-nos-proximos-meses",
-   "titulo": "Concursos abertos: as provas confirmadas nos próximos meses",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-abertos-principais-provas-marcadas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concursos-educacao-2027-orcamento-preve-19-4-mil-vagas",
-   "titulo": "Concursos Educação 2027: Orçamento prevê 19,4 mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-educacao/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-sideropolis-edital-de-pss-publicado",
-   "titulo": "Concurso Prefeitura de Siderópolis: edital de PSS publicado!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-sideropolis/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-ipam-porto-velho-inscricoes-prorrogadas",
-   "titulo": "Concurso IPAM Porto Velho: inscrições prorrogadas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ipam-porto-velho/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-pc-ba-sugestao-de-recurso-para-investigador",
-   "titulo": "Concurso PC BA: sugestão de recurso para Investigador!",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-pc-ba-investigador-sugestao-recurso/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-sesau-al-sairam-novos-resultados",
-   "titulo": "Concurso SESAU AL: saíram novos resultados!",
-   "uf": "AL",
-   "link": "https://concursos.estrategia.com/portal/concurso-sesau-al/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-inea-rj-fgv-e-a-banca-150-vagas",
-   "titulo": "Concurso INEA RJ: FGV é a banca; 150 vagas!",
-   "uf": "RJ",
-   "link": "https://concursos.estrategia.com/portal/concurso-inea-rj-banca-organizadora/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-salgado-se-88-novos-cargos-efetivos",
-   "titulo": "Concurso Prefeitura de Salgado SE: 88 novos cargos efetivos",
-   "uf": "SE",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-salgado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-transpetro-2026-sugestoes-de-recursos",
-   "titulo": "Concurso Transpetro 2026: sugestões de recursos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-transpetro-2026-sugestoes-de-recursos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-08"
-  },
-  {
-   "id": "estrategia-concurso-inea-rj-2027-edital-iminente-com-150-vagas",
-   "titulo": "Concurso INEA RJ 2027: edital iminente com 150 vagas!",
-   "uf": "RJ",
-   "link": "https://concursos.estrategia.com/portal/concurso-inea-rj/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
    "visto": "2026-12-08"
   },
   {
@@ -711,6 +918,21 @@
    "visto": "2026-12-04"
   },
   {
+   "id": "pci-if-baiano-instituto-federal-de-educacao-ciencia-e-tecnologia-baiano-ba",
+   "nome": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+   "uf": "BA",
+   "vagas": "2",
+   "salario": "R$ 8.340,33",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-20",
+   "link": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-professores-substitutos-no-campus-valenca",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-04"
+  },
+  {
    "id": "pci-prefeitura-de-caetite-ba",
    "nome": "Prefeitura de Caetité",
    "uf": "BA",
@@ -769,22 +991,6 @@
    ],
    "inscricoesAte": "2027-01-14",
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-simoes-filho-ba-abre-concurso-com-salarios-de-ate-3844",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-04"
-  },
-  {
-   "id": "pci-if-baiano-instituto-federal-de-educacao-ciencia-e-tecnologia-baiano-ba",
-   "nome": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
-   "uf": "BA",
-   "vagas": "",
-   "salario": "R$ 50,00",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2027-01-15",
-   "link": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-04"
@@ -994,21 +1200,6 @@
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-02"
-  },
-  {
-   "id": "pci-secretaria-municipal-de-educacao-de-quijingue-ba",
-   "nome": "Secretaria Municipal de Educação de Quijingue",
-   "uf": "BA",
-   "vagas": "45",
-   "salario": "",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-08",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-quijingue-ba-abre-45-vagas-para-diretores-e-vice-diretores",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-30"
   },
   {
    "id": "pci-secretaria-municipal-de-assistencia-social-infancia-mulher-e-direitos-humanos-al",
@@ -1370,13 +1561,13 @@
    "id": "pci-uemasul-universidade-estadual-da-regiao-tocantina-do-maranhao-ma",
    "nome": "UEMASUL - Universidade Estadual da Região Tocantina do Maranhão",
    "uf": "MA",
-   "vagas": "8",
+   "vagas": "6",
    "salario": "R$ 4.216,81",
    "niveis": [
     "Superior"
    ],
-   "inscricoesAte": "2026-12-13",
-   "link": "https://www.pciconcursos.com.br/noticias/uemasul-ma-abre-vagas-para-docentes-em-estreito-e-acailandia",
+   "inscricoesAte": "2027-01-03",
+   "link": "https://www.pciconcursos.com.br/noticias/uemasul-ma-abre-processo-seletivo-para-professores-substitutos-com-salarios-de-ate-4216",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-11-21"
@@ -1755,15 +1946,6 @@
    "titulo": "| Polícia Civil do Estado do Acre (PCAC) e SEAD - AC abrem concurso público com salários de até R$ 19.505,66",
    "uf": "AC",
    "link": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505",
-   "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-11-20"
-  },
-  {
-   "id": "pci-prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civi",
-   "titulo": "| Prefeitura de Marituba - PA reabre inscrições de concurso público para Guarda Civil",
-   "uf": "PA",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civil",
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-11-20"
