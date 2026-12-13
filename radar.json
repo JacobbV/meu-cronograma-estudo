@@ -1,32 +1,128 @@
 {
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-11",
-   "n": 119
+   "ok": "2026-12-12",
+   "n": 110
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-11",
+   "ok": "2026-12-12",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-11",
+   "ok": "2026-12-12",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-11",
+   "ok": "2026-12-12",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "pci-prefeitura-de-iracema-ce",
+   "nome": "Prefeitura de Iracema",
+   "uf": "CE",
+   "vagas": "254",
+   "salario": "R$ 11.520,00",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-13",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iracema-ce-abre-selecao-com-254-vagas-e-salarios-de-ate-11520",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "pci-prefeitura-de-general-sampaio-ce",
+   "nome": "Prefeitura de General Sampaio",
+   "uf": "CE",
+   "vagas": "11",
+   "salario": "R$ 3.266,64",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-17",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-general-sampaio-ce-abre-selecao-com-salarios-de-ate-3266",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-concurso-pm-sp-quais-serao-as-etapas",
+   "titulo": "Concurso PM SP: quais serão as etapas?",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-pm-sp-quais-serao-as-etapas/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-concurso-divinolandia-sp-inscricoes-abertas-ate-07-01-2027",
+   "titulo": "Concurso Divinolândia SP: inscrições abertas até 07/01/2027",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-divinolandia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-questoes-de-concurso-pratique-com-questoes-de-concursos",
+   "titulo": "Questões de Concurso: pratique com questões de concursos",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/questoes-de-concurso/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-concurso-anpd-o-que-esperar-da-banca-cebraspe",
+   "titulo": "Concurso ANPD: o que esperar da banca Cebraspe",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-anpd-cebraspe/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-concurso-sedf-quadrix-o-que-esperar-da-banca",
+   "titulo": "Concurso SEDF: Quadrix – o que esperar da banca",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-sedf-quadrix-esperar-banca/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-concurso-sefaz-ba-contrato-assinado-edital-iminente",
+   "titulo": "Concurso Sefaz BA: contrato assinado; edital iminente",
+   "uf": "BA",
+   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-ba-contrato-assinado-edital-iminente/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-concurso-sefaz-ba-cegranrio-e-a-banca-187-vagas",
+   "titulo": "Concurso Sefaz BA: Cegranrio é a banca; 187 vagas!",
+   "uf": "BA",
+   "link": "https://concursos.estrategia.com/portal/concurso-sefaz-ba/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
   {
    "id": "pci-ufal-universidade-federal-de-alagoas-al",
    "nome": "Ufal - Universidade Federal de Alagoas",
@@ -226,19 +322,19 @@
    "visto": "2026-12-11"
   },
   {
-   "id": "estrategia-concursos-rs-2027-as-principais-oportunidades-previstas",
-   "titulo": "Concursos RS 2027: as principais oportunidades previstas!",
-   "uf": "RS",
-   "link": "https://concursos.estrategia.com/portal/concursos-rs/",
+   "id": "estrategia-concursos-sul-as-principais-oportunidades-de-2027",
+   "titulo": "Concursos Sul: as principais OPORTUNIDADES de 2027!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sul/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-11"
   },
   {
-   "id": "estrategia-concursos-sul-as-principais-oportunidades-de-2027",
-   "titulo": "Concursos Sul: as principais OPORTUNIDADES de 2027!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-sul/",
+   "id": "estrategia-concursos-rs-2027-as-principais-oportunidades-previstas",
+   "titulo": "Concursos RS 2027: as principais oportunidades previstas!",
+   "uf": "RS",
+   "link": "https://concursos.estrategia.com/portal/concursos-rs/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-11"
@@ -442,84 +538,6 @@
    "visto": "2026-12-11"
   },
   {
-   "id": "estrategia-concurso-policia-penal-ma-locais-de-prova-disponiveis-para-consulta",
-   "titulo": "Concurso Polícia Penal MA: locais de prova disponíveis para consulta!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-policia-penal-ma-locais-de-prova-disponiveis-para-consulta/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-tce-go-salario-de-r-11-mil-para-nivel-medio",
-   "titulo": "Concurso TCE GO: salário de R$ 11 mil para nível médio",
-   "uf": "GO",
-   "link": "https://concursos.estrategia.com/portal/concurso-tce-go/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-do-banestes-inscricoes-prorrogadas",
-   "titulo": "Concurso do Banestes: inscrições prorrogadas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-do-banestes-inscricoes-prorrogadas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-ibge-2027-27-mil-vagas-e-provas-em-21-01",
-   "titulo": "Concurso IBGE 2027: 27 mil vagas e provas em 21/01!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ibge/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-pc-ac-2027-cronograma-e-retificado-139-vagas",
-   "titulo": "Concurso PC AC 2027: cronograma é retificado; 139 vagas!",
-   "uf": "AC",
-   "link": "https://concursos.estrategia.com/portal/concurso-pc-ac/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-pmdf-cebraspe-e-banca-edital-pode-ter-3-mil-vagas",
-   "titulo": "Concurso PMDF: Cebraspe é banca; edital pode ter 3 mil vagas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-pmdf/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-policia-penal-ma-provas-em-13-e-20-12",
-   "titulo": "Concurso Polícia Penal MA: provas em 13 e 20/12!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-policia-penal-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "pci-sme-secretaria-municipal-de-educacao-de-umirim-ce",
-   "nome": "SME - Secretaria Municipal de Educação de Umirim",
-   "uf": "CE",
-   "vagas": "",
-   "salario": "",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-umirim-ce-abre-processo-seletivo-para-professores-com-inscricao-gratuita",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-10"
-  },
-  {
    "id": "pci-prefeitura-de-quixada-ce",
    "nome": "Prefeitura de Quixadá",
    "uf": "CE",
@@ -670,21 +688,6 @@
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-12-10"
-  },
-  {
-   "id": "pci-secretaria-municipal-de-obras-e-infraestrutura-de-mombaca-ce",
-   "nome": "Secretaria Municipal de Obras e Infraestrutura de Mombaça",
-   "uf": "CE",
-   "vagas": "249",
-   "salario": "R$ 3.000,00",
-   "niveis": [
-    "Fundamental"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mombaca-ce-abre-selecao-com-249-vagas-e-salarios-de-ate-3000",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-09"
   },
   {
    "id": "pci-prefeitura-de-sao-bento-do-norte-rn",
@@ -888,37 +891,6 @@
    "visto": "2026-12-08"
   },
   {
-   "id": "pci-prefeitura-de-curaca-ba",
-   "nome": "Prefeitura de Curaçá",
-   "uf": "BA",
-   "vagas": "217",
-   "salario": "R$ 3.792,50",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curaca-ba-abre-processo-seletivo-na-educacao-com-217-vagas",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-07"
-  },
-  {
-   "id": "pci-secretaria-municipal-de-educacao-de-anisio-de-abreu-pi",
-   "nome": "Secretaria Municipal de Educação de Anísio de Abreu",
-   "uf": "PI",
-   "vagas": "9",
-   "salario": "R$ 2.565,32",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-anisio-de-abreu-pi-abre-processo-seletivo-para-professores",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-07"
-  },
-  {
    "id": "pci-prefeitura-de-varzea-branca-pi",
    "nome": "Prefeitura de Várzea Branca",
    "uf": "PI",
@@ -1079,22 +1051,6 @@
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-05"
-  },
-  {
-   "id": "pci-fsvc-fundacao-publica-de-saude-de-vitoria-da-conquista-ba",
-   "nome": "FSVC - Fundação Pública de Saúde de Vitória da Conquista",
-   "uf": "BA",
-   "vagas": "",
-   "salario": "R$ 2.500,00",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/fsvc-ba-abre-processo-seletivo-para-diversos-cargos-na-area-da-saude",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-04"
   },
   {
    "id": "pci-prefeitura-de-sao-jose-de-ribamar-ma",
@@ -1273,37 +1229,6 @@
    "visto": "2026-12-03"
   },
   {
-   "id": "pci-smps-secretaria-municipal-da-protecao-social-ce",
-   "nome": "SMPS - Secretaria Municipal da Proteção Social",
-   "uf": "CE",
-   "vagas": "",
-   "salario": "R$ 1.621,00",
-   "niveis": [
-    "Fundamental",
-    "Médio"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-protecao-social-de-abaiara-ce-abre-selecao-para-cadastro-de-reserva",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "pci-ufpi-universidade-federal-do-piaui-pi",
-   "nome": "UFPI - Universidade Federal do Piauí",
-   "uf": "PI",
-   "vagas": "1",
-   "salario": "R$ 5.037,78",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-02"
-  },
-  {
    "id": "pci-prefeitura-de-martinopole-ce",
    "nome": "Prefeitura de Martinópole",
    "uf": "CE",
@@ -1315,6 +1240,21 @@
    ],
    "inscricoesAte": "2026-12-14",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-martinopole-ce-abre-selecao-com-49-vagas-e-salarios-de-ate-15000",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-02"
+  },
+  {
+   "id": "pci-ufpi-universidade-federal-do-piaui-pi",
+   "nome": "UFPI - Universidade Federal do Piauí",
+   "uf": "PI",
+   "vagas": "1",
+   "salario": "R$ 8.058,29",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-15",
+   "link": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-docente-com-salarios-de-ate-8058-no-campus-de-bom-jesus",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-02"
@@ -1374,32 +1314,14 @@
    "id": "pci-prefeitura-de-senador-pompeu-ce",
    "nome": "Prefeitura de Senador Pompeu",
    "uf": "CE",
-   "vagas": "30",
-   "salario": "R$ 4.010,08",
+   "vagas": "",
+   "salario": "R$ 1.764,00",
    "niveis": [
     "Fundamental",
-    "Médio",
-    "Superior"
+    "Médio"
    ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senador-pompeu-ce-abre-selecao-com-30-vagas-e-salarios-de-ate-4010",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-30"
-  },
-  {
-   "id": "pci-aeda-autarquia-educacional-do-araripe-pe",
-   "nome": "AEDA - Autarquia Educacional do Araripe",
-   "uf": "PE",
-   "vagas": "51",
-   "salario": "R$ 1.907,40",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/aeda-pe-abre-processo-seletivo-com-51-vagas-e-salarios-de-ate-1907",
+   "inscricoesAte": "2026-12-16",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senador-pompeu-ce-abre-selecao-para-cargos-na-area-da-educacao",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-11-30"
@@ -1636,21 +1558,6 @@
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-11-21"
-  },
-  {
-   "id": "pci-cbmpb-corpo-de-bombeiros-militar-da-paraiba-pb",
-   "nome": "CBMPB - Corpo de Bombeiros Militar da Paraíba",
-   "uf": "PB",
-   "vagas": "20",
-   "salario": "R$ 11.142,96",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-11",
-   "link": "https://www.pciconcursos.com.br/noticias/corpo-de-bombeiros-militar-pb-concurso-abre-vagas-para-curso-de-formacao-de-oficiais",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-20"
   },
   {
    "id": "pci-prefeitura-de-natuba-pb",
