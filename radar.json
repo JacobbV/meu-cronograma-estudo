@@ -1,32 +1,133 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-13",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-12",
-   "n": 110
+   "ok": "2026-12-13",
+   "n": 112
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-12",
+   "ok": "2026-12-13",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-12",
+   "ok": "2026-12-13",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-12",
-   "n": 40
+   "ok": "2026-12-13",
+   "n": 35
   }
  },
  "itens": [
+  {
+   "id": "pci-secretaria-municipal-da-educacao-de-ipueiras-ce",
+   "nome": "Secretaria Municipal da Educação de Ipueiras",
+   "uf": "CE",
+   "vagas": "85",
+   "salario": "R$ 26,20",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-15",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ipueiras-ce-abre-selecao-com-85-vagas-para-professores-de-nivel-superior",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "pci-prefeitura-de-tapiramuta-ba",
+   "nome": "Prefeitura de Tapiramutá",
+   "uf": "BA",
+   "vagas": "534",
+   "salario": "R$ 5.443,08",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-16",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapiramuta-ba-abre-selecao-com-534-vagas-e-salarios-de-ate-5443",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "pci-cds-velho-chico-consorcio-de-desenvolvimento-sustentavel-do-velho-chico-ba",
+   "nome": "CDS Velho Chico - Consórcio de Desenvolvimento Sustentável do Velho Chico",
+   "uf": "BA",
+   "vagas": "1",
+   "salario": "R$ 4.500,00",
+   "niveis": [
+    "Fundamental"
+   ],
+   "inscricoesAte": "2026-12-21",
+   "link": "https://www.pciconcursos.com.br/noticias/cds-velho-chico-ba-abre-selecao-para-diversos-cargos-em-bom-jesus-da-lapa",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "estrategia-gabarito-extraoficial-concurso-pm-sc-veja-a-sua-nota",
+   "titulo": "Gabarito extraoficial Concurso PM SC; veja a sua nota!",
+   "uf": "SC",
+   "link": "https://concursos.estrategia.com/portal/concurso-pm-sc-2027-gabarito-extraoficial/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "estrategia-teoria-lmx-leader-member-exchange-conceito-caracteristicas-e-questoes-de-concurs",
+   "titulo": "Teoria LMX (Leader Member Exchange): conceito, características e questões de concurso",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/teoria-lmx/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "estrategia-concursos-abertos-milhares-de-vagas-e-iniciais-de-ate-r-32-mil",
+   "titulo": "Concursos Abertos: milhares de vagas e iniciais de até R$ 32 mil",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-abertos/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "estrategia-concursos-sudeste-os-editais-previstos-nos-proximos-meses",
+   "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sudeste/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "estrategia-concursos-de-policia-2026-atualizado-veja-as-oportunidades",
+   "titulo": "Concursos de Polícia 2026: Atualizado! Veja as oportunidades",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-de-policia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-13"
+  },
+  {
+   "id": "estrategia-concurso-publico-confira-a-programacao-das-aulas-de-hoje",
+   "titulo": "Concurso Público: confira a programação das aulas de hoje!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/agenda-do-dia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-13"
+  },
   {
    "id": "pci-prefeitura-de-iracema-ce",
    "nome": "Prefeitura de Iracema",
@@ -61,6 +162,15 @@
    "visto": "2026-12-12"
   },
   {
+   "id": "estrategia-concurso-anpd-o-que-esperar-da-banca-cebraspe",
+   "titulo": "Concurso ANPD: o que esperar da banca Cebraspe",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-anpd-cebraspe/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
    "id": "estrategia-concurso-pm-sp-quais-serao-as-etapas",
    "titulo": "Concurso PM SP: quais serão as etapas?",
    "uf": "SP",
@@ -79,28 +189,19 @@
    "visto": "2026-12-12"
   },
   {
-   "id": "estrategia-questoes-de-concurso-pratique-com-questoes-de-concursos",
-   "titulo": "Questões de Concurso: pratique com questões de concursos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/questoes-de-concurso/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-12"
-  },
-  {
-   "id": "estrategia-concurso-anpd-o-que-esperar-da-banca-cebraspe",
-   "titulo": "Concurso ANPD: o que esperar da banca Cebraspe",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-anpd-cebraspe/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-12"
-  },
-  {
    "id": "estrategia-concurso-sedf-quadrix-o-que-esperar-da-banca",
    "titulo": "Concurso SEDF: Quadrix – o que esperar da banca",
    "uf": "",
    "link": "https://concursos.estrategia.com/portal/concurso-sedf-quadrix-esperar-banca/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-12"
+  },
+  {
+   "id": "estrategia-questoes-de-concurso-pratique-com-questoes-de-concursos",
+   "titulo": "Questões de Concurso: pratique com questões de concursos",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/questoes-de-concurso/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-12"
@@ -434,105 +535,6 @@
    "titulo": "Concurso PGE RS: Fundatec é a banca; edital ainda em 2026",
    "uf": "RS",
    "link": "https://concursos.estrategia.com/portal/concurso-pge-rs/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-seduc-ma-saiu-edital-2-170-vagas",
-   "titulo": "Concurso Seduc MA: saiu edital; 2.170 vagas!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-seduc-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-seplan-ma-edital-com-salario-de-r-11-6-mil",
-   "titulo": "Concurso Seplan MA: edital com salário de R$ 11,6 mil!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-seplan-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-unificado-ma-editais-publicados-com-2-7-mil-vagas",
-   "titulo": "Concurso Unificado MA: editais publicados com 2,7 mil vagas!",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-imesc-saiu-edital-iniciais-ate-r-4-7-mil",
-   "titulo": "Concurso IMESC: saiu edital; iniciais até R$ 4,7 mil!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-imesc/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-noticias-sobre-edital-de-11-de-dezembro-de-2026",
-   "titulo": "Notícias sobre edital de 11 de dezembro de 2026",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-unificado-ma-edital-retificado-veja-o-que-mudou",
-   "titulo": "Concurso Unificado MA: edital retificado! Veja o que mudou",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-ma-retificado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-cge-ma-2027-edital-publicado-iniciais-de-r-14-mil",
-   "titulo": "Concurso CGE MA 2027: edital publicado; iniciais de R$ 14 mil",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-cge-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-iamspe-sp-autorizadas-305-vagas-em-novos-editais",
-   "titulo": "Concurso IAMSPE SP: autorizadas 305 vagas em novos editais",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-iamspe/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-exclusivo-edital-do-iamspe-no-1-semestre-de-2027",
-   "titulo": "EXCLUSIVO! Edital do IAMSPE no 1º semestre de 2027",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/edital-do-concurso-iamspe-previsao/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-pc-ac-inscricoes-prorrogadas-e-provas-adiadas",
-   "titulo": "Concurso PC AC: inscrições prorrogadas e provas adiadas",
-   "uf": "AC",
-   "link": "https://concursos.estrategia.com/portal/concurso-pc-ac-inscricoes-prorrogadas-e-provas-adiadas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-11"
-  },
-  {
-   "id": "estrategia-concurso-tce-go-demanda-e-divulgada-23-mil-inscritos",
-   "titulo": "Concurso TCE GO: demanda é divulgada; 23 mil inscritos!",
-   "uf": "GO",
-   "link": "https://concursos.estrategia.com/portal/concurso-tce-go-2026-demanda-de-inscritos/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-11"
@@ -889,22 +891,6 @@
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-08"
-  },
-  {
-   "id": "pci-prefeitura-de-varzea-branca-pi",
-   "nome": "Prefeitura de Várzea Branca",
-   "uf": "PI",
-   "vagas": "37",
-   "salario": "R$ 2.600,00",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-12",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-varzea-branca-pi-abre-selecao-com-37-vagas-e-salarios-de-ate-2600",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-07"
   },
   {
    "id": "pci-prefeitura-de-sao-jose-dos-ramos-pb",
