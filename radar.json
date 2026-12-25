@@ -1,32 +1,238 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-24",
-   "n": 150
+   "ok": "2026-12-25",
+   "n": 159
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-24",
+   "ok": "2026-12-25",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-24",
+   "ok": "2026-12-25",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-24",
+   "ok": "2026-12-25",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "pci-isgh-hospital-regional-do-vale-do-jaguaribe-ce",
+   "nome": "ISGH - Hospital Regional do Vale do Jaguaribe",
+   "uf": "CE",
+   "vagas": "2",
+   "salario": "R$ 10.117,26",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2026-12-31",
+   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-prefeitura-de-conceicao-do-caninde-pi",
+   "nome": "Prefeitura de Conceição do Canindé",
+   "uf": "PI",
+   "vagas": "65",
+   "salario": "R$ 2.565,32",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-07",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-conceicao-do-caninde-pi-abre-selecao-com-65-vagas-e-cadastro-reserva",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-prefeitura-de-santana-do-serido-rn",
+   "nome": "Prefeitura de Santana do Seridó",
+   "uf": "RN",
+   "vagas": "1",
+   "salario": "R$ 2.183,09",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-07",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-serido-rn-reabre-concurso-publico-para-odontologo",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-comando-do-2-distrito-naval-da-marinha-do-brasil-ba",
+   "nome": "Comando do 2º Distrito Naval da Marinha do Brasil",
+   "uf": "BA",
+   "vagas": "24",
+   "salario": "",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-11",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-aeb-autarquia-educacional-de-belo-jardim-pe",
+   "nome": "AEB - Autarquia Educacional de Belo Jardim",
+   "uf": "PE",
+   "vagas": "2",
+   "salario": "R$ 31,67",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-13",
+   "link": "https://www.pciconcursos.com.br/noticias/aeb-de-belo-jardim-pe-abre-vagas-para-professores-do-magisterio-superior-em-diversas-areas",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-prefeitura-de-itaitinga-ce",
+   "nome": "Prefeitura de Itaitinga",
+   "uf": "CE",
+   "vagas": "328",
+   "salario": "R$ 8.977,95",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-25",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-com2-dn-comando-do-2-distrito-naval-ba",
+   "nome": "Com2ºDN - Comando do 2º Distrito Naval",
+   "uf": "BA",
+   "vagas": "65",
+   "salario": "",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoesAte": "2027-02-03",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "pci-com3-dn-comando-do-3-distrito-naval-da-marinha-do-brasil-rn",
+   "nome": "Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil",
+   "uf": "RN",
+   "vagas": "106",
+   "salario": "",
+   "niveis": [
+    "Fundamental",
+    "Médio"
+   ],
+   "inscricoesAte": "2027-02-03",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rn-ce-pe-e-al-abre-selecao-com-106-vagas-de-nivel-fundamental-e-medio-tecnico",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concurso-prefeitura-de-charqueada-sp-edital-com-1-vaga-imediata-por-cargo",
+   "titulo": "Concurso Prefeitura de Charqueada SP: edital com 1 vaga imediata por cargo",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-charqueada/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concurso-moreilandia-pe-provas-em-fevereiro",
+   "titulo": "Concurso Moreilândia PE: provas em fevereiro!",
+   "uf": "PE",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-moreilandia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concurso-sao-geraldo-mg-historico-e-situacao-atual",
+   "titulo": "Concurso São Geraldo MG: histórico e situação atual",
+   "uf": "MG",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-sao-geraldo/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concurso-prefeitura-de-carmo-da-mata-mg-edital-002-2026-publicado-inscricoes-abe",
+   "titulo": "Concurso Prefeitura de Carmo da Mata MG: edital 002/2026 publicado; inscrições abertas",
+   "uf": "MG",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-carmo-da-mata/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concurso-prefeitura-de-brotas-sp-edital-com-1-vaga-imediata-e-cr",
+   "titulo": "Concurso Prefeitura de Brotas SP: edital com 1 vaga imediata e CR",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-brotas/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concurso-prefeitura-de-vera-cruz-rs-edital-publicado-salarios-ate-r-8-487-00",
+   "titulo": "Concurso Prefeitura de Vera Cruz RS: edital publicado; salários até R$ 8.487,00",
+   "uf": "RS",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-vera-cruz-rs/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-redacao-da-prefeitura-de-lagoa-santa-ibgp-preve-texto-de-20-a-30-linhas-concurso",
+   "titulo": "Redação da Prefeitura de Lagoa Santa: IBGP prevê texto de 20 a 30 linhas; concurso está suspenso",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/redacao-prefeitura-lagoa-santa-mg/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concursos-sudeste-os-editais-previstos-nos-proximos-meses",
+   "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sudeste/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
+  {
+   "id": "estrategia-concursos-nordeste-oportunidades-atualizadas-para-a-regiao",
+   "titulo": "Concursos Nordeste: oportunidades ATUALIZADAS para a região",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-nordeste/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-25"
+  },
   {
    "id": "pci-hrn-hospital-regional-norte-ce",
    "nome": "HRN - Hospital Regional Norte",
@@ -141,7 +347,7 @@
    "id": "pci-simpiaui-selecoes-integradas-de-municipios-do-piaui-pi",
    "nome": "SimPIAUÍ - Seleções Integradas de Municípios do Piauí",
    "uf": "PI",
-   "vagas": "1744",
+   "vagas": "1883",
    "salario": "R$ 12750,00",
    "niveis": [
     "Fundamental",
@@ -149,7 +355,7 @@
     "Superior"
    ],
    "inscricoesAte": "2027-01-30",
-   "link": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1744-vagas-em-28-municipios",
+   "link": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-24"
@@ -370,87 +576,6 @@
    "visto": "2026-12-24"
   },
   {
-   "id": "estrategia-concurso-sedf-2027-qual-o-conteudo-das-provas",
-   "titulo": "Concurso SEDF 2027: qual o conteúdo das provas?",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-sedf-2027-conteudo-das-provas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-lages-sc-edital-005-2026-publicado-inscricoes-abertas",
-   "titulo": "Concurso Prefeitura de Lages SC: edital 005/2026 publicado; inscrições abertas",
-   "uf": "SC",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-lages/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-cunhatai-sc-edital-41-2026-publicado-vagas-imediatas-e-ca",
-   "titulo": "Concurso Prefeitura de Cunhataí SC: edital 41/2026 publicado; vagas imediatas e cadastro reserva",
-   "uf": "SC",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-cunhatai/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-caparao-mg-edital-com-87-vagas-imediatas-e-cr",
-   "titulo": "Concurso Prefeitura de Caparaó MG: edital com 87 vagas imediatas e CR",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-caparao/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-irati-sc-edital-com-02-vagas-em-artesanato-e-cr",
-   "titulo": "Concurso Prefeitura de Irati SC: edital com 02 vagas em Artesanato e CR",
-   "uf": "SC",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-irati-sc/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-bom-jesus-do-oeste-sc-edital-de-processo-seletivo-publica",
-   "titulo": "Concurso Prefeitura de Bom Jesus do Oeste SC: edital de processo seletivo publicado",
-   "uf": "SC",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-bom-jesus-do-oeste/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-cruzalia-sp-edital-57-2026-publicado-inscricoes-abertas",
-   "titulo": "Concurso Prefeitura de Cruzália SP: edital 57/2026 publicado; inscrições abertas",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-cruzalia/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-integrado-pi-editais-publicados-3-5-mil-vagas",
-   "titulo": "Concurso Integrado PI: editais publicados; 3,5 mil vagas!",
-   "uf": "PI",
-   "link": "https://concursos.estrategia.com/portal/concurso-integrado-pi/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-editais-do-concurso-integrado-pi-publicados-3-5-mil-vagas",
-   "titulo": "Editais do Concurso Integrado PI publicados; 3,5 mil vagas",
-   "uf": "PI",
-   "link": "https://concursos.estrategia.com/portal/concurso-integrado-pi-2027-editais-publicados/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
    "id": "pci-ogmosa-orgao-gestor-de-mao-de-obra-do-trabalho-portuario-dos-portos-de-salvador-",
    "nome": "OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu",
    "uf": "BA",
@@ -640,13 +765,13 @@
    "id": "pci-isgh-instituto-de-saude-e-gestao-hospitalar-ce",
    "nome": "ISGH - Instituto de Saúde e Gestão Hospitalar",
    "uf": "CE",
-   "vagas": "3",
-   "salario": "R$ 10.117,26",
+   "vagas": "1",
+   "salario": "R$ 3.770,56",
    "niveis": [
     "Superior"
    ],
-   "inscricoesAte": "2026-12-25",
-   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-processo-seletivo-para-medicos-com-salarios-de-10117-em-sobral",
+   "inscricoesAte": "2026-12-30",
+   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-humano-ii",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-22"
@@ -1004,22 +1129,6 @@
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-19"
-  },
-  {
-   "id": "pci-prefeitura-de-janduis-rn",
-   "nome": "Prefeitura de Janduís",
-   "uf": "RN",
-   "vagas": "8",
-   "salario": "R$ 2.532,81",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-24",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-18"
   },
   {
    "id": "pci-prefeitura-de-serra-talhada-pe",
@@ -1564,13 +1673,13 @@
    "id": "pci-ufma-universidade-federal-do-maranhao-ma",
    "nome": "UFMA - Universidade Federal do Maranhão",
    "uf": "MA",
-   "vagas": "40",
-   "salario": "R$ 13.753,96",
+   "vagas": "1",
+   "salario": "",
    "niveis": [
     "Superior"
    ],
-   "inscricoesAte": "2027-01-06",
-   "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a",
+   "inscricoesAte": "2027-01-20",
+   "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-10"
@@ -1799,21 +1908,6 @@
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-07"
-  },
-  {
-   "id": "pci-prefeitura-de-caetite-ba",
-   "nome": "Prefeitura de Caetité",
-   "uf": "BA",
-   "vagas": "",
-   "salario": "R$ 2.565,32",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-24",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caetite-ba-abre-selecao-para-cadastro-reserva-de-professores",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-04"
   },
   {
    "id": "pci-if-baiano-instituto-federal-de-educacao-ciencia-e-tecnologia-baiano-ba",
