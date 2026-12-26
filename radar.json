@@ -1,32 +1,134 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-25",
-   "n": 159
+   "ok": "2026-12-26",
+   "n": 161
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-25",
-   "n": 40
+   "ok": "2026-12-26",
+   "n": 38
   }
  },
  "itens": [
+  {
+   "id": "pci-prefeitura-de-carius-ce",
+   "nome": "Prefeitura de Cariús",
+   "uf": "CE",
+   "vagas": "",
+   "salario": "",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-05",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "pci-prefeitura-de-francisco-ayres-pi",
+   "nome": "Prefeitura de Francisco Ayres",
+   "uf": "PI",
+   "vagas": "15",
+   "salario": "R$ 2.579,92",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-09",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concurso-guarda-de-florianopolis-banca-definida",
+   "titulo": "Concurso Guarda de Florianópolis: banca definida!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-guarda-de-florianopolis-sc/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concurso-sme-itaitinga-saiu-edital-com-161-vagas-para-professor",
+   "titulo": "Concurso SME Itaitinga: saiu edital com 161 vagas para professor!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concurso-sme-itaitinga-ce/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concurso-itaitinga-ce-editais-publicados-com-606-vagas",
+   "titulo": "Concurso Itaitinga CE: editais publicados com 606 vagas!",
+   "uf": "CE",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-itaitinga-ce/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-questoes-de-concurso-pratique-com-questoes-de-concursos",
+   "titulo": "Questões de Concurso: pratique com questões de concursos",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/questoes-de-concurso/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concurso-prefeitura-de-moreilandia-pe-edital-republicado-com-248-vagas-imediatas",
+   "titulo": "Concurso Prefeitura de Moreilândia PE: edital republicado com 248 vagas imediatas",
+   "uf": "PE",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-moreilandia/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concurso-vera-cruz-rs-historico-e-situacao-atual",
+   "titulo": "Concurso Vera Cruz RS: histórico e situação atual",
+   "uf": "RS",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-vera-cruz-rs/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concurso-itu-sp-inscricoes-abertas-ate-15-02-2027",
+   "titulo": "Concurso Itu SP: inscrições abertas até 15/02/2027",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-itu/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
+  {
+   "id": "estrategia-concursos-sul-as-principais-oportunidades-de-2027",
+   "titulo": "Concursos Sul: as principais OPORTUNIDADES de 2027!",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/concursos-sul/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2026-12-26"
+  },
   {
    "id": "pci-isgh-hospital-regional-do-vale-do-jaguaribe-ce",
    "nome": "ISGH - Hospital Regional do Vale do Jaguaribe",
@@ -162,15 +264,6 @@
    "visto": "2026-12-25"
   },
   {
-   "id": "estrategia-concurso-moreilandia-pe-provas-em-fevereiro",
-   "titulo": "Concurso Moreilândia PE: provas em fevereiro!",
-   "uf": "PE",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-moreilandia/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-25"
-  },
-  {
    "id": "estrategia-concurso-sao-geraldo-mg-historico-e-situacao-atual",
    "titulo": "Concurso São Geraldo MG: histórico e situação atual",
    "uf": "MG",
@@ -198,28 +291,10 @@
    "visto": "2026-12-25"
   },
   {
-   "id": "estrategia-concurso-prefeitura-de-vera-cruz-rs-edital-publicado-salarios-ate-r-8-487-00",
-   "titulo": "Concurso Prefeitura de Vera Cruz RS: edital publicado; salários até R$ 8.487,00",
-   "uf": "RS",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-vera-cruz-rs/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-25"
-  },
-  {
    "id": "estrategia-redacao-da-prefeitura-de-lagoa-santa-ibgp-preve-texto-de-20-a-30-linhas-concurso",
    "titulo": "Redação da Prefeitura de Lagoa Santa: IBGP prevê texto de 20 a 30 linhas; concurso está suspenso",
    "uf": "",
    "link": "https://concursos.estrategia.com/portal/redacao-prefeitura-lagoa-santa-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-25"
-  },
-  {
-   "id": "estrategia-concursos-sudeste-os-editais-previstos-nos-proximos-meses",
-   "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-sudeste/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-25"
@@ -405,15 +480,6 @@
    "visto": "2026-12-24"
   },
   {
-   "id": "estrategia-concurso-itu-sp-novo-edital-publicado-com-94-vagas",
-   "titulo": "Concurso Itu SP: novo edital publicado com 94 vagas!",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-itu/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
    "id": "estrategia-concurso-leme-sp-provas-de-cinco-cargos-serao-reaplicadas",
    "titulo": "Concurso Leme SP: provas de cinco cargos serão reaplicadas",
    "uf": "SP",
@@ -526,51 +592,6 @@
    "titulo": "Concurso Guarda de São Gonçalo: provas 24 de janeiro",
    "uf": "",
    "link": "https://concursos.estrategia.com/portal/concurso-guarda-de-sao-goncalo-rj/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-pm-pb-cfo-2027-inscricoes-encerradas",
-   "titulo": "Concurso PM PB – CFO 2027: inscrições encerradas",
-   "uf": "PB",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-pb/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-dpu-2027-novo-edital-em-breve-entenda",
-   "titulo": "Concurso DPU 2027: novo edital em breve; entenda!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-dpu/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-ifg-inscricoes-abertas-para-63-vagas-de-professor",
-   "titulo": "Concurso IFG: inscrições abertas para 63 vagas de professor",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ifg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-dpu-2027-tera-novo-edital-para-servidores",
-   "titulo": "Concurso DPU 2027 terá novo edital para servidores",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-dpu-2027-novo-edital-para-servidores/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
-   "id": "estrategia-concurso-abdi-nova-prova-sera-em-21-de-fevereiro-de-2027",
-   "titulo": "Concurso ABDI: nova prova será em 21 de fevereiro de 2027",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-abdi/",
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-24"
@@ -1319,23 +1340,6 @@
    "visto": "2026-12-18"
   },
   {
-   "id": "pci-prefeitura-de-capitao-gervasio-oliveira-pi",
-   "nome": "Prefeitura de Capitão Gervásio Oliveira",
-   "uf": "PI",
-   "vagas": "44",
-   "salario": "R$ 2.565,32",
-   "niveis": [
-    "Fundamental",
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-25",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-17"
-  },
-  {
    "id": "pci-cgirs-rms-consorcio-de-gestao-integrada-de-residuos-solidos-da-regiao-metropolit",
    "nome": "CGIRS-RMS - Consórcio de Gestão Integrada de Resíduos Sólidos da Região Metropolitana de Sobral",
    "uf": "CE",
@@ -1520,15 +1524,6 @@
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bonito-pe-abre-selecao-com-198-vagas-na-saude",
    "fonte": "pci",
    "tipo": "inscricoes",
-   "visto": "2026-12-16"
-  },
-  {
-   "id": "estrategia-concursos-educacao-2027-orcamento-preve-19-4-mil-vagas",
-   "titulo": "Concursos Educação 2027: Orçamento prevê 19,4 mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-educacao/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
    "visto": "2026-12-16"
   },
   {
@@ -1817,13 +1812,13 @@
    "id": "pci-ufca-universidade-federal-do-cariri-ce",
    "nome": "UFCA - Universidade Federal do Cariri",
    "uf": "CE",
-   "vagas": "10",
-   "salario": "R$ 13.753,96",
+   "vagas": "2",
+   "salario": "R$ 14.945,96",
    "niveis": [
     "Superior"
    ],
-   "inscricoesAte": "2026-12-30",
-   "link": "https://www.pciconcursos.com.br/noticias/ufca-ce-abre-concurso-para-professor-do-magisterio-superior-com-10-vagas-e-cadastro-reserva",
+   "inscricoesAte": "2027-01-22",
+   "link": "https://www.pciconcursos.com.br/noticias/ufca-ce-reabre-concursos-publicos-com-duas-vagas-para-professores",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-08"
@@ -2069,7 +2064,7 @@
    "id": "pci-prefeitura-de-santana-do-acarau-ce",
    "nome": "Prefeitura de Santana do Acaraú",
    "uf": "CE",
-   "vagas": "168",
+   "vagas": "158",
    "salario": "R$ 5.651,22",
    "niveis": [
     "Fundamental",
@@ -2077,7 +2072,7 @@
     "Superior"
    ],
    "inscricoesAte": "2027-01-04",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-retifica-concurso-e-selecao-publica-com-158-vagas",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-11-30"
