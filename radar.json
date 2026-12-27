@@ -1,29 +1,29 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-26",
-   "n": 161
+   "ok": "2026-12-27",
+   "n": 159
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-26",
-   "n": 38
+   "ok": "2026-12-27",
+   "n": 37
   }
  },
  "itens": [
@@ -588,15 +588,6 @@
    "visto": "2026-12-24"
   },
   {
-   "id": "estrategia-concurso-guarda-de-sao-goncalo-provas-24-de-janeiro",
-   "titulo": "Concurso Guarda de São Gonçalo: provas 24 de janeiro",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-guarda-de-sao-goncalo-rj/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-24"
-  },
-  {
    "id": "pci-ogmosa-orgao-gestor-de-mao-de-obra-do-trabalho-portuario-dos-portos-de-salvador-",
    "nome": "OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu",
    "uf": "BA",
@@ -1150,22 +1141,6 @@
    "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-19"
-  },
-  {
-   "id": "pci-prefeitura-de-serra-talhada-pe",
-   "nome": "Prefeitura de Serra Talhada",
-   "uf": "PE",
-   "vagas": "",
-   "salario": "R$ 3.052,40",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-26",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-18"
   },
   {
    "id": "pci-semed-secretaria-municipal-de-educacao-de-delmiro-gouveia-al",
@@ -2110,22 +2085,6 @@
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-11-28"
-  },
-  {
-   "id": "pci-camara-de-maxaranguape-rn",
-   "nome": "Câmara de Maxaranguape",
-   "uf": "RN",
-   "vagas": "6",
-   "salario": "R$ 2.800,00",
-   "niveis": [
-    "Médio",
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-26",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-11-26"
   },
   {
    "id": "pci-seap-secretaria-de-estado-de-administracao-penitenciaria-ma",
