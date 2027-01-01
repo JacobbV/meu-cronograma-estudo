@@ -1,32 +1,141 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2026-12-31",
-   "n": 176
+   "ok": "2027-01-01",
+   "n": 178
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 40
   }
  },
  "itens": [
+  {
+   "id": "pci-secretaria-municipal-de-educacao-de-julio-borges-pi",
+   "nome": "Secretaria Municipal de Educação de Júlio Borges",
+   "uf": "PI",
+   "vagas": "32",
+   "salario": "R$ 3.334,90",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-06",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-julio-borges-pi-abre-32-vagas-para-professores",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "pci-prefeitura-de-vieiropolis-pb",
+   "nome": "Prefeitura de Vieirópolis",
+   "uf": "PB",
+   "vagas": "20",
+   "salario": "R$ 1.743,00",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-08",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vieiropolis-pb-abre-selecao-com-20-vagas-para-cuidador-especial",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "pci-ifpb-instituto-federal-de-educacao-ciencia-e-tecnologia-da-paraiba-pb",
+   "nome": "IFPB - Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",
+   "uf": "PB",
+   "vagas": "13",
+   "salario": "R$ 4.478,03",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-10",
+   "link": "https://www.pciconcursos.com.br/noticias/ifpb-pb-abre-processo-seletivo-com-13-vagas-para-professores-substitutos-em-diversos-campi",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "pci-secretaria-de-educacao-do-recife-pe",
+   "nome": "Secretaria de Educação do Recife",
+   "uf": "PE",
+   "vagas": "300",
+   "salario": "R$ 2.180,56",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-19",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxiliar-de-desenvolvimento-infantil",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "pci-prefeitura-de-amargosa-ba",
+   "nome": "Prefeitura de Amargosa",
+   "uf": "BA",
+   "vagas": "60",
+   "salario": "R$ 4.905,52",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-02-10",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-amargosa-ba-abre-concurso-publico-com-60-vagas-para-professores-de-nivel-superior",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "pci-camara-de-farias-brito-ce",
+   "nome": "Câmara de Farias Brito",
+   "uf": "CE",
+   "vagas": "4",
+   "salario": "R$ 3.203,55",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-03-08",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-farias-brito-ce-abre-concurso-para-niveis-medio-e-superior",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "estrategia-concurso-pm-sp-ultimos-dias-de-inscricoes-para-2-mil-vagas",
+   "titulo": "Concurso PM SP: últimos dias de inscrições para 2 mil vagas",
+   "uf": "SP",
+   "link": "https://concursos.estrategia.com/portal/concurso-pm-sp-2027-ultimos-dias-inscricoes/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2027-01-01"
+  },
+  {
+   "id": "estrategia-discursiva-concurso-unificado-mg-ibgp-cobra-redacao-e-casos-praticos-de-30-ponto",
+   "titulo": "Discursiva Concurso Unificado MG: IBGP cobra redação e casos práticos de 30 pontos",
+   "uf": "MG",
+   "link": "https://concursos.estrategia.com/portal/discursiva-concurso-unificado-mg/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2027-01-01"
+  },
   {
    "id": "pci-camara-de-picui-pb",
    "nome": "Câmara de Picuí",
@@ -544,24 +653,6 @@
    "visto": "2026-12-31"
   },
   {
-   "id": "estrategia-concursos-sudeste-os-editais-previstos-nos-proximos-meses",
-   "titulo": "Concursos Sudeste: os EDITAIS previstos nos próximos meses!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-sudeste/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-pimenteiras-pi-inscricoes-abrem-em-06-01-2027",
-   "titulo": "Concurso Pimenteiras PI: inscrições abrem em 06/01/2027",
-   "uf": "PI",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-pimenteiras/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
    "id": "pci-prefeitura-de-itapororoca-pb",
    "nome": "Prefeitura de Itapororoca",
    "uf": "PB",
@@ -678,7 +769,6 @@
    "vagas": "90",
    "salario": "R$ 5.130,63",
    "niveis": [
-    "Médio",
     "Superior"
    ],
    "inscricoesAte": "2027-01-10",
@@ -1026,21 +1116,6 @@
    "visto": "2026-12-26"
   },
   {
-   "id": "pci-isgh-hospital-regional-do-vale-do-jaguaribe-ce",
-   "nome": "ISGH - Hospital Regional do Vale do Jaguaribe",
-   "uf": "CE",
-   "vagas": "2",
-   "salario": "R$ 10.117,26",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-31",
-   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-25"
-  },
-  {
    "id": "pci-prefeitura-de-conceicao-do-caninde-pi",
    "nome": "Prefeitura de Conceição do Canindé",
    "uf": "PI",
@@ -1362,21 +1437,6 @@
    "fonte": "pci",
    "tipo": "noticia",
    "visto": "2026-12-23"
-  },
-  {
-   "id": "pci-isgh-instituto-de-saude-e-gestao-hospitalar-ce",
-   "nome": "ISGH - Instituto de Saúde e Gestão Hospitalar",
-   "uf": "CE",
-   "vagas": "2",
-   "salario": "R$ 11.306,51",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2026-12-31",
-   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-22"
   },
   {
    "id": "pci-prefeitura-de-itororo-ba",
