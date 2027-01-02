@@ -1,32 +1,161 @@
 {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "fontes": {
   "pci": {
    "nome": "PCI Concursos",
    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
-   "ok": "2027-01-01",
-   "n": 178
+   "ok": "2027-01-02",
+   "n": 180
   },
   "gran": {
    "nome": "Blog do Gran",
    "url": "https://blog.grancursosonline.com.br/ultimas-noticias/",
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 0
   },
   "estrategia-mapa": {
    "nome": "Estratégia · Mapa dos concursos",
    "url": "https://concursos.estrategia.com/blog/mapa-concursos",
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 0
   },
   "estrategia": {
    "nome": "Estratégia · Portal",
    "url": "https://concursos.estrategia.com/portal/",
-   "ok": "2027-01-01",
-   "n": 40
+   "ok": "2027-01-02",
+   "n": 3
   }
  },
  "itens": [
+  {
+   "id": "pci-senac-servico-nacional-de-aprendizagem-comercial-ma",
+   "nome": "Senac - Serviço Nacional de Aprendizagem Comercial",
+   "uf": "MA",
+   "vagas": "6",
+   "salario": "R$ 7.289,03",
+   "niveis": [
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-04",
+   "link": "https://www.pciconcursos.com.br/noticias/senac-ma-prorroga-inscricoes-de-processo-seletivo-com-salarios-de-ate-7289",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "pci-prefeitura-de-capitao-gervasio-oliveira-pi",
+   "nome": "Prefeitura de Capitão Gervásio Oliveira",
+   "uf": "PI",
+   "vagas": "44",
+   "salario": "R$ 2.565,32",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-04",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-reabre-inscricoes-de-selecao-com-44-vagas",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "pci-prefeitura-de-jequie-ba",
+   "nome": "Prefeitura de Jequié",
+   "uf": "BA",
+   "vagas": "19",
+   "salario": "R$ 1.621,00",
+   "niveis": [
+    "Médio"
+   ],
+   "inscricoesAte": "2027-01-06",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequie-ba-abre-selecao-com-19-vagas-e-cadastro-reserva-para-nivel-medio",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "pci-prefeitura-de-sao-miguel-dos-milagres-al",
+   "nome": "Prefeitura de São Miguel dos Milagres",
+   "uf": "AL",
+   "vagas": "231",
+   "salario": "R$ 10.000,00",
+   "niveis": [
+    "Fundamental",
+    "Médio",
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-14",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-reabre-inscricoes-de-concurso-publico",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "pci-funesc-fundacao-espaco-cultural-da-paraiba-pb",
+   "nome": "FUNESC - Fundação Espaço Cultural da Paraíba",
+   "uf": "PB",
+   "vagas": "7",
+   "salario": "R$ 2.000,00",
+   "niveis": [],
+   "inscricoesAte": "2027-01-17",
+   "link": "https://www.pciconcursos.com.br/noticias/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-2000",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "pci-esp-ce-escola-de-saude-publica-do-ceara-paulo-marcelo-martins-rodrigues-ce",
+   "nome": "ESP/CE - Escola de Saúde Pública do Ceará Paulo Marcelo Martins Rodrigues",
+   "uf": "CE",
+   "vagas": "2",
+   "salario": "R$ 80,00",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-18",
+   "link": "https://www.pciconcursos.com.br/noticias/esp-ce-abre-processo-seletivo-para-professores-visitantes-com-2-vagas-e-banco-de-reserva",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "pci-iffluminense-rj-retifica-concurso-com-40-vagas-para-professores",
+   "titulo": "| IFFluminense - RJ retifica concurso com 40 vagas para professores",
+   "uf": "RJ",
+   "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-40-vagas-para-professores",
+   "fonte": "pci",
+   "tipo": "noticia",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "estrategia-giovani-esteves-aprovado-no-concurso-petrobras-entrevista-giovani-esteves-aprova",
+   "titulo": "Giovani Esteves | Aprovado no concurso Petrobras | | ENTREVISTA: Giovani Esteves – Aprovado no concurso Petrobras |",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/depoimento/concurso-petrobras-aprovado-giovani-esteves/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "estrategia-leandro-santana-aprovado-em-7-lugar-no-concurso-ibama-no-cargo-de-analista-admin",
+   "titulo": "Leandro Santana | Aprovado em 7° lugar no concurso IBAMA no cargo de Analista Administrativo (DF) | | ENTREVISTA: Leandro Santana – Aprovado no concurso IBAMA |",
+   "uf": "DF",
+   "link": "https://concursos.estrategia.com/portal/depoimento/concurso-ibama-aprovado-leandro-santana/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2027-01-02"
+  },
+  {
+   "id": "estrategia-natalia-castro-aprovada-no-concurso-ibama-entrevista-natalia-castro-aprovada-no-",
+   "titulo": "Natália Castro | Aprovada no concurso IBAMA | | ENTREVISTA: Natália Castro – Aprovada no Concurso IBAMA |",
+   "uf": "",
+   "link": "https://concursos.estrategia.com/portal/depoimento/concurso-ibama-aprovada-natalia-castro/",
+   "fonte": "estrategia",
+   "tipo": "noticia",
+   "visto": "2027-01-02"
+  },
   {
    "id": "pci-secretaria-municipal-de-educacao-de-julio-borges-pi",
    "nome": "Secretaria Municipal de Educação de Júlio Borges",
@@ -116,24 +245,6 @@
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-farias-brito-ce-abre-concurso-para-niveis-medio-e-superior",
    "fonte": "pci",
    "tipo": "inscricoes",
-   "visto": "2027-01-01"
-  },
-  {
-   "id": "estrategia-concurso-pm-sp-ultimos-dias-de-inscricoes-para-2-mil-vagas",
-   "titulo": "Concurso PM SP: últimos dias de inscrições para 2 mil vagas",
-   "uf": "SP",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-sp-2027-ultimos-dias-inscricoes/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2027-01-01"
-  },
-  {
-   "id": "estrategia-discursiva-concurso-unificado-mg-ibgp-cobra-redacao-e-casos-praticos-de-30-ponto",
-   "titulo": "Discursiva Concurso Unificado MG: IBGP cobra redação e casos práticos de 30 pontos",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/discursiva-concurso-unificado-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
    "visto": "2027-01-01"
   },
   {
@@ -347,15 +458,6 @@
    "visto": "2026-12-31"
   },
   {
-   "id": "pci-iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior",
-   "titulo": "| IFFluminense - RJ abre concurso com 40 vagas para professores de nível superior",
-   "uf": "RJ",
-   "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior",
-   "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
    "id": "pci-prefeitura-de-extrema-mg-abre-concurso-publico-com-474-vagas-e-salarios-de-ate-r",
    "titulo": "| Prefeitura de Extrema - MG abre concurso público com 474 vagas e salários de até R$ 32 mil",
    "uf": "MG",
@@ -388,267 +490,6 @@
    "uf": "MT",
    "link": "https://www.pciconcursos.com.br/noticias/trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
    "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concursos-abertos-os-principais-editais-publicados-em-dezembro",
-   "titulo": "Concursos abertos: os principais editais publicados em dezembro",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/principais-editais-concursos-dezembro-2026/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-pericia-oficial-ma-76-vagas-e-ate-r-14-6-mil",
-   "titulo": "Concurso Perícia Oficial MA: 76 vagas e até R$ 14,6 mil",
-   "uf": "MA",
-   "link": "https://concursos.estrategia.com/portal/concurso-pericia-oficial-ma/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-seberi-rs-processo-seletivo-para-17-vagas",
-   "titulo": "Concurso Seberi RS: processo seletivo para 17 vagas",
-   "uf": "RS",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-seberi/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-guarda-de-marica-rj-selecon-e-a-banca",
-   "titulo": "Concurso Guarda de Maricá RJ: Selecon é a banca!",
-   "uf": "RJ",
-   "link": "https://concursos.estrategia.com/portal/concurso-guarda-de-marica-rj/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-estrategia-cast-concurso-receita-federal-2027-reta-final",
-   "titulo": "Estratégia Cast Concurso Receita Federal 2027 – Reta Final",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/estrategia-cast-receita-federal-reta-final/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-camara-de-tupaciguara-veja-os-gabaritos",
-   "titulo": "Concurso Câmara de Tupaciguara: veja os gabaritos",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-camara-de-tupaciguara-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-semad-mg-saiu-69-vagas-e-ate-r-3-6-mil",
-   "titulo": "Concurso SEMAD MG: SAIU! 69 vagas e até R$ 3,6 mil",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-semad-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-ses-mg-autorizado-provimento-de-mais-228-vagas",
-   "titulo": "Concurso SES MG: autorizado provimento de mais 228 vagas",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-ses-mg-autorizado-provimento-adicional-228-vagas/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-ses-mg-governo-autoriza-adicional-de-vagas",
-   "titulo": "Concurso SES MG: governo autoriza adicional de vagas!",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-ses-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concursos-bahia-confira-as-vagas-e-editais-para-2026",
-   "titulo": "Concursos Bahia: confira as vagas e editais para 2026!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-bahia/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-edital-unificado-mg-2027-307-vagas-na-area-ambiental",
-   "titulo": "Edital Unificado MG 2027: 307 vagas na área ambiental!",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-mg-2027-edital-publicado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-unificado-mg-edital-publicado-com-307-vagas",
-   "titulo": "Concurso Unificado MG: edital publicado com 307 vagas!",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-unificado-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concursos-ambientais-editais-abertos-e-vagas-previstas",
-   "titulo": "Concursos Ambientais: editais abertos e vagas previstas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-ambientais/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-mandaguacu-pr-editais-com-181-vagas",
-   "titulo": "Concurso Mandaguaçu PR: editais com 181 vagas!",
-   "uf": "PR",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-mandaguacu/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-ifmt-2026-resultado-final-e-homologado-confira",
-   "titulo": "Concurso IFMT 2026: resultado final é homologado; confira!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ifmt/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-camara-dos-deputados-resultado-final-da-1-etapa",
-   "titulo": "Concurso Câmara dos Deputados: resultado final da 1ª etapa!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-camara-dos-deputados-policial-legislativo-2026resultado-final-1-etapa/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-cress-ro-2026-resultado-final-homologado",
-   "titulo": "Concurso CRESS RO 2026: resultado final homologado!",
-   "uf": "RO",
-   "link": "https://concursos.estrategia.com/portal/concurso-cress-ro/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-ifam-fundatec-e-a-banca-para-novo-edital-110-vagas",
-   "titulo": "Concurso IFAM: Fundatec é a banca para novo edital; 110 vagas",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ifam/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-campo-maior-pi-edital-oferece-139-vagas",
-   "titulo": "Concurso Prefeitura de Campo Maior PI: edital oferece 139 vagas",
-   "uf": "PI",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-campo-maior/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-camara-dos-deputados-2027-provas-em-janeiro",
-   "titulo": "Concurso Câmara dos Deputados 2027: provas em janeiro!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-camara-dos-deputados/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-ebserh-2027-hu-brasil-confirma-fgv-como-banca",
-   "titulo": "Concurso EBSERH 2027: HU Brasil confirma FGV como banca",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-ebserh/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-prefeitura-de-carandai-mg-edital-de-seletivo-para-educacao-publicado",
-   "titulo": "Concurso Prefeitura de Carandaí MG: edital de seletivo para Educação publicado",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concurso-prefeitura-carandai/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-ima-sc-iniciais-de-ate-r-12-3-mil",
-   "titulo": "Concurso IMA SC: iniciais de até R$ 12,3 mil!",
-   "uf": "SC",
-   "link": "https://concursos.estrategia.com/portal/concurso-ima-sc/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-tce-ba-fgv-organiza-vagas-para-auditor-e-r-37-mil",
-   "titulo": "Concurso TCE BA: FGV organiza; vagas para Auditor e R$ 37 mil",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-tce-ba-fgv-banca-auditor-substituto/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concursos-norte-muitas-vagas-para-a-regiao-em-2027",
-   "titulo": "Concursos Norte: muitas vagas para a região em 2027!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-norte/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-tce-ba-novo-edital-em-2027-fgv-e-a-banca",
-   "titulo": "Concurso TCE BA: novo edital em 2027; FGV é a banca!",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-tce-ba/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-crea-am-2027-edital-publicado-com-518-vagas",
-   "titulo": "Concurso CREA AM 2027: edital publicado com 518 vagas!",
-   "uf": "AM",
-   "link": "https://concursos.estrategia.com/portal/concurso-crea-am/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-pm-ba-edital-para-soldado-fica-para-marco-de-2027",
-   "titulo": "Concurso PM BA: edital para Soldado fica para março de 2027",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-ba-edital-soldado-marco-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-31"
-  },
-  {
-   "id": "estrategia-concurso-pm-ba-2027-edital-com-2-5-mil-vagas-ate-marco",
-   "titulo": "Concurso PM BA 2027: edital com 2,5 mil vagas até março!",
-   "uf": "BA",
-   "link": "https://concursos.estrategia.com/portal/concurso-pm-ba/",
-   "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-31"
   },
@@ -881,15 +722,6 @@
    "visto": "2026-12-30"
   },
   {
-   "id": "estrategia-concursos-mg-2027-editais-previstos-para-os-proximos-meses",
-   "titulo": "Concursos MG 2027: EDITAIS previstos para os próximos meses",
-   "uf": "MG",
-   "link": "https://concursos.estrategia.com/portal/concursos-mg/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-30"
-  },
-  {
    "id": "pci-prefeitura-de-iraucuba-ce",
    "nome": "Prefeitura de Irauçuba",
    "uf": "CE",
@@ -1063,24 +895,6 @@
    "uf": "SP",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847",
    "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-12-28"
-  },
-  {
-   "id": "estrategia-edital-bacen-2027-saiu-edital-com-iniciais-de-ate-r-20-mil",
-   "titulo": "Edital Bacen 2027: saiu edital com iniciais de até R$ 20 mil!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-bacen-2027-edital-publicado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-28"
-  },
-  {
-   "id": "estrategia-concursos-educacao-2027-orcamento-preve-19-4-mil-vagas",
-   "titulo": "Concursos Educação 2027: Orçamento prevê 19,4 mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-educacao/",
-   "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-28"
   },
@@ -1619,15 +1433,6 @@
    "visto": "2026-12-21"
   },
   {
-   "id": "estrategia-concurso-receita-federal-2026-inscricoes-abertas-ate-4-de-fevereiro",
-   "titulo": "Concurso Receita Federal 2026: inscrições abertas até 4 de fevereiro",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-receita-federal/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-21"
-  },
-  {
    "id": "pci-prefeitura-de-betania-do-piaui-pi",
    "nome": "Prefeitura de Betânia do Piauí",
    "uf": "PI",
@@ -1716,15 +1521,6 @@
    "link": "https://www.pciconcursos.com.br/noticias/cref13-ba-retifica-concurso-publico-com-tres-vagas-de-nivel-superior-em-salvador",
    "fonte": "pci",
    "tipo": "inscricoes",
-   "visto": "2026-12-19"
-  },
-  {
-   "id": "estrategia-concursos-abertos-milhares-de-vagas-e-iniciais-de-ate-r-32-mil",
-   "titulo": "Concursos Abertos: milhares de vagas e iniciais de até R$ 32 mil",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-abertos/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
    "visto": "2026-12-19"
   },
   {
@@ -1845,24 +1641,6 @@
    "uf": "GO",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
    "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-12-18"
-  },
-  {
-   "id": "estrategia-concursos-2027-mais-de-50-mil-vagas-previstas",
-   "titulo": "Concursos 2027: mais de 50 mil vagas previstas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concursos-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-18"
-  },
-  {
-   "id": "estrategia-nunca-mais-seja-demitido-mais-de-118-mil-vagas-em-2027",
-   "titulo": "Nunca mais seja demitido: mais de 118 mil vagas em 2027!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/nunca-mais-seja-demitido/",
-   "fonte": "estrategia",
    "tipo": "noticia",
    "visto": "2026-12-18"
   },
@@ -2095,21 +1873,6 @@
    "visto": "2026-12-10"
   },
   {
-   "id": "pci-ifrn-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte-r",
-   "nome": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
-   "uf": "RN",
-   "vagas": "1",
-   "salario": "R$ 8.340,33",
-   "niveis": [
-    "Superior"
-   ],
-   "inscricoesAte": "2027-01-01",
-   "link": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8340",
-   "fonte": "pci",
-   "tipo": "inscricoes",
-   "visto": "2026-12-09"
-  },
-  {
    "id": "pci-prefeitura-de-jucurutu-rn",
    "nome": "Prefeitura de Jucurutu",
    "uf": "RN",
@@ -2169,6 +1932,21 @@
    ],
    "inscricoesAte": "2027-01-11",
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561",
+   "fonte": "pci",
+   "tipo": "inscricoes",
+   "visto": "2026-12-09"
+  },
+  {
+   "id": "pci-ifrn-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte-r",
+   "nome": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
+   "uf": "RN",
+   "vagas": "1",
+   "salario": "",
+   "niveis": [
+    "Superior"
+   ],
+   "inscricoesAte": "2027-01-13",
+   "link": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-selecao-para-professor-visitante-de-lingua-portuguesa-em-sao-paulo-do-potengi",
    "fonte": "pci",
    "tipo": "inscricoes",
    "visto": "2026-12-09"
@@ -2382,33 +2160,6 @@
    "visto": "2026-12-02"
   },
   {
-   "id": "pci-pm-sp-edital-de-concurso-publico-oferece-2-000-vagas-para-aluno-soldado",
-   "titulo": "| PM - SP: Edital de concurso público oferece 2.000 vagas para Aluno-Soldado",
-   "uf": "SP",
-   "link": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
-   "fonte": "pci",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-cnu-2027-nova-edicao-e-prevista-com-ate-3-mil-vagas",
-   "titulo": "CNU 2027: nova edição é prevista com até 3 mil vagas!",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-nacional-unificado/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
-   "id": "estrategia-concurso-prf-estudo-projeta-13-mil-vagas-e-autorizacao-em-2027",
-   "titulo": "Concurso PRF: estudo projeta 13 mil vagas e autorização em 2027",
-   "uf": "",
-   "link": "https://concursos.estrategia.com/portal/concurso-prf-estudo-novos-policiais-autorizacao-2027/",
-   "fonte": "estrategia",
-   "tipo": "noticia",
-   "visto": "2026-12-02"
-  },
-  {
    "id": "pci-prefeitura-de-santana-do-acarau-ce",
    "nome": "Prefeitura de Santana do Acaraú",
    "uf": "CE",
@@ -2523,7 +2274,7 @@
    "id": "pci-prefeitura-de-itinga-do-maranhao-ma",
    "nome": "Prefeitura de Itinga do Maranhão",
    "uf": "MA",
-   "vagas": "33",
+   "vagas": "",
    "salario": "",
    "niveis": [
     "Fundamental",
